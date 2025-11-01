@@ -1,0 +1,278 @@
+@startuml User Management
+
+package "model.jpa"{
+class User{
+- id : String
+- localeId : String
+- roleId : String
+- username : String
+- password : String
+- email : String
+- theme : String
+- displayTitleWeb : boolean
+- displayTitleMobile : boolean
+- displayUnreadWeb : boolean
+- displayUnreadMobile : boolean
+- narrowArticle : boolean
+- firstConnection : boolean
+- createDate : Date
+- deleteDate : Date
+' + getId() : String
+' + setId(id : String) : void
+' + getLocaleId() : String
+' + setLocaleId(localeId : String) : void
+' + getRoleId() : String
+' + setRoleId(roleId : String) : void
+' + getUsername() : String
+' + setUsername(username : String) : void
+' + getPassword() : String
+' + setPassword(password : String) : void
+' + getEmail() : String
+' + setEmail(email : String) : void
+' + getTheme() : String
+' + setTheme(theme : String) : void
+' + isDisplayTitleWeb() : boolean
+' + setDisplayTitleWeb(displayTitleWeb : boolean) : void
+' + isDisplayTitleMobile() : boolean
+' + setDisplayTitleMobile(displayTitleMobile : boolean) : void
+' + isDisplayUnreadWeb() : boolean
+' + setDisplayUnreadWeb(displayUnreadWeb : boolean) : void
+' + isDisplayUnreadMobile() : boolean
+' + setDisplayUnreadMobile(displayUnreadMobile : boolean) : void
+' + isNarrowArticle() : boolean
+' + setNarrowArticle(narrowArticle : boolean) : void
+' + isFirstConnection() : boolean
+' + setFirstConnection(firstConnection : boolean) : void
+' + getCreateDate() : Date
+' + setCreateDate(createDate : Date) : void
+' + getDeleteDate() : Date
+' + setDeleteDate(deleteDate : Date) : void
+' + toString() : String
+}
+
+class AuthenticationToken{
+- id : String
+- userId : String
+- longLasted : boolean
+- creationDate : Date
+- lastConnectionDate : Date
+' + getId() : String
+' + setId(id : String) : void
+' + getUserId() : String
+' + setUserId(userId : String) : void
+' + isLongLasted() : boolean
+' + setLongLasted(longLasted : boolean) : void
+' + getCreationDate() : Date
+' + setCreationDate(creationDate : Date) : void
+' + getLastConnectionDate() : Date
+' + setLastConnectionDate(lastConnectionDate : Date) : void
+' + toString() : String
+}
+}
+package "event"{
+class PasswordChangedEvent{
+- user : User
+' + getUser() : User
+' + setUser(user : User) : void
+}
+
+class UserCreatedEvent{
+- user : User
+' + getUser() : User
+' + setUser(user : User) : void
+' + toString() : String
+}
+
+}
+
+package "dao.jpa.criteria"{
+    class UserArticleCriteria {
+  - userId : String
+  - feedId : String
+  - visible : boolean
+  - subscribed : boolean
+  - feedSubscriptionId : String
+  - categoryId : String
+  - unread : boolean
+  - starred : boolean
+  - articleId : String
+  - articleIdIn : List<String>
+  - userArticleId : String
+  - articlePublicationDateMax : Date
+  - userArticleStarredDateMax : Date
+  - articleIdMax : String
+  - userArticleIdMax : String
+  - fetchAllFeedSubscription : boolean
+  ' + getUserId() : String
+  ' + setUserId(userId : String) : UserArticleCriteria
+  ' + getFeedId() : String
+  ' + setFeedId(feedId : String) : UserArticleCriteria
+  ' + isVisible() : boolean
+  ' + setVisible(visible : boolean) : UserArticleCriteria
+  ' + isSubscribed() : boolean
+  ' + setSubscribed(subscribed : boolean) : UserArticleCriteria
+  ' + getFeedSubscriptionId() : String
+  ' + setFeedSubscriptionId(feedSubscriptionId : String) : UserArticleCriteria
+  ' + isUnread() : boolean
+  ' + setUnread(unread : boolean) : UserArticleCriteria
+  ' + getCategoryId() : String
+  ' + setCategoryId(categoryId : String) : UserArticleCriteria
+  ' + isStarred() : boolean
+  ' + setStarred(starred : boolean) : UserArticleCriteria
+  ' + getArticleId() : String
+  ' + setArticleId(articleId : String) : UserArticleCriteria
+  ' + getArticleIdIn() : List<String>
+  ' + setArticleIdIn(articleIdIn : List<String>) : UserArticleCriteria
+  ' + getUserArticleId() : String
+  ' + setUserArticleId(userArticleId : String) : UserArticleCriteria
+  ' + getArticlePublicationDateMax() : Date
+  ' + setArticlePublicationDateMax(articlePublicationDateMax : Date) : UserArticleCriteria
+  ' + getUserArticleStarredDateMax() : Date
+  ' + setUserArticleStarredDateMax(userArticleStarredDateMax : Date) : UserArticleCriteria
+  ' + getArticleIdMax() : String
+  ' + setArticleIdMax(articleIdMax : String) : UserArticleCriteria
+  ' + getUserArticleIdMax() : String
+  ' + setUserArticleIdMax(userArticleIdMax : String) : UserArticleCriteria
+  ' + isFetchAllFeedSubscription() : boolean
+  ' + setFetchAllFeedSubscription(fetchAllFeedSubscription : boolean) : UserArticleCriteria
+}
+
+class UserCriteria {
+}
+
+}
+
+package "dao.jpa.dto"{
+class UserArticleDto{
+- id : String
+- readTimestamp : Long
+- starTimestamp : Long
+- feedTitle : String
+- feedSubscriptionId : String
+- feedSubscriptionTitle : String
+- articleId : String
+- articleUrl : String
+- articleGuid : String
+- articleTitle : String
+- articleCreator : String
+- articleDescription : String
+- articleCommentUrl : String
+- articleCommentCount : Integer
+- articleEnclosureUrl : String
+- articleEnclosureLength : Integer
+- articleEnclosureType : String
+- articlePublicationTimestamp : Long
+' + getId() : String
+' + setId(id : String) : void
+' + getReadTimestamp() : Long
+' + setReadTimestamp(readTimestamp : Long) : void
+' + getStarTimestamp() : Long
+' + setStarTimestamp(starTimestamp : Long) : void
+' + getFeedTitle() : String
+' + setFeedTitle(feedTitle : String) : void
+' + getFeedSubscriptionId() : String
+' + setFeedSubscriptionId(feedSubscriptionId : String) : void
+' + getFeedSubscriptionTitle() : String
+' + setFeedSubscriptionTitle(feedSubscriptionTitle : String) : void
+' + getArticleId() : String
+' + setArticleId(articleId : String) : void
+' + getArticleUrl() : String
+' + setArticleUrl(articleUrl : String) : void
+' + getArticleGuid() : String
+' + setArticleGuid(articleGuid : String) : void
+' + getArticleTitle() : String
+' + setArticleTitle(articleTitle : String) : void
+' + getArticleCreator() : String
+' + setArticleCreator(articleCreator : String) : void
+' + getArticleDescription() : String
+' + setArticleDescription(articleDescription : String) : void
+' + getArticleCommentUrl() : String
+' + setArticleCommentUrl(articleCommentUrl : String) : void
+' + getArticleCommentCount() : Integer
+' + setArticleCommentCount(articleCommentCount : Integer) : void
+' + getArticleEnclosureUrl() : String
+' + setArticleEnclosureUrl(articleEnclosureUrl : String) : void
+' + getArticleEnclosureLength() : Integer
+' + setArticleEnclosureLength(articleEnclosureLength : Integer) : void
+' + getArticleEnclosureType() : String
+' + setArticleEnclosureType(articleEnclosureType : String) : void
+' + getArticlePublicationTimestamp() : Long
+' + setArticlePublicationTimestamp(articlePublicationTimestamp : Long) : void
+}
+class UserDto{
+- id : String
+- localeId : String
+- username : String
+- email : String
+- createTimestamp : Long
+' + getId() : String
+' + setId(id : String) : void
+' + getLocaleId() : String
+' + setLocaleId(localeId : String) : void
+' + getUsername() : String
+' + setUsername(username : String) : void
+' + getEmail() : String
+' + setEmail(email : String) : void
+' + getCreateTimestamp() : Long
+' + setCreateTimestamp(createTimestamp : Long) : void
+}
+}
+
+package "dao.jpa.jpa"{
+class UserDao{
+# getQueryParam(criteria : UserCriteria, filterCriteria : FilterCriteria) : QueryParam
++ authenticate(username : String, password : String) : String
++ create(user : User) : String
++ update(user : User) : User
++ updatePassword(user : User) : User
++ getById(id : String) : User
++ getActiveByUsername(username : String) : User
++ getActiveByPasswordResetKey(passwordResetKey : String) : User
++ delete(username : String) : void
+# hashPassword(password : String) : String
+}
+class UserArticleDao{
+# getQueryParam(criteria : UserArticleCriteria, filterCriteria : FilterCriteria) : QueryParam
++ create(userArticle : UserArticle) : String
++ update(userArticle : UserArticle) : UserArticle
++ markAsRead(criteria : UserArticleCriteria) : void
++ delete(id : String) : void
++ getUserArticle(id : String, userId : String) : UserArticle
+}
+
+UserArticleDao --|> BaseDao
+UserDao --|> BaseDao
+
+}
+
+package "dao.jpa.mapper"{
+class UserArticleMapper{
+  + map(o : Object[]) : UserArticleDto
+}
+class UserMapper{
+  + map(o : Object[]) : UserDto
+}
+UserMapper --|> ResultMapper
+UserArticleMapper --|> ResultMapper
+}
+
+User --* AuthenticationToken : has multiple
+User -- UserCreatedEvent : triggers
+User -- PasswordChangedEvent : triggers
+User -- UserDto : mapped via UserMapper
+User -- UserCriteria : queried by UserDao
+User -- UserArticleCriteria : filtered by
+
+UserDao -- User : manages
+UserDao -- UserCriteria : queries with
+UserArticleDao -- UserArticle : manages
+UserArticleDao -- UserArticleCriteria : queries with
+
+UserArticleCriteria -- UserArticle : filters
+UserArticleMapper -- UserArticleDto : maps to
+UserMapper -- UserDto : maps to
+
+UserArticleDto -- UserArticle : represents
+UserDto -- User : represents
+
+@enduml

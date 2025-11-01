@@ -1,0 +1,10 @@
+@startuml
+class ArticleDao{
++ rebuildIndex(articleList : List<Article>) : void
++ create(articleList : List<Article>) : void
++ update(articleList : List<Article>) : void
++ delete(articleList : List<Article>) : void
++ search(paginatedList : PaginatedList<UserArticleDto>, searchQuery : String) : Map<String,Article>
+- getDocumentFromArticle(article : Article) : org.apache.lucene.document.Document
+}
+@enduml

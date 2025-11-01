@@ -1,0 +1,40 @@
+@startuml
+
+class RssExtractor {
+  - {static} log : Logger
+  - url : URL
+  - feedList : List<String>
+  + RssExtractor(url : String)
+  + readPage(is : InputStream) : void
+  + startElement(uri : String, localName : String, qName : String, attributes : Attributes) : void
+  + getFeedList() : List<String>
+}
+RssExtractor ..|> DefaultHandler : "inherits"
+
+class FaviconExtractor {
+  - {static} log : Logger
+  - url : URL
+  - favicon : String
+  + FaviconExtractor(url : String)
+  + readPage(is : InputStream) : void
+  + startElement(uri : String, localName : String, qName : String, attributes : Attributes) : void
+  + getFavicon() : String
+}
+FaviconExtractor ..|> DefaultHandler : "inherits"
+
+class FaviconDownloader {
+  - {static} log : Logger
+  + FAVICON_MIME_TYPE_MAP : ImmutableMap<String, String>
+  + downloadFaviconFromPage(pageUrl : String, directory : String, fileName : String) : String
+  + getFaviconUrl(pageUrl : String, fileName : String) : String
+  + downloadFavicon(faviconUrl : String, directory : String, fileName : String) : String
+}
+FaviconDownloader --> FaviconExtractor : "uses (1..*)"
+
+class FeedChooserStrategy {
+  + guess(feedList : List<String>) : String
+}
+
+RssExtractor --> FeedChooserStrategy : "chooses feed (1..*)"
+
+@enduml

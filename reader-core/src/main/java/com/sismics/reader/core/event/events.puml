@@ -1,0 +1,50 @@
+@startuml
+skinparam classAttributeIconSize 0
+class RebuildIndexAsyncEvent{
++ toString() : String
+}
+class ArticleDeletedAsyncEvent{
+- articleList : List<Article>
++ getArticleList() : List<Article>
++ setArticleList(articleList : List<Article>) : void
++ toString() : String
+}
+class SubscriptionImportedEvent{
+- user : User
+- importFile : File
++ getUser() : User
++ setUser(user : User) : void
++ getImportFile() : File
++ setImportFile(importFile : File) : void
++ toString() : String
+}
+class PasswordChangedEvent{
+- user : User
++ getUser() : User
++ setUser(user : User) : void
+}
+class FaviconUpdateRequestedEvent{
+- feed : Feed
++ toString() : String
++ getFeed() : Feed
++ setFeed(feed : Feed) : void
+}
+class ArticleCreatedAsyncEvent{
+- articleList : List<Article>
++ getArticleList() : List<Article>
++ setArticleList(articleList : List<Article>) : void
++ toString() : String
+}
+class UserCreatedEvent{
+- user : User
++ getUser() : User
++ setUser(user : User) : void
++ toString() : String
+}
+class ArticleUpdatedAsyncEvent{
+- articleList : List<Article>
++ getArticleList() : List<Article>
++ setArticleList(articleList : List<Article>) : void
++ toString() : String
+}
+@enduml

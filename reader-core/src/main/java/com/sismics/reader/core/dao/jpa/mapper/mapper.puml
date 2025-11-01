@@ -1,0 +1,30 @@
+@startuml
+class UserArticleMapper{
++ map(o : Object[]) : UserArticleDto
+}
+UserArticleMapper --|> ResultMapper
+class JobMapper{
++ map(o : Object[]) : JobDto
+}
+JobMapper --|> ResultMapper
+class FeedMapper{
++ map(o : Object[]) : FeedDto
+}
+FeedMapper --|> ResultMapper
+class ArticleMapper{
++ map(o : Object[]) : ArticleDto
+}
+ArticleMapper --|> ResultMapper
+class FeedSubscriptionMapper{
++ map(o : Object[]) : FeedSubscriptionDto
+}
+FeedSubscriptionMapper --|> ResultMapper
+class JobEventMapper{
++ map(o : Object[]) : JobEventDto
+}
+JobEventMapper --|> ResultMapper
+class UserMapper{
++ map(o : Object[]) : UserDto
+}
+UserMapper --|> ResultMapper
+@enduml

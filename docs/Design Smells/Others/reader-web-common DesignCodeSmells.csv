@@ -1,0 +1,17 @@
+Project Name,Package Name,Type Name,Code Smell
+reader-web-common,com.sismics.reader.rest,BaseJerseyTest,Unutilized Abstraction
+reader-web-common,com.sismics.reader.rest,BaseJerseyTest,Insufficient Modularization
+reader-web-common,com.sismics.reader.rest.filter,CookieAuthenticationFilter,Unutilized Abstraction
+reader-web-common,com.sismics.reader.rest.util,TestValidationUtil,Unutilized Abstraction
+reader-web-common,com.sismics.security,UserPrincipal,Unutilized Abstraction
+reader-web-common,com.sismics.security,IPrincipal,Unutilized Abstraction
+reader-web-common,com.sismics.security,AnonymousPrincipal,Unutilized Abstraction
+reader-web-common,com.sismics.security,AnonymousPrincipal,Deficient Encapsulation
+reader-web-common,com.sismics.rest.resource,GenericExceptionMapper,Unutilized Abstraction
+reader-web-common,com.sismics.rest.exception,ClientException,Unutilized Abstraction
+reader-web-common,com.sismics.rest.exception,ForbiddenClientException,Unutilized Abstraction
+reader-web-common,com.sismics.rest.exception,ServerException,Unutilized Abstraction
+reader-web-common,com.sismics.rest.util,JsonUtil,Unutilized Abstraction
+reader-web-common,com.sismics.util.filter,HeaderBasedSecurityFilter,Deficient Encapsulation
+reader-web-common,com.sismics.util.filter,TokenBasedSecurityFilter,Deficient Encapsulation
+reader-web-common,com.sismics.util.filter,SecurityFilter,Deficient Encapsulation

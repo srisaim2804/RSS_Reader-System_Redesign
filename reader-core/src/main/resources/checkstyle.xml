@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE module PUBLIC "-//CHECKSTYLE//DTD Checkstyle Configuration 1.3//EN" "http://checkstyle.sourceforge.net/dtds/configuration_1_3.dtd">
+<configuration>
+
+  <!-- Line Length rule -->
+  <module name="LineLength">
+    <property name="max" value="120"/> <!-- Maximum line length set to 120 characters -->
+    <property name="ignorePattern" value="^package|^import"/> <!-- Ignore package and import lines -->
+  </module>
+
+  <!-- Checker for general rules -->
+  <module name="Checker">
+    <module name="TreeWalker">
+
+      <!-- Javadoc rules: enforce Javadoc comments for methods and types -->
+      <module name="JavadocMethod">
+        <property name="required" value="true"/> <!-- Enforce Javadoc for methods -->
+        <property name="allowMissingParamTags" value="false"/> <!-- No missing param tags -->
+      </module>
+      
+      <module name="JavadocType">
+        <property name="required" value="true"/> <!-- Enforce Javadoc for classes, interfaces, etc. -->
+      </module>
+
+      <!-- Whitespace rules -->
+      <module name="WhitespaceAfter">
+        <property name="checkOnEmpty" value="true"/> <!-- Check for whitespace after keywords even on empty blocks -->
+      </module>
+
+      <!-- Naming conventions -->
+      <module name="TypeName">
+        <property name="format" value="^[A-Z][a-zA-Z0-9]*$"/> <!-- Class/Interface name should start with uppercase and follow camel case -->
+      </module>
+
+      <module name="MethodName">
+        <property name="format" value="^[a-z][a-zA-Z0-9]*$"/> <!-- Method names should follow camelCase -->
+      </module>
+
+      <module name="LocalVariableName">
+        <property name="format" value="^[a-z][a-zA-Z0-9]*$"/> <!-- Local variable names should follow camelCase -->
+      </module>
+
+      <!-- Control structure rules -->
+      <module name="Indentation">
+        <property name="basicOffset" value="2"/> <!-- 2 spaces for indentation -->
+        <property name="braceAdjustment" value="0"/>
+        <property name="caseIndent" value="2"/>
+      </module>
+
+      <module name="AvoidStarImport"/> <!-- Avoid wildcard imports (import *) -->
+      
+      <!-- Avoid magic numbers -->
+      <module name="MagicNumber">
+        <property name="ignoreNumbers" value="0,1,2"/> <!-- Ignore commonly used numbers like 0, 1, 2 -->
+      </module>
+
+      <!-- Empty blocks, avoid empty catch blocks, empty methods, etc. -->
+      <module name="EmptyBlock"/>
+      
+      <!-- Ensure proper access modifiers for classes and methods -->
+      <module name="VisibilityModifier"/>
+
+      <!-- Enforce 'final' for variables that are not modified -->
+      <module name="FinalLocalVariable"/>
+      <module name="FinalParameter"/>
+      <module name="FinalField"/>
+
+    </module>
+  </module>
+</configuration>

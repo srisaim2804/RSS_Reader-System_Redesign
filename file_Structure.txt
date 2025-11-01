@@ -1,0 +1,1638 @@
+.
+├── COPYING
+├── file_Structure.txt
+├── pom.xml
+├── reader-agent
+│   ├── pom.xml
+│   ├── src
+│   │   └── main
+│   │       ├── java
+│   │       │   └── com
+│   │       │       └── sismics
+│   │       │           ├── reader
+│   │       │           │   └── agent
+│   │       │           │       ├── deployer
+│   │       │           │       │   ├── DeploymentStatus.java
+│   │       │           │       │   ├── DeploymentStatusListener.java
+│   │       │           │       │   └── ReaderDeployer.java
+│   │       │           │       ├── model
+│   │       │           │       │   └── Setting.java
+│   │       │           │       ├── ReaderAgent.java
+│   │       │           │       └── ui
+│   │       │           │           ├── AgentFrame.java
+│   │       │           │           ├── SettingPanel.java
+│   │       │           │           ├── StatusPanel.java
+│   │       │           │           └── TrayController.java
+│   │       │           └── util
+│   │       │               ├── EnvironmentUtil.java
+│   │       │               └── MessageUtil.java
+│   │       └── resources
+│   │           ├── images
+│   │           │   ├── reader-started-16.png
+│   │           │   └── reader-stopped-16.png
+│   │           ├── messages_fr.properties
+│   │           └── messages.properties
+│   └── target
+│       ├── classes
+│       │   ├── com
+│       │   │   └── sismics
+│       │   │       ├── reader
+│       │   │       │   └── agent
+│       │   │       │       ├── deployer
+│       │   │       │       │   ├── DeploymentStatus$ServerState.class
+│       │   │       │       │   ├── DeploymentStatus.class
+│       │   │       │       │   ├── DeploymentStatusListener.class
+│       │   │       │       │   └── ReaderDeployer.class
+│       │   │       │       ├── model
+│       │   │       │       │   └── Setting.class
+│       │   │       │       ├── ReaderAgent.class
+│       │   │       │       └── ui
+│       │   │       │           ├── AgentFrame$1.class
+│       │   │       │           ├── AgentFrame.class
+│       │   │       │           ├── SettingPanel$1.class
+│       │   │       │           ├── SettingPanel$2.class
+│       │   │       │           ├── SettingPanel$3.class
+│       │   │       │           ├── SettingPanel.class
+│       │   │       │           ├── StatusPanel$1.class
+│       │   │       │           ├── StatusPanel$2.class
+│       │   │       │           ├── StatusPanel$3.class
+│       │   │       │           ├── StatusPanel.class
+│       │   │       │           ├── TrayController$1.class
+│       │   │       │           ├── TrayController$2.class
+│       │   │       │           ├── TrayController$3.class
+│       │   │       │           └── TrayController.class
+│       │   │       └── util
+│       │   │           ├── EnvironmentUtil.class
+│       │   │           └── MessageUtil.class
+│       │   ├── images
+│       │   │   ├── reader-started-16.png
+│       │   │   └── reader-stopped-16.png
+│       │   ├── messages_fr.properties
+│       │   └── messages.properties
+│       └── test-classes
+├── reader-android
+│   ├── app
+│   │   ├── build.gradle
+│   │   ├── libs
+│   │   │   ├── android-query.0.26.7.jar
+│   │   │   └── drag-sort-listview-0.6.1-SNAPSHOT-AAR.aar
+│   │   └── src
+│   │       └── main
+│   │           ├── AndroidManifest.xml
+│   │           ├── java
+│   │           │   └── com
+│   │           │       └── sismics
+│   │           │           ├── android
+│   │           │           │   ├── Log.java
+│   │           │           │   └── util
+│   │           │           │       └── DialogUtil.java
+│   │           │           ├── parallaxscroll
+│   │           │           │   ├── ParallaxedView.java
+│   │           │           │   └── ParallaxScrollView.java
+│   │           │           └── reader
+│   │           │               ├── activity
+│   │           │               │   ├── ArticleActivity.java
+│   │           │               │   ├── CategoriesActivity.java
+│   │           │               │   ├── LicenseActivity.java
+│   │           │               │   ├── LoginActivity.java
+│   │           │               │   ├── MainActivity.java
+│   │           │               │   └── SettingsActivity.java
+│   │           │               ├── constant
+│   │           │               │   └── Constants.java
+│   │           │               ├── fragment
+│   │           │               │   ├── AddSubscriptionDialogFragment.java
+│   │           │               │   ├── ArticleFragment.java
+│   │           │               │   ├── ArticlesDefaultFragment.java
+│   │           │               │   ├── ArticlesFragment.java
+│   │           │               │   ├── NavigationFragment.java
+│   │           │               │   └── SettingsFragment.java
+│   │           │               ├── listener
+│   │           │               │   ├── ArticlesHelperListener.java
+│   │           │               │   └── CallbackListener.java
+│   │           │               ├── MainApplication.java
+│   │           │               ├── model
+│   │           │               │   └── application
+│   │           │               │       └── ApplicationContext.java
+│   │           │               ├── provider
+│   │           │               │   └── RecentSuggestionsProvider.java
+│   │           │               ├── resource
+│   │           │               │   ├── ArticleResource.java
+│   │           │               │   ├── BaseResource.java
+│   │           │               │   ├── CategoryResource.java
+│   │           │               │   ├── StarredResource.java
+│   │           │               │   ├── SubscriptionResource.java
+│   │           │               │   └── UserResource.java
+│   │           │               ├── ui
+│   │           │               │   ├── adapter
+│   │           │               │   │   ├── ArticlesAdapter.java
+│   │           │               │   │   ├── ArticlesPagerAdapter.java
+│   │           │               │   │   ├── CategoryAdapter.java
+│   │           │               │   │   ├── SharedArticlesAdapterHelper.java
+│   │           │               │   │   ├── SubscriptionAdapter.java
+│   │           │               │   │   └── SubscriptionItem.java
+│   │           │               │   ├── form
+│   │           │               │   │   ├── Validable.java
+│   │           │               │   │   ├── validator
+│   │           │               │   │   │   ├── Alphanumeric.java
+│   │           │               │   │   │   ├── Email.java
+│   │           │               │   │   │   ├── Length.java
+│   │           │               │   │   │   ├── Required.java
+│   │           │               │   │   │   └── ValidatorType.java
+│   │           │               │   │   └── Validator.java
+│   │           │               │   └── widget
+│   │           │               │       ├── ArticleScrollView.java
+│   │           │               │       └── ArticlesSwipeRefreshLayout.java
+│   │           │               └── util
+│   │           │                   ├── ApplicationUtil.java
+│   │           │                   └── PreferenceUtil.java
+│   │           └── res
+│   │               ├── anim
+│   │               │   └── rssman.xml
+│   │               ├── drawable
+│   │               │   ├── article_title_background.xml
+│   │               │   ├── drawer_list_item_collection.xml
+│   │               │   ├── drawer_list_item_important.xml
+│   │               │   ├── drawer_list_item_read.xml
+│   │               │   ├── drawer_list_item_text_color.xml
+│   │               │   ├── drawer_list_item_unread.xml
+│   │               │   ├── list_item_activated_background.xml
+│   │               │   └── overflow_menu.xml
+│   │               ├── drawable-hdpi
+│   │               │   ├── character_happy.png
+│   │               │   ├── character.png
+│   │               │   ├── character_sad.png
+│   │               │   ├── ic_action_about.png
+│   │               │   ├── ic_action_accept.png
+│   │               │   ├── ic_action_collection_inverse.png
+│   │               │   ├── ic_action_collection_new.png
+│   │               │   ├── ic_action_collection.png
+│   │               │   ├── ic_action_important_inverse.png
+│   │               │   ├── ic_action_important.png
+│   │               │   ├── ic_action_new_inverse.png
+│   │               │   ├── ic_action_not_important_inverse.png
+│   │               │   ├── ic_action_not_important.png
+│   │               │   ├── ic_action_read_inverse.png
+│   │               │   ├── ic_action_read.png
+│   │               │   ├── ic_action_settings.png
+│   │               │   ├── ic_action_share_inverse.png
+│   │               │   ├── ic_action_sort_by_size.png
+│   │               │   ├── ic_action_unread_inverse.png
+│   │               │   ├── ic_action_unread.png
+│   │               │   ├── ic_drag.9.png
+│   │               │   ├── ic_menu_moreoverflow_card_inverse_normal.png
+│   │               │   ├── ic_menu_moreoverflow_card_inverse_pressed.png
+│   │               │   ├── list_activated_holo.9.png
+│   │               │   └── list_background_holo.9.png
+│   │               ├── drawable-sw600dp-hdpi
+│   │               │   ├── list_activated_holo.9.png
+│   │               │   └── list_background_holo.9.png
+│   │               ├── drawable-sw600dp-xhdpi
+│   │               │   ├── list_activated_holo.9.png
+│   │               │   └── list_background_holo.9.png
+│   │               ├── drawable-xhdpi
+│   │               │   ├── character_happy.png
+│   │               │   ├── character.png
+│   │               │   ├── character_sad.png
+│   │               │   ├── ic_action_about.png
+│   │               │   ├── ic_action_accept.png
+│   │               │   ├── ic_action_collection_inverse.png
+│   │               │   ├── ic_action_collection_new.png
+│   │               │   ├── ic_action_collection.png
+│   │               │   ├── ic_action_important_inverse.png
+│   │               │   ├── ic_action_important.png
+│   │               │   ├── ic_action_new_inverse.png
+│   │               │   ├── ic_action_not_important_inverse.png
+│   │               │   ├── ic_action_not_important.png
+│   │               │   ├── ic_action_read_inverse.png
+│   │               │   ├── ic_action_read.png
+│   │               │   ├── ic_action_settings.png
+│   │               │   ├── ic_action_share_inverse.png
+│   │               │   ├── ic_action_sort_by_size.png
+│   │               │   ├── ic_action_unread_inverse.png
+│   │               │   ├── ic_action_unread.png
+│   │               │   ├── ic_drag.9.png
+│   │               │   ├── ic_launcher.png
+│   │               │   ├── ic_menu_moreoverflow_card_inverse_normal.png
+│   │               │   ├── ic_menu_moreoverflow_card_inverse_pressed.png
+│   │               │   ├── list_activated_holo.9.png
+│   │               │   └── list_background_holo.9.png
+│   │               ├── drawable-xxhdpi
+│   │               │   └── ic_launcher.png
+│   │               ├── drawable-xxxhdpi
+│   │               │   └── ic_launcher.png
+│   │               ├── layout
+│   │               │   ├── actionbar_indeterminate_progress.xml
+│   │               │   ├── add_subscription_dialog_fragment.xml
+│   │               │   ├── article_activity.xml
+│   │               │   ├── article_fragment.xml
+│   │               │   ├── article_item.xml
+│   │               │   ├── articles_fragment.xml
+│   │               │   ├── categories_activity.xml
+│   │               │   ├── drawer_list_item_category.xml
+│   │               │   ├── drawer_list_item_header.xml
+│   │               │   ├── drawer_list_item_subscription.xml
+│   │               │   ├── license_activity.xml
+│   │               │   ├── login_activity.xml
+│   │               │   ├── main_activity.xml
+│   │               │   └── manage_list_item_category.xml
+│   │               ├── layout-sw600dp
+│   │               │   ├── article_activity.xml
+│   │               │   ├── article_item.xml
+│   │               │   └── main_activity.xml
+│   │               ├── menu
+│   │               │   ├── article_activity.xml
+│   │               │   ├── categories_activity.xml
+│   │               │   ├── category_overflow_menu.xml
+│   │               │   ├── context_articles.xml
+│   │               │   └── main.xml
+│   │               ├── values
+│   │               │   ├── arrays.xml
+│   │               │   ├── attrs.xml
+│   │               │   ├── colors.xml
+│   │               │   ├── dimens.xml
+│   │               │   ├── strings.xml
+│   │               │   └── styles.xml
+│   │               ├── values-de
+│   │               │   ├── arrays.xml
+│   │               │   └── strings.xml
+│   │               ├── values-sw600dp
+│   │               │   └── dimens.xml
+│   │               ├── values-w720dp
+│   │               │   └── dimens.xml
+│   │               └── xml
+│   │                   ├── preferences.xml
+│   │                   └── searchable.xml
+│   ├── build.gradle
+│   ├── gradle
+│   │   └── wrapper
+│   │       ├── gradle-wrapper.jar
+│   │       └── gradle-wrapper.properties
+│   ├── gradlew
+│   ├── gradlew.bat
+│   ├── lint.xml
+│   └── settings.gradle
+├── reader-core
+│   ├── pom.xml
+│   ├── src
+│   │   ├── demo
+│   │   │   └── resources
+│   │   │       └── db
+│   │   │           └── update
+│   │   │               └── dbupdate-000-2.sql
+│   │   ├── dev
+│   │   │   └── resources
+│   │   │       └── db
+│   │   │           └── update
+│   │   │               ├── dbupdate-000-1-web.sql
+│   │   │               └── dbupdate-000-2-test.sql
+│   │   ├── main
+│   │   │   ├── java
+│   │   │   │   └── com
+│   │   │   │       └── sismics
+│   │   │   │           ├── reader
+│   │   │   │           │   └── core
+│   │   │   │           │       ├── constant
+│   │   │   │           │       │   ├── ConfigType.java
+│   │   │   │           │       │   └── Constants.java
+│   │   │   │           │       ├── dao
+│   │   │   │           │       │   ├── file
+│   │   │   │           │       │   │   ├── html
+│   │   │   │           │       │   │   │   ├── FaviconDownloader.java
+│   │   │   │           │       │   │   │   ├── FaviconExtractor.java
+│   │   │   │           │       │   │   │   ├── FeedChooserStrategy.java
+│   │   │   │           │       │   │   │   └── RssExtractor.java
+│   │   │   │           │       │   │   ├── json
+│   │   │   │           │       │   │   │   ├── StarredArticleImportedEvent.java
+│   │   │   │           │       │   │   │   ├── StarredArticleImportedListener.java
+│   │   │   │           │       │   │   │   └── StarredReader.java
+│   │   │   │           │       │   │   ├── opml
+│   │   │   │           │       │   │   │   ├── OpmlFlattener.java
+│   │   │   │           │       │   │   │   ├── OpmlReader.java
+│   │   │   │           │       │   │   │   └── Outline.java
+│   │   │   │           │       │   │   └── rss
+│   │   │   │           │       │   │       ├── AtomArticleCommentUrlGuesserStrategy.java
+│   │   │   │           │       │   │       ├── AtomArticleUrlGuesserStrategy.java
+│   │   │   │           │       │   │       ├── AtomLink.java
+│   │   │   │           │       │   │       ├── AtomUrlGuesserStrategy.java
+│   │   │   │           │       │   │       ├── GuidFixer.java
+│   │   │   │           │       │   │       ├── RssReader.java
+│   │   │   │           │       │   │       └── XmlReader.java
+│   │   │   │           │       │   ├── jpa
+│   │   │   │           │       │   │   ├── ArticleDao.java
+│   │   │   │           │       │   │   ├── AuthenticationTokenDao.java
+│   │   │   │           │       │   │   ├── CategoryDao.java
+│   │   │   │           │       │   │   ├── ConfigDao.java
+│   │   │   │           │       │   │   ├── criteria
+│   │   │   │           │       │   │   │   ├── ArticleCriteria.java
+│   │   │   │           │       │   │   │   ├── FeedCriteria.java
+│   │   │   │           │       │   │   │   ├── FeedSubscriptionCriteria.java
+│   │   │   │           │       │   │   │   ├── JobCriteria.java
+│   │   │   │           │       │   │   │   ├── JobEventCriteria.java
+│   │   │   │           │       │   │   │   ├── UserArticleCriteria.java
+│   │   │   │           │       │   │   │   └── UserCriteria.java
+│   │   │   │           │       │   │   ├── dto
+│   │   │   │           │       │   │   │   ├── ArticleDto.java
+│   │   │   │           │       │   │   │   ├── FeedDto.java
+│   │   │   │           │       │   │   │   ├── FeedSubscriptionDto.java
+│   │   │   │           │       │   │   │   ├── JobDto.java
+│   │   │   │           │       │   │   │   ├── JobEventDto.java
+│   │   │   │           │       │   │   │   ├── UserArticleDto.java
+│   │   │   │           │       │   │   │   └── UserDto.java
+│   │   │   │           │       │   │   ├── FeedDao.java
+│   │   │   │           │       │   │   ├── FeedSubscriptionDao.java
+│   │   │   │           │       │   │   ├── FeedSynchronizationDao.java
+│   │   │   │           │       │   │   ├── JobDao.java
+│   │   │   │           │       │   │   ├── JobEventDao.java
+│   │   │   │           │       │   │   ├── LocaleDao.java
+│   │   │   │           │       │   │   ├── mapper
+│   │   │   │           │       │   │   │   ├── ArticleMapper.java
+│   │   │   │           │       │   │   │   ├── FeedMapper.java
+│   │   │   │           │       │   │   │   ├── FeedSubscriptionMapper.java
+│   │   │   │           │       │   │   │   ├── JobEventMapper.java
+│   │   │   │           │       │   │   │   ├── JobMapper.java
+│   │   │   │           │       │   │   │   ├── UserArticleMapper.java
+│   │   │   │           │       │   │   │   └── UserMapper.java
+│   │   │   │           │       │   │   ├── RoleBaseFunctionDao.java
+│   │   │   │           │       │   │   ├── UserArticleDao.java
+│   │   │   │           │       │   │   └── UserDao.java
+│   │   │   │           │       │   └── lucene
+│   │   │   │           │       │       ├── ArticleDao.java
+│   │   │   │           │       │       └── ReaderStandardAnalyzer.java
+│   │   │   │           │       ├── event
+│   │   │   │           │       │   ├── ArticleCreatedAsyncEvent.java
+│   │   │   │           │       │   ├── ArticleDeletedAsyncEvent.java
+│   │   │   │           │       │   ├── ArticleUpdatedAsyncEvent.java
+│   │   │   │           │       │   ├── FaviconUpdateRequestedEvent.java
+│   │   │   │           │       │   ├── PasswordChangedEvent.java
+│   │   │   │           │       │   ├── RebuildIndexAsyncEvent.java
+│   │   │   │           │       │   ├── SubscriptionImportedEvent.java
+│   │   │   │           │       │   └── UserCreatedEvent.java
+│   │   │   │           │       ├── listener
+│   │   │   │           │       │   ├── async
+│   │   │   │           │       │   │   ├── ArticleCreatedAsyncListener.java
+│   │   │   │           │       │   │   ├── ArticleDeletedAsyncListener.java
+│   │   │   │           │       │   │   ├── ArticleUpdatedAsyncListener.java
+│   │   │   │           │       │   │   ├── FaviconUpdateRequestedAsyncListener.java
+│   │   │   │           │       │   │   ├── RebuildIndexAsyncListener.java
+│   │   │   │           │       │   │   └── SubscriptionImportAsyncListener.java
+│   │   │   │           │       │   └── sync
+│   │   │   │           │       │       └── DeadEventListener.java
+│   │   │   │           │       ├── model
+│   │   │   │           │       │   ├── context
+│   │   │   │           │       │   │   └── AppContext.java
+│   │   │   │           │       │   └── jpa
+│   │   │   │           │       │       ├── Article.java
+│   │   │   │           │       │       ├── AuthenticationToken.java
+│   │   │   │           │       │       ├── BaseFunction.java
+│   │   │   │           │       │       ├── Category.java
+│   │   │   │           │       │       ├── Config.java
+│   │   │   │           │       │       ├── Feed.java
+│   │   │   │           │       │       ├── FeedSubscription.java
+│   │   │   │           │       │       ├── FeedSynchronization.java
+│   │   │   │           │       │       ├── JobEvent.java
+│   │   │   │           │       │       ├── Job.java
+│   │   │   │           │       │       ├── Locale.java
+│   │   │   │           │       │       ├── RoleBaseFunction.java
+│   │   │   │           │       │       ├── Role.java
+│   │   │   │           │       │       ├── UserArticle.java
+│   │   │   │           │       │       └── User.java
+│   │   │   │           │       ├── service
+│   │   │   │           │       │   ├── FeedService.java
+│   │   │   │           │       │   └── IndexingService.java
+│   │   │   │           │       └── util
+│   │   │   │           │           ├── ConfigUtil.java
+│   │   │   │           │           ├── DirectoryUtil.java
+│   │   │   │           │           ├── EntityManagerUtil.java
+│   │   │   │           │           ├── http
+│   │   │   │           │           │   └── ReaderHttpClient.java
+│   │   │   │           │           ├── jpa
+│   │   │   │           │           │   ├── PaginatedList.java
+│   │   │   │           │           │   ├── PaginatedLists.java
+│   │   │   │           │           │   └── SortCriteria.java
+│   │   │   │           │           ├── LuceneUtil.java
+│   │   │   │           │           ├── sanitizer
+│   │   │   │           │           │   ├── ArticleSanitizer.java
+│   │   │   │           │           │   └── TextSanitizer.java
+│   │   │   │           │           ├── StreamUtil.java
+│   │   │   │           │           ├── TransactionUtil.java
+│   │   │   │           │           └── UserUtil.java
+│   │   │   │           └── util
+│   │   │   │               ├── adblock
+│   │   │   │               │   ├── Helper.java
+│   │   │   │               │   ├── JSEngine.java
+│   │   │   │               │   ├── Subscription.java
+│   │   │   │               │   └── SubscriptionParser.java
+│   │   │   │               ├── AdblockUtil.java
+│   │   │   │               ├── cert
+│   │   │   │               │   ├── CertUtil.java
+│   │   │   │               │   └── TrustAllManager.java
+│   │   │   │               ├── context
+│   │   │   │               │   └── ThreadLocalContext.java
+│   │   │   │               ├── DateUtil.java
+│   │   │   │               ├── EnvironmentUtil.java
+│   │   │   │               ├── HttpUtil.java
+│   │   │   │               ├── jpa
+│   │   │   │               │   ├── BaseDao.java
+│   │   │   │               │   ├── DbOpenHelper.java
+│   │   │   │               │   ├── DialectUtil.java
+│   │   │   │               │   ├── EMF.java
+│   │   │   │               │   ├── filter
+│   │   │   │               │   │   ├── FilterColumn.java
+│   │   │   │               │   │   └── FilterCriteria.java
+│   │   │   │               │   ├── ManagedProvidedConnectionHelper.java
+│   │   │   │               │   ├── QueryParam.java
+│   │   │   │               │   ├── ResultMapper.java
+│   │   │   │               │   ├── SessionUtil.java
+│   │   │   │               │   └── SuppliedConnectionProviderConnectionHelper.java
+│   │   │   │               ├── JsonValidationUtil.java
+│   │   │   │               ├── LocaleUtil.java
+│   │   │   │               ├── log4j
+│   │   │   │               │   ├── LogCriteria.java
+│   │   │   │               │   ├── LogEntry.java
+│   │   │   │               │   └── MemoryAppender.java
+│   │   │   │               ├── MessageUtil.java
+│   │   │   │               ├── mime
+│   │   │   │               │   ├── MimeType.java
+│   │   │   │               │   └── MimeTypeUtil.java
+│   │   │   │               ├── NetworkUtil.java
+│   │   │   │               ├── ResourceUtil.java
+│   │   │   │               └── UrlUtil.java
+│   │   │   └── resources
+│   │   │       ├── adblock
+│   │   │       │   ├── js
+│   │   │       │   │   ├── basedomain.js
+│   │   │       │   │   ├── ElemHide.jsm
+│   │   │       │   │   ├── FilterClasses.jsm
+│   │   │       │   │   ├── FilterListener.jsm
+│   │   │       │   │   ├── FilterNotifier.jsm
+│   │   │       │   │   ├── FilterStorage.jsm
+│   │   │       │   │   ├── Matcher.jsm
+│   │   │       │   │   ├── publicSuffixList.js
+│   │   │       │   │   ├── punycode.js
+│   │   │       │   │   ├── start.js
+│   │   │       │   │   ├── SubscriptionClasses.jsm
+│   │   │       │   │   ├── Synchronizer.jsm
+│   │   │       │   │   └── XMLHttpRequest.jsm
+│   │   │       │   └── subscriptions.xml
+│   │   │       ├── db
+│   │   │       │   └── update
+│   │   │       │       ├── dbupdate-000-0.sql
+│   │   │       │       ├── dbupdate-001-0.sql
+│   │   │       │       ├── dbupdate-002-0.sql
+│   │   │       │       ├── dbupdate-003-0.sql
+│   │   │       │       ├── dbupdate-004-0.sql
+│   │   │       │       ├── dbupdate-005-0.sql
+│   │   │       │       └── dbupdate-006-0.sql
+│   │   │       ├── messages_fr.properties
+│   │   │       ├── messages.properties
+│   │   │       └── META-INF
+│   │   │           └── persistence.xml
+│   │   └── test
+│   │       ├── java
+│   │       │   └── com
+│   │       │       └── sismics
+│   │       │           ├── reader
+│   │       │           │   ├── BaseTransactionalTest.java
+│   │       │           │   └── core
+│   │       │           │       └── dao
+│   │       │           │           ├── file
+│   │       │           │           │   ├── html
+│   │       │           │           │   │   ├── TestFaviconDownloader.java
+│   │       │           │           │   │   ├── TestFaviconExtractor.java
+│   │       │           │           │   │   └── TestRssExtractor.java
+│   │       │           │           │   ├── json
+│   │       │           │           │   │   └── TestStarredReader.java
+│   │       │           │           │   ├── opml
+│   │       │           │           │   │   └── TestOpmlReader.java
+│   │       │           │           │   └── rss
+│   │       │           │           │       └── TestRssReader.java
+│   │       │           │           └── jpa
+│   │       │           │               └── TestJpa.java
+│   │       │           └── util
+│   │       │               ├── TestAdblockUtil.java
+│   │       │               ├── TestArticleSanitizer.java
+│   │       │               ├── TestCertUtil.java
+│   │       │               ├── TestDateUtil.java
+│   │       │               ├── TestNetworkUtil.java
+│   │       │               ├── TestResourceUtil.java
+│   │       │               ├── TestTextSanitizer.java
+│   │       │               └── TestUrlUtil.java
+│   │       └── resources
+│   │           ├── config.properties
+│   │           ├── feed
+│   │           │   ├── feed_atom_akewea.xml
+│   │           │   ├── feed_atom_github_user.xml
+│   │           │   ├── feed_atom_haverbeke.xml
+│   │           │   ├── feed_atom_makiko.xml
+│   │           │   ├── feed_atom_marijnhaverbeke.xml
+│   │           │   ├── feed_atom_ploum.xml
+│   │           │   ├── feed_atom_whatif2.xml
+│   │           │   ├── feed_atom_whatif.xml
+│   │           │   ├── feed_atom_xkcd.xml
+│   │           │   ├── feed_error_lemessager.html
+│   │           │   ├── feed_error_toomanyfatalerror.html
+│   │           │   ├── feed_rdf_autostrip.xml
+│   │           │   ├── feed_rdf_lxer.xml
+│   │           │   ├── feed_rdf_meisalam.xml
+│   │           │   ├── feed_rdf_oatmeal.xml
+│   │           │   ├── feed_rss2_apod.xml
+│   │           │   ├── feed_rss2_bysme.xml
+│   │           │   ├── feed_rss2_cultiz.xml
+│   │           │   ├── feed_rss2_developerworks.xml
+│   │           │   ├── feed_rss2_developpez.xml
+│   │           │   ├── feed_rss2_dilbert.xml
+│   │           │   ├── feed_rss2_distractionware2.xml
+│   │           │   ├── feed_rss2_distractionware.xml
+│   │           │   ├── feed_rss2_esa.xml
+│   │           │   ├── feed_rss2_fubiz.xml
+│   │           │   ├── feed_rss2_gizmodo.gzip
+│   │           │   ├── feed_rss2_ibox.xml
+│   │           │   ├── feed_rss2_korben.xml
+│   │           │   ├── feed_rss2_lemessager.xml
+│   │           │   ├── feed_rss2_maliki.xml
+│   │           │   ├── feed_rss2_nasa.xml
+│   │           │   ├── feed_rss2_nova.xml
+│   │           │   ├── feed_rss2_ploum.xml
+│   │           │   ├── feed_rss2_rottentomatoes.xml
+│   │           │   ├── feed_rss2_slackware.xml
+│   │           │   ├── feed_rss2_slashdot.xml
+│   │           │   ├── feed_rss2_spacedaily.xml
+│   │           │   ├── feed_rss2_space.xml
+│   │           │   └── feed_rss2_xkcd.xml
+│   │           ├── google_takeout
+│   │           │   └── starred.json
+│   │           ├── hibernate.properties
+│   │           ├── log4j.properties
+│   │           ├── lucene
+│   │           │   ├── korben_data.xml
+│   │           │   └── techcrunch_data.xml
+│   │           ├── opml
+│   │           │   ├── greader_subscriptions.xml
+│   │           │   ├── liferea_subscriptions.xml
+│   │           │   └── ttrss_subscriptions.xml
+│   │           └── page
+│   │               ├── korben.html
+│   │               ├── makiko-f.blogspot.fr.html
+│   │               ├── ploum.html
+│   │               ├── space.html
+│   │               └── xkcd.html
+│   └── target
+│       ├── classes
+│       │   ├── adblock
+│       │   │   ├── js
+│       │   │   │   ├── basedomain.js
+│       │   │   │   ├── ElemHide.jsm
+│       │   │   │   ├── FilterClasses.jsm
+│       │   │   │   ├── FilterListener.jsm
+│       │   │   │   ├── FilterNotifier.jsm
+│       │   │   │   ├── FilterStorage.jsm
+│       │   │   │   ├── Matcher.jsm
+│       │   │   │   ├── publicSuffixList.js
+│       │   │   │   ├── punycode.js
+│       │   │   │   ├── start.js
+│       │   │   │   ├── SubscriptionClasses.jsm
+│       │   │   │   ├── Synchronizer.jsm
+│       │   │   │   └── XMLHttpRequest.jsm
+│       │   │   └── subscriptions.xml
+│       │   ├── com
+│       │   │   └── sismics
+│       │   │       ├── reader
+│       │   │       │   └── core
+│       │   │       │       ├── constant
+│       │   │       │       │   ├── ConfigType.class
+│       │   │       │       │   └── Constants.class
+│       │   │       │       ├── dao
+│       │   │       │       │   ├── file
+│       │   │       │       │   │   ├── html
+│       │   │       │       │   │   │   ├── FaviconDownloader$1.class
+│       │   │       │       │   │   │   ├── FaviconDownloader$2.class
+│       │   │       │       │   │   │   ├── FaviconDownloader.class
+│       │   │       │       │   │   │   ├── FaviconExtractor.class
+│       │   │       │       │   │   │   ├── FeedChooserStrategy.class
+│       │   │       │       │   │   │   └── RssExtractor.class
+│       │   │       │       │   │   ├── json
+│       │   │       │       │   │   │   ├── StarredArticleImportedEvent.class
+│       │   │       │       │   │   │   ├── StarredArticleImportedListener.class
+│       │   │       │       │   │   │   └── StarredReader.class
+│       │   │       │       │   │   ├── opml
+│       │   │       │       │   │   │   ├── OpmlFlattener.class
+│       │   │       │       │   │   │   ├── OpmlReader$Element.class
+│       │   │       │       │   │   │   ├── OpmlReader.class
+│       │   │       │       │   │   │   └── Outline.class
+│       │   │       │       │   │   └── rss
+│       │   │       │       │   │       ├── AtomArticleCommentUrlGuesserStrategy.class
+│       │   │       │       │   │       ├── AtomArticleUrlGuesserStrategy.class
+│       │   │       │       │   │       ├── AtomLink.class
+│       │   │       │       │   │       ├── AtomUrlGuesserStrategy.class
+│       │   │       │       │   │       ├── GuidFixer.class
+│       │   │       │       │   │       ├── RssReader$Element.class
+│       │   │       │       │   │       ├── RssReader$FeedType.class
+│       │   │       │       │   │       ├── RssReader.class
+│       │   │       │       │   │       └── XmlReader.class
+│       │   │       │       │   ├── jpa
+│       │   │       │       │   │   ├── ArticleDao.class
+│       │   │       │       │   │   ├── AuthenticationTokenDao.class
+│       │   │       │       │   │   ├── CategoryDao.class
+│       │   │       │       │   │   ├── ConfigDao.class
+│       │   │       │       │   │   ├── criteria
+│       │   │       │       │   │   │   ├── ArticleCriteria.class
+│       │   │       │       │   │   │   ├── FeedCriteria.class
+│       │   │       │       │   │   │   ├── FeedSubscriptionCriteria.class
+│       │   │       │       │   │   │   ├── JobCriteria.class
+│       │   │       │       │   │   │   ├── JobEventCriteria.class
+│       │   │       │       │   │   │   ├── UserArticleCriteria.class
+│       │   │       │       │   │   │   └── UserCriteria.class
+│       │   │       │       │   │   ├── dto
+│       │   │       │       │   │   │   ├── ArticleDto.class
+│       │   │       │       │   │   │   ├── FeedDto.class
+│       │   │       │       │   │   │   ├── FeedSubscriptionDto.class
+│       │   │       │       │   │   │   ├── JobDto.class
+│       │   │       │       │   │   │   ├── JobEventDto.class
+│       │   │       │       │   │   │   ├── UserArticleDto.class
+│       │   │       │       │   │   │   └── UserDto.class
+│       │   │       │       │   │   ├── FeedDao.class
+│       │   │       │       │   │   ├── FeedSubscriptionDao.class
+│       │   │       │       │   │   ├── FeedSynchronizationDao.class
+│       │   │       │       │   │   ├── JobDao.class
+│       │   │       │       │   │   ├── JobEventDao.class
+│       │   │       │       │   │   ├── LocaleDao.class
+│       │   │       │       │   │   ├── mapper
+│       │   │       │       │   │   │   ├── ArticleMapper.class
+│       │   │       │       │   │   │   ├── FeedMapper.class
+│       │   │       │       │   │   │   ├── FeedSubscriptionMapper.class
+│       │   │       │       │   │   │   ├── JobEventMapper.class
+│       │   │       │       │   │   │   ├── JobMapper.class
+│       │   │       │       │   │   │   ├── UserArticleMapper.class
+│       │   │       │       │   │   │   └── UserMapper.class
+│       │   │       │       │   │   ├── RoleBaseFunctionDao.class
+│       │   │       │       │   │   ├── UserArticleDao.class
+│       │   │       │       │   │   └── UserDao.class
+│       │   │       │       │   └── lucene
+│       │   │       │       │       ├── ArticleDao$1.class
+│       │   │       │       │       ├── ArticleDao.class
+│       │   │       │       │       ├── ReaderStandardAnalyzer$1.class
+│       │   │       │       │       └── ReaderStandardAnalyzer.class
+│       │   │       │       ├── event
+│       │   │       │       │   ├── ArticleCreatedAsyncEvent.class
+│       │   │       │       │   ├── ArticleDeletedAsyncEvent.class
+│       │   │       │       │   ├── ArticleUpdatedAsyncEvent.class
+│       │   │       │       │   ├── FaviconUpdateRequestedEvent.class
+│       │   │       │       │   ├── PasswordChangedEvent.class
+│       │   │       │       │   ├── RebuildIndexAsyncEvent.class
+│       │   │       │       │   ├── SubscriptionImportedEvent.class
+│       │   │       │       │   └── UserCreatedEvent.class
+│       │   │       │       ├── listener
+│       │   │       │       │   ├── async
+│       │   │       │       │   │   ├── ArticleCreatedAsyncListener.class
+│       │   │       │       │   │   ├── ArticleDeletedAsyncListener.class
+│       │   │       │       │   │   ├── ArticleUpdatedAsyncListener.class
+│       │   │       │       │   │   ├── FaviconUpdateRequestedAsyncListener.class
+│       │   │       │       │   │   ├── RebuildIndexAsyncListener.class
+│       │   │       │       │   │   └── SubscriptionImportAsyncListener.class
+│       │   │       │       │   └── sync
+│       │   │       │       │       └── DeadEventListener.class
+│       │   │       │       ├── model
+│       │   │       │       │   ├── context
+│       │   │       │       │   │   └── AppContext.class
+│       │   │       │       │   └── jpa
+│       │   │       │       │       ├── Article.class
+│       │   │       │       │       ├── AuthenticationToken.class
+│       │   │       │       │       ├── BaseFunction.class
+│       │   │       │       │       ├── Category.class
+│       │   │       │       │       ├── Config.class
+│       │   │       │       │       ├── Feed.class
+│       │   │       │       │       ├── FeedSubscription.class
+│       │   │       │       │       ├── FeedSynchronization.class
+│       │   │       │       │       ├── Job.class
+│       │   │       │       │       ├── JobEvent.class
+│       │   │       │       │       ├── Locale.class
+│       │   │       │       │       ├── RoleBaseFunction.class
+│       │   │       │       │       ├── Role.class
+│       │   │       │       │       ├── UserArticle.class
+│       │   │       │       │       └── User.class
+│       │   │       │       ├── service
+│       │   │       │       │   ├── FeedService$1.class
+│       │   │       │       │   ├── FeedService$2.class
+│       │   │       │       │   ├── FeedService.class
+│       │   │       │       │   └── IndexingService.class
+│       │   │       │       └── util
+│       │   │       │           ├── ConfigUtil.class
+│       │   │       │           ├── DirectoryUtil.class
+│       │   │       │           ├── EntityManagerUtil.class
+│       │   │       │           ├── http
+│       │   │       │           │   └── ReaderHttpClient.class
+│       │   │       │           ├── jpa
+│       │   │       │           │   ├── PaginatedList.class
+│       │   │       │           │   ├── PaginatedLists.class
+│       │   │       │           │   └── SortCriteria.class
+│       │   │       │           ├── LuceneUtil$LuceneRunnable.class
+│       │   │       │           ├── LuceneUtil.class
+│       │   │       │           ├── sanitizer
+│       │   │       │           │   ├── ArticleSanitizer$1.class
+│       │   │       │           │   ├── ArticleSanitizer$2.class
+│       │   │       │           │   ├── ArticleSanitizer$3.class
+│       │   │       │           │   ├── ArticleSanitizer.class
+│       │   │       │           │   └── TextSanitizer.class
+│       │   │       │           ├── StreamUtil.class
+│       │   │       │           ├── TransactionUtil.class
+│       │   │       │           └── UserUtil.class
+│       │   │       └── util
+│       │   │           ├── adblock
+│       │   │           │   ├── Helper$1.class
+│       │   │           │   ├── Helper.class
+│       │   │           │   ├── JSEngine.class
+│       │   │           │   ├── Subscription.class
+│       │   │           │   └── SubscriptionParser.class
+│       │   │           ├── AdblockUtil.class
+│       │   │           ├── cert
+│       │   │           │   ├── CertUtil.class
+│       │   │           │   └── TrustAllManager.class
+│       │   │           ├── context
+│       │   │           │   └── ThreadLocalContext.class
+│       │   │           ├── DateUtil.class
+│       │   │           ├── EnvironmentUtil.class
+│       │   │           ├── HttpUtil.class
+│       │   │           ├── jpa
+│       │   │           │   ├── BaseDao.class
+│       │   │           │   ├── DbOpenHelper.class
+│       │   │           │   ├── DialectUtil.class
+│       │   │           │   ├── EMF$1.class
+│       │   │           │   ├── EMF.class
+│       │   │           │   ├── filter
+│       │   │           │   │   ├── FilterColumn.class
+│       │   │           │   │   └── FilterCriteria.class
+│       │   │           │   ├── ManagedProviderConnectionHelper.class
+│       │   │           │   ├── QueryParam.class
+│       │   │           │   ├── ResultMapper.class
+│       │   │           │   ├── SessionUtil.class
+│       │   │           │   └── SuppliedConnectionProviderConnectionHelper.class
+│       │   │           ├── JsonValidationUtil.class
+│       │   │           ├── LocaleUtil.class
+│       │   │           ├── log4j
+│       │   │           │   ├── LogCriteria.class
+│       │   │           │   ├── LogEntry.class
+│       │   │           │   └── MemoryAppender.class
+│       │   │           ├── MessageUtil.class
+│       │   │           ├── mime
+│       │   │           │   ├── MimeType.class
+│       │   │           │   └── MimeTypeUtil.class
+│       │   │           ├── NetworkUtil.class
+│       │   │           ├── ResourceUtil.class
+│       │   │           └── UrlUtil.class
+│       │   ├── db
+│       │   │   └── update
+│       │   │       ├── dbupdate-000-0.sql
+│       │   │       ├── dbupdate-000-1-web.sql
+│       │   │       ├── dbupdate-000-2-test.sql
+│       │   │       ├── dbupdate-001-0.sql
+│       │   │       ├── dbupdate-002-0.sql
+│       │   │       ├── dbupdate-003-0.sql
+│       │   │       ├── dbupdate-004-0.sql
+│       │   │       ├── dbupdate-005-0.sql
+│       │   │       └── dbupdate-006-0.sql
+│       │   ├── messages_fr.properties
+│       │   ├── messages.properties
+│       │   └── META-INF
+│       │       └── persistence.xml
+│       ├── generated-sources
+│       │   └── annotations
+│       ├── generated-test-sources
+│       │   └── test-annotations
+│       ├── maven-archiver
+│       │   └── pom.properties
+│       ├── maven-status
+│       │   └── maven-compiler-plugin
+│       │       ├── compile
+│       │       │   └── default-compile
+│       │       │       ├── createdFiles.lst
+│       │       │       └── inputFiles.lst
+│       │       └── testCompile
+│       │           └── default-testCompile
+│       │               ├── createdFiles.lst
+│       │               └── inputFiles.lst
+│       ├── reader-core-1.6-SNAPSHOT.jar
+│       └── test-classes
+│           ├── com
+│           │   └── sismics
+│           │       ├── reader
+│           │       │   ├── BaseTransactionalTest.class
+│           │       │   └── core
+│           │       │       └── dao
+│           │       │           ├── file
+│           │       │           │   ├── html
+│           │       │           │   │   ├── TestFaviconDownloader.class
+│           │       │           │   │   ├── TestFaviconExtractor$1.class
+│           │       │           │   │   ├── TestFaviconExtractor.class
+│           │       │           │   │   └── TestRssExtractor.class
+│           │       │           │   ├── json
+│           │       │           │   │   └── TestStarredReader.class
+│           │       │           │   ├── opml
+│           │       │           │   │   └── TestOpmlReader.class
+│           │       │           │   └── rss
+│           │       │           │       └── TestRssReader.class
+│           │       │           └── jpa
+│           │       │               └── TestJpa.class
+│           │       └── util
+│           │           ├── TestAdblockUtil.class
+│           │           ├── TestArticleSanitizer.class
+│           │           ├── TestCertUtil$1.class
+│           │           ├── TestCertUtil.class
+│           │           ├── TestDateUtil.class
+│           │           ├── TestNetworkUtil.class
+│           │           ├── TestResourceUtil.class
+│           │           ├── TestTextSanitizer.class
+│           │           └── TestUrlUtil.class
+│           ├── config.properties
+│           ├── feed
+│           │   ├── feed_atom_akewea.xml
+│           │   ├── feed_atom_github_user.xml
+│           │   ├── feed_atom_haverbeke.xml
+│           │   ├── feed_atom_makiko.xml
+│           │   ├── feed_atom_marijnhaverbeke.xml
+│           │   ├── feed_atom_ploum.xml
+│           │   ├── feed_atom_whatif2.xml
+│           │   ├── feed_atom_whatif.xml
+│           │   ├── feed_atom_xkcd.xml
+│           │   ├── feed_error_lemessager.html
+│           │   ├── feed_error_toomanyfatalerror.html
+│           │   ├── feed_rdf_autostrip.xml
+│           │   ├── feed_rdf_lxer.xml
+│           │   ├── feed_rdf_meisalam.xml
+│           │   ├── feed_rdf_oatmeal.xml
+│           │   ├── feed_rss2_apod.xml
+│           │   ├── feed_rss2_bysme.xml
+│           │   ├── feed_rss2_cultiz.xml
+│           │   ├── feed_rss2_developerworks.xml
+│           │   ├── feed_rss2_developpez.xml
+│           │   ├── feed_rss2_dilbert.xml
+│           │   ├── feed_rss2_distractionware2.xml
+│           │   ├── feed_rss2_distractionware.xml
+│           │   ├── feed_rss2_esa.xml
+│           │   ├── feed_rss2_fubiz.xml
+│           │   ├── feed_rss2_gizmodo.gzip
+│           │   ├── feed_rss2_ibox.xml
+│           │   ├── feed_rss2_korben.xml
+│           │   ├── feed_rss2_lemessager.xml
+│           │   ├── feed_rss2_maliki.xml
+│           │   ├── feed_rss2_nasa.xml
+│           │   ├── feed_rss2_nova.xml
+│           │   ├── feed_rss2_ploum.xml
+│           │   ├── feed_rss2_rottentomatoes.xml
+│           │   ├── feed_rss2_slackware.xml
+│           │   ├── feed_rss2_slashdot.xml
+│           │   ├── feed_rss2_spacedaily.xml
+│           │   ├── feed_rss2_space.xml
+│           │   └── feed_rss2_xkcd.xml
+│           ├── google_takeout
+│           │   └── starred.json
+│           ├── hibernate.properties
+│           ├── log4j.properties
+│           ├── lucene
+│           │   ├── korben_data.xml
+│           │   └── techcrunch_data.xml
+│           ├── opml
+│           │   ├── greader_subscriptions.xml
+│           │   ├── liferea_subscriptions.xml
+│           │   └── ttrss_subscriptions.xml
+│           └── page
+│               ├── korben.html
+│               ├── makiko-f.blogspot.fr.html
+│               ├── ploum.html
+│               ├── space.html
+│               └── xkcd.html
+├── reader-distribution-debian
+│   ├── pom.xml
+│   ├── src
+│   │   └── main
+│   │       ├── deb
+│   │       │   └── control
+│   │       │       ├── conffiles
+│   │       │       ├── control
+│   │       │       ├── postinst
+│   │       │       ├── postrm
+│   │       │       ├── preinst
+│   │       │       └── prerm
+│   │       └── package
+│   │           ├── etc
+│   │           │   ├── default
+│   │           │   │   └── reader
+│   │           │   └── init.d
+│   │           │       └── reader
+│   │           └── usr
+│   │               └── share
+│   │                   └── doc
+│   │                       └── reader
+│   │                           ├── copyright
+│   │                           └── README
+│   └── target
+│       ├── classes
+│       │   ├── control
+│       │   │   ├── conffiles
+│       │   │   ├── control
+│       │   │   ├── postinst
+│       │   │   ├── postrm
+│       │   │   ├── preinst
+│       │   │   └── prerm
+│       │   ├── etc
+│       │   │   ├── default
+│       │   │   │   └── reader
+│       │   │   └── init.d
+│       │   │       └── reader
+│       │   └── usr
+│       │       └── share
+│       │           └── doc
+│       │               └── reader
+│       │                   ├── copyright
+│       │                   └── README
+│       └── test-classes
+├── reader-distribution-docker
+│   ├── docker-compose.yml
+│   └── Dockerfile
+├── reader-distribution-mac
+│   ├── pom.xml
+│   ├── src
+│   │   └── main
+│   │       └── osxappbundle
+│   │           ├── JavaApplicationStub
+│   │           └── reader-512.icns
+│   └── target
+│       ├── classes
+│       └── test-classes
+├── reader-distribution-redhat
+│   ├── pom.xml
+│   ├── src
+│   │   └── main
+│   │       ├── package
+│   │       │   └── etc
+│   │       │       ├── init.d
+│   │       │       │   └── reader
+│   │       │       └── sysconfig
+│   │       │           └── reader
+│   │       └── rpm
+│   │           └── script
+│   │               ├── postinstall
+│   │               ├── preinstall
+│   │               └── preremove
+│   └── target
+│       ├── classes
+│       └── test-classes
+├── reader-distribution-standalone
+│   ├── pom.xml
+│   ├── src
+│   │   └── main
+│   │       ├── assembly
+│   │       │   ├── dist.xml
+│   │       │   ├── reader.bat
+│   │       │   └── reader.sh
+│   │       └── java
+│   │           └── com
+│   │               └── sismics
+│   │                   └── reader
+│   │                       └── Standalone.java
+│   └── target
+│       ├── classes
+│       │   └── com
+│       │       └── sismics
+│       │           └── reader
+│       │               └── Standalone.class
+│       └── test-classes
+├── reader-distribution-windows
+│   ├── pom.xml
+│   ├── src
+│   │   └── main
+│   │       ├── launch4j
+│   │       │   ├── LICENSE.txt
+│   │       │   ├── reader-16.ico
+│   │       │   ├── reader-agent-elevated.manifest
+│   │       │   ├── reader-agent-elevated.xml
+│   │       │   ├── reader-agent.properties
+│   │       │   └── reader-agent.xml
+│   │       └── nsis
+│   │           ├── jre-7u21-windows-i586.exe
+│   │           └── reader.nsi
+│   └── target
+│       ├── classes
+│       ├── jre-7u21-windows-i586.exe
+│       ├── LICENSE.txt
+│       ├── reader-16.ico
+│       ├── reader-agent-elevated.manifest
+│       ├── reader-agent-elevated.xml
+│       ├── reader-agent.properties
+│       ├── reader-agent.xml
+│       ├── reader.nsi
+│       └── test-classes
+├── reader-web
+│   ├── pom.xml
+│   ├── src
+│   │   ├── dev
+│   │   │   ├── main
+│   │   │   │   └── webapp
+│   │   │   │       └── web-override.xml
+│   │   │   └── resources
+│   │   │       ├── hibernate.properties
+│   │   │       └── log4j.properties
+│   │   ├── hosted
+│   │   │   └── resources
+│   │   │       ├── hibernate.properties
+│   │   │       └── log4j.properties
+│   │   ├── main
+│   │   │   ├── java
+│   │   │   │   └── com
+│   │   │   │       └── sismics
+│   │   │   │           └── reader
+│   │   │   │               └── rest
+│   │   │   │                   ├── assembler
+│   │   │   │                   │   └── ArticleAssembler.java
+│   │   │   │                   ├── constant
+│   │   │   │                   │   └── BaseFunction.java
+│   │   │   │                   ├── dao
+│   │   │   │                   │   └── ThemeDao.java
+│   │   │   │                   ├── resource
+│   │   │   │                   │   ├── AllResource.java
+│   │   │   │                   │   ├── AppResource.java
+│   │   │   │                   │   ├── ArticleResource.java
+│   │   │   │                   │   ├── BaseResource.java
+│   │   │   │                   │   ├── CategoryResource.java
+│   │   │   │                   │   ├── JobResource.java
+│   │   │   │                   │   ├── LocaleResource.java
+│   │   │   │                   │   ├── SearchResource.java
+│   │   │   │                   │   ├── StarredResource.java
+│   │   │   │                   │   ├── SubscriptionResource.java
+│   │   │   │                   │   ├── TextPlainMessageBodyWriter.java
+│   │   │   │                   │   ├── ThemeResource.java
+│   │   │   │                   │   └── UserResource.java
+│   │   │   │                   └── util
+│   │   │   │                       └── ValidationUtil.java
+│   │   │   ├── resources
+│   │   │   │   ├── config.properties
+│   │   │   │   └── image
+│   │   │   │       └── subscription.png
+│   │   │   └── webapp
+│   │   │       ├── Gruntfile.js
+│   │   │       ├── package.json
+│   │   │       ├── src
+│   │   │       │   ├── favicon.png
+│   │   │       │   ├── images
+│   │   │       │   │   ├── ajax-loader.gif
+│   │   │       │   │   ├── category_add.png
+│   │   │       │   │   ├── category.png
+│   │   │       │   │   ├── edit.png
+│   │   │       │   │   ├── error.png
+│   │   │       │   │   ├── external.png
+│   │   │       │   │   ├── full.png
+│   │   │       │   │   ├── jqueryui
+│   │   │       │   │   │   ├── animated-overlay.gif
+│   │   │       │   │   │   ├── ui-bg_flat_0_aaaaaa_40x100.png
+│   │   │       │   │   │   ├── ui-bg_flat_75_ffffff_40x100.png
+│   │   │       │   │   │   ├── ui-bg_glass_55_fbf9ee_1x400.png
+│   │   │       │   │   │   ├── ui-bg_glass_65_ffffff_1x400.png
+│   │   │       │   │   │   ├── ui-bg_glass_75_dadada_1x400.png
+│   │   │       │   │   │   ├── ui-bg_glass_75_e6e6e6_1x400.png
+│   │   │       │   │   │   ├── ui-bg_glass_95_fef1ec_1x400.png
+│   │   │       │   │   │   ├── ui-bg_highlight-soft_75_cccccc_1x100.png
+│   │   │       │   │   │   ├── ui-icons_222222_256x240.png
+│   │   │       │   │   │   ├── ui-icons_2e83ff_256x240.png
+│   │   │       │   │   │   ├── ui-icons_454545_256x240.png
+│   │   │       │   │   │   ├── ui-icons_888888_256x240.png
+│   │   │       │   │   │   └── ui-icons_cd0a0a_256x240.png
+│   │   │       │   │   ├── list.png
+│   │   │       │   │   ├── loader.gif
+│   │   │       │   │   ├── mime
+│   │   │       │   │   │   ├── application.png
+│   │   │       │   │   │   ├── audio.png
+│   │   │       │   │   │   ├── font.png
+│   │   │       │   │   │   ├── image.png
+│   │   │       │   │   │   ├── package.png
+│   │   │       │   │   │   ├── text.png
+│   │   │       │   │   │   └── video.png
+│   │   │       │   │   ├── narrow.png
+│   │   │       │   │   ├── nostar.png
+│   │   │       │   │   ├── notice.png
+│   │   │       │   │   ├── read.png
+│   │   │       │   │   ├── refresh.png
+│   │   │       │   │   ├── rss_icon.png
+│   │   │       │   │   ├── rssman.png
+│   │   │       │   │   ├── search.png
+│   │   │       │   │   ├── settings.png
+│   │   │       │   │   ├── share
+│   │   │       │   │   │   ├── email.png
+│   │   │       │   │   │   ├── facebook.png
+│   │   │       │   │   │   ├── googleplus.png
+│   │   │       │   │   │   └── twitter.png
+│   │   │       │   │   ├── star.png
+│   │   │       │   │   ├── subscription.png
+│   │   │       │   │   ├── success.png
+│   │   │       │   │   ├── tree_minus.gif
+│   │   │       │   │   ├── tree_plus.gif
+│   │   │       │   │   ├── unread.png
+│   │   │       │   │   ├── warning.png
+│   │   │       │   │   └── wide.png
+│   │   │       │   ├── index.html
+│   │   │       │   ├── javascripts
+│   │   │       │   │   ├── jquery.cookie.js
+│   │   │       │   │   ├── jquery.history.js
+│   │   │       │   │   ├── jquery.i18next.js
+│   │   │       │   │   ├── jquery.js
+│   │   │       │   │   ├── jquery.json.js
+│   │   │       │   │   ├── jquery.less.js
+│   │   │       │   │   ├── jquery.moment.js
+│   │   │       │   │   ├── jquery.numeral.js
+│   │   │       │   │   ├── jquery.qtip.js
+│   │   │       │   │   ├── jquery.throttle.js
+│   │   │       │   │   ├── jquery.toastmessage.js
+│   │   │       │   │   ├── jquery.ui.js
+│   │   │       │   │   ├── jquery.validate.js
+│   │   │       │   │   ├── jquery.visible.js
+│   │   │       │   │   ├── r.about.js
+│   │   │       │   │   ├── r.article.js
+│   │   │       │   │   ├── r.category.js
+│   │   │       │   │   ├── r.feed.js
+│   │   │       │   │   ├── r.main.js
+│   │   │       │   │   ├── r.search.js
+│   │   │       │   │   ├── r.settings.js
+│   │   │       │   │   ├── r.shortcuts.js
+│   │   │       │   │   ├── r.subscription.js
+│   │   │       │   │   ├── r.theme.js
+│   │   │       │   │   ├── r.user.js
+│   │   │       │   │   ├── r.util.js
+│   │   │       │   │   └── r.wizard.js
+│   │   │       │   ├── locales
+│   │   │       │   │   ├── messages.da.js
+│   │   │       │   │   ├── messages.de.js
+│   │   │       │   │   ├── messages.en.js
+│   │   │       │   │   ├── messages.fr.js
+│   │   │       │   │   ├── messages.it.js
+│   │   │       │   │   ├── messages.ja.js
+│   │   │       │   │   ├── messages.ko.js
+│   │   │       │   │   ├── messages.zh-CN.js
+│   │   │       │   │   ├── messages.zh-HK.js
+│   │   │       │   │   ├── messages.zh.js
+│   │   │       │   │   └── messages.zh-TW.js
+│   │   │       │   └── stylesheets
+│   │   │       │       ├── _desktop.less
+│   │   │       │       ├── _general.less
+│   │   │       │       ├── jquery.qtip.css
+│   │   │       │       ├── _jquery.toastmessage.less
+│   │   │       │       ├── jquery.ui.css
+│   │   │       │       ├── loader.css
+│   │   │       │       ├── main.less
+│   │   │       │       ├── _mixins.less
+│   │   │       │       ├── _smartphone.less
+│   │   │       │       ├── _smartphone-small.less
+│   │   │       │       └── theme
+│   │   │       │           ├── dark.less
+│   │   │       │           ├── default.less
+│   │   │       │           └── highcontrast.less
+│   │   │       └── WEB-INF
+│   │   │           └── web.xml
+│   │   ├── prod
+│   │   │   └── resources
+│   │   │       └── log4j.properties
+│   │   └── test
+│   │       ├── java
+│   │       │   └── com
+│   │       │       └── sismics
+│   │       │           └── reader
+│   │       │               └── rest
+│   │       │                   ├── TestAllResource.java
+│   │       │                   ├── TestAppResource.java
+│   │       │                   ├── TestCategoryResource.java
+│   │       │                   ├── TestJobResource.java
+│   │       │                   ├── TestLocaleResource.java
+│   │       │                   ├── TestSearchResource.java
+│   │       │                   ├── TestSecurity.java
+│   │       │                   ├── TestStarredResource.java
+│   │       │                   ├── TestSubscriptionResource.java
+│   │       │                   ├── TestThemeResource.java
+│   │       │                   └── TestUserResource.java
+│   │       └── resources
+│   │           ├── hibernate.properties
+│   │           ├── http
+│   │           │   └── feeds
+│   │           │       ├── androiddev.xml
+│   │           │       ├── bigpicture.xml
+│   │           │       ├── deleted
+│   │           │       │   ├── deleted0.xml
+│   │           │       │   ├── deleted1.xml
+│   │           │       │   └── deleted2.xml
+│   │           │       ├── explosm.xml
+│   │           │       ├── future_date.xml
+│   │           │       ├── issue_119.xml
+│   │           │       ├── korben2.xml
+│   │           │       ├── korben.xml
+│   │           │       ├── qc.xml
+│   │           │       ├── saturdaymorning.xml
+│   │           │       ├── scientopia.xml
+│   │           │       ├── slashdot.xml
+│   │           │       └── xkcd.xml
+│   │           ├── import
+│   │           │   ├── greader_subscriptions.xml
+│   │           │   ├── issue_110@gmail.com-takeout.zip
+│   │           │   └── test@gmail.com-takeout.zip
+│   │           ├── log4j.properties
+│   │           └── stylesheets
+│   │               └── theme
+│   │                   ├── default.less
+│   │                   └── highcontrast.less
+│   ├── target
+│   │   ├── classes
+│   │   │   ├── com
+│   │   │   │   └── sismics
+│   │   │   │       └── reader
+│   │   │   │           └── rest
+│   │   │   │               ├── assembler
+│   │   │   │               │   └── ArticleAssembler.class
+│   │   │   │               ├── constant
+│   │   │   │               │   └── BaseFunction.class
+│   │   │   │               ├── dao
+│   │   │   │               │   └── ThemeDao.class
+│   │   │   │               ├── resource
+│   │   │   │               │   ├── AllResource.class
+│   │   │   │               │   ├── AppResource.class
+│   │   │   │               │   ├── ArticleResource.class
+│   │   │   │               │   ├── BaseResource.class
+│   │   │   │               │   ├── CategoryResource.class
+│   │   │   │               │   ├── JobResource.class
+│   │   │   │               │   ├── LocaleResource.class
+│   │   │   │               │   ├── SearchResource.class
+│   │   │   │               │   ├── StarredResource.class
+│   │   │   │               │   ├── SubscriptionResource.class
+│   │   │   │               │   ├── TextPlainMessageBodyWriter.class
+│   │   │   │               │   ├── ThemeResource.class
+│   │   │   │               │   └── UserResource.class
+│   │   │   │               └── util
+│   │   │   │                   └── ValidationUtil.class
+│   │   │   ├── config.properties
+│   │   │   ├── hibernate.properties
+│   │   │   ├── image
+│   │   │   │   └── subscription.png
+│   │   │   └── log4j.properties
+│   │   ├── generated-sources
+│   │   │   └── annotations
+│   │   ├── generated-test-sources
+│   │   │   └── test-annotations
+│   │   ├── maven-archiver
+│   │   │   └── pom.properties
+│   │   ├── maven-status
+│   │   │   └── maven-compiler-plugin
+│   │   │       ├── compile
+│   │   │       │   └── default-compile
+│   │   │       │       ├── createdFiles.lst
+│   │   │       │       └── inputFiles.lst
+│   │   │       └── testCompile
+│   │   │           └── default-testCompile
+│   │   │               ├── createdFiles.lst
+│   │   │               └── inputFiles.lst
+│   │   ├── reader-web-1.6-SNAPSHOT
+│   │   │   ├── Gruntfile.js
+│   │   │   ├── META-INF
+│   │   │   ├── package.json
+│   │   │   ├── src
+│   │   │   │   ├── favicon.png
+│   │   │   │   ├── images
+│   │   │   │   │   ├── ajax-loader.gif
+│   │   │   │   │   ├── category_add.png
+│   │   │   │   │   ├── category.png
+│   │   │   │   │   ├── edit.png
+│   │   │   │   │   ├── error.png
+│   │   │   │   │   ├── external.png
+│   │   │   │   │   ├── full.png
+│   │   │   │   │   ├── jqueryui
+│   │   │   │   │   │   ├── animated-overlay.gif
+│   │   │   │   │   │   ├── ui-bg_flat_0_aaaaaa_40x100.png
+│   │   │   │   │   │   ├── ui-bg_flat_75_ffffff_40x100.png
+│   │   │   │   │   │   ├── ui-bg_glass_55_fbf9ee_1x400.png
+│   │   │   │   │   │   ├── ui-bg_glass_65_ffffff_1x400.png
+│   │   │   │   │   │   ├── ui-bg_glass_75_dadada_1x400.png
+│   │   │   │   │   │   ├── ui-bg_glass_75_e6e6e6_1x400.png
+│   │   │   │   │   │   ├── ui-bg_glass_95_fef1ec_1x400.png
+│   │   │   │   │   │   ├── ui-bg_highlight-soft_75_cccccc_1x100.png
+│   │   │   │   │   │   ├── ui-icons_222222_256x240.png
+│   │   │   │   │   │   ├── ui-icons_2e83ff_256x240.png
+│   │   │   │   │   │   ├── ui-icons_454545_256x240.png
+│   │   │   │   │   │   ├── ui-icons_888888_256x240.png
+│   │   │   │   │   │   └── ui-icons_cd0a0a_256x240.png
+│   │   │   │   │   ├── list.png
+│   │   │   │   │   ├── loader.gif
+│   │   │   │   │   ├── mime
+│   │   │   │   │   │   ├── application.png
+│   │   │   │   │   │   ├── audio.png
+│   │   │   │   │   │   ├── font.png
+│   │   │   │   │   │   ├── image.png
+│   │   │   │   │   │   ├── package.png
+│   │   │   │   │   │   ├── text.png
+│   │   │   │   │   │   └── video.png
+│   │   │   │   │   ├── narrow.png
+│   │   │   │   │   ├── nostar.png
+│   │   │   │   │   ├── notice.png
+│   │   │   │   │   ├── read.png
+│   │   │   │   │   ├── refresh.png
+│   │   │   │   │   ├── rss_icon.png
+│   │   │   │   │   ├── rssman.png
+│   │   │   │   │   ├── search.png
+│   │   │   │   │   ├── settings.png
+│   │   │   │   │   ├── share
+│   │   │   │   │   │   ├── email.png
+│   │   │   │   │   │   ├── facebook.png
+│   │   │   │   │   │   ├── googleplus.png
+│   │   │   │   │   │   └── twitter.png
+│   │   │   │   │   ├── star.png
+│   │   │   │   │   ├── subscription.png
+│   │   │   │   │   ├── success.png
+│   │   │   │   │   ├── tree_minus.gif
+│   │   │   │   │   ├── tree_plus.gif
+│   │   │   │   │   ├── unread.png
+│   │   │   │   │   ├── warning.png
+│   │   │   │   │   └── wide.png
+│   │   │   │   ├── index.html
+│   │   │   │   ├── javascripts
+│   │   │   │   │   ├── jquery.cookie.js
+│   │   │   │   │   ├── jquery.history.js
+│   │   │   │   │   ├── jquery.i18next.js
+│   │   │   │   │   ├── jquery.js
+│   │   │   │   │   ├── jquery.json.js
+│   │   │   │   │   ├── jquery.less.js
+│   │   │   │   │   ├── jquery.moment.js
+│   │   │   │   │   ├── jquery.numeral.js
+│   │   │   │   │   ├── jquery.qtip.js
+│   │   │   │   │   ├── jquery.throttle.js
+│   │   │   │   │   ├── jquery.toastmessage.js
+│   │   │   │   │   ├── jquery.ui.js
+│   │   │   │   │   ├── jquery.validate.js
+│   │   │   │   │   ├── jquery.visible.js
+│   │   │   │   │   ├── r.about.js
+│   │   │   │   │   ├── r.article.js
+│   │   │   │   │   ├── r.category.js
+│   │   │   │   │   ├── r.feed.js
+│   │   │   │   │   ├── r.main.js
+│   │   │   │   │   ├── r.search.js
+│   │   │   │   │   ├── r.settings.js
+│   │   │   │   │   ├── r.shortcuts.js
+│   │   │   │   │   ├── r.subscription.js
+│   │   │   │   │   ├── r.theme.js
+│   │   │   │   │   ├── r.user.js
+│   │   │   │   │   ├── r.util.js
+│   │   │   │   │   └── r.wizard.js
+│   │   │   │   ├── locales
+│   │   │   │   │   ├── messages.da.js
+│   │   │   │   │   ├── messages.de.js
+│   │   │   │   │   ├── messages.en.js
+│   │   │   │   │   ├── messages.fr.js
+│   │   │   │   │   ├── messages.it.js
+│   │   │   │   │   ├── messages.ja.js
+│   │   │   │   │   ├── messages.ko.js
+│   │   │   │   │   ├── messages.zh-CN.js
+│   │   │   │   │   ├── messages.zh-HK.js
+│   │   │   │   │   ├── messages.zh.js
+│   │   │   │   │   └── messages.zh-TW.js
+│   │   │   │   └── stylesheets
+│   │   │   │       ├── _desktop.less
+│   │   │   │       ├── _general.less
+│   │   │   │       ├── jquery.qtip.css
+│   │   │   │       ├── _jquery.toastmessage.less
+│   │   │   │       ├── jquery.ui.css
+│   │   │   │       ├── loader.css
+│   │   │   │       ├── main.less
+│   │   │   │       ├── _mixins.less
+│   │   │   │       ├── _smartphone.less
+│   │   │   │       ├── _smartphone-small.less
+│   │   │   │       └── theme
+│   │   │   │           ├── dark.less
+│   │   │   │           ├── default.less
+│   │   │   │           └── highcontrast.less
+│   │   │   └── WEB-INF
+│   │   │       ├── classes
+│   │   │       │   ├── com
+│   │   │       │   │   └── sismics
+│   │   │       │   │       └── reader
+│   │   │       │   │           └── rest
+│   │   │       │   │               ├── assembler
+│   │   │       │   │               │   └── ArticleAssembler.class
+│   │   │       │   │               ├── constant
+│   │   │       │   │               │   └── BaseFunction.class
+│   │   │       │   │               ├── dao
+│   │   │       │   │               │   └── ThemeDao.class
+│   │   │       │   │               ├── resource
+│   │   │       │   │               │   ├── AllResource.class
+│   │   │       │   │               │   ├── AppResource.class
+│   │   │       │   │               │   ├── ArticleResource.class
+│   │   │       │   │               │   ├── BaseResource.class
+│   │   │       │   │               │   ├── CategoryResource.class
+│   │   │       │   │               │   ├── JobResource.class
+│   │   │       │   │               │   ├── LocaleResource.class
+│   │   │       │   │               │   ├── SearchResource.class
+│   │   │       │   │               │   ├── StarredResource.class
+│   │   │       │   │               │   ├── SubscriptionResource.class
+│   │   │       │   │               │   ├── TextPlainMessageBodyWriter.class
+│   │   │       │   │               │   ├── ThemeResource.class
+│   │   │       │   │               │   └── UserResource.class
+│   │   │       │   │               └── util
+│   │   │       │   │                   └── ValidationUtil.class
+│   │   │       │   ├── config.properties
+│   │   │       │   ├── hibernate.properties
+│   │   │       │   ├── image
+│   │   │       │   │   └── subscription.png
+│   │   │       │   └── log4j.properties
+│   │   │       ├── lib
+│   │   │       │   ├── activation-1.1.jar
+│   │   │       │   ├── antlr-2.7.7.jar
+│   │   │       │   ├── c3p0-0.9.2.1.jar
+│   │   │       │   ├── commons-compress-1.18.jar
+│   │   │       │   ├── commons-io-2.1.jar
+│   │   │       │   ├── commons-lang-2.6.jar
+│   │   │       │   ├── dom4j-1.6.1.jar
+│   │   │       │   ├── guava-14.0.jar
+│   │   │       │   ├── hibernate-c3p0-4.2.21.Final.jar
+│   │   │       │   ├── hibernate-commons-annotations-4.0.2.Final.jar
+│   │   │       │   ├── hibernate-core-4.2.21.Final.jar
+│   │   │       │   ├── hibernate-entitymanager-4.2.21.Final.jar
+│   │   │       │   ├── hibernate-jpa-2.0-api-1.0.1.Final.jar
+│   │   │       │   ├── hsqldb-2.3.0.jar
+│   │   │       │   ├── jackson-core-asl-1.7.1.jar
+│   │   │       │   ├── jackson-jaxrs-1.9.2.jar
+│   │   │       │   ├── jackson-mapper-asl-1.7.1.jar
+│   │   │       │   ├── jackson-xc-1.9.2.jar
+│   │   │       │   ├── jakarta-regexp-1.4.jar
+│   │   │       │   ├── javassist-3.18.1-GA.jar
+│   │   │       │   ├── jaxb-api-2.2.2.jar
+│   │   │       │   ├── jaxb-impl-2.2.3-1.jar
+│   │   │       │   ├── jbcrypt-0.3m.jar
+│   │   │       │   ├── jboss-logging-3.1.0.GA.jar
+│   │   │       │   ├── jboss-transaction-api_1.1_spec-1.0.1.Final.jar
+│   │   │       │   ├── jcl-over-slf4j-1.6.6.jar
+│   │   │       │   ├── jersey-bundle-1.19.4.jar
+│   │   │       │   ├── jersey-core-1.19.4.jar
+│   │   │       │   ├── jersey-json-1.19.4.jar
+│   │   │       │   ├── jersey-multipart-1.19.4.jar
+│   │   │       │   ├── jersey-server-1.19.4.jar
+│   │   │       │   ├── jettison-1.1.jar
+│   │   │       │   ├── joda-time-2.2.jar
+│   │   │       │   ├── jsr305-3.0.2.jar
+│   │   │       │   ├── jsr311-api-1.1.1.jar
+│   │   │       │   ├── log4j-1.2.16.jar
+│   │   │       │   ├── lucene-analyzers-common-4.2.0.jar
+│   │   │       │   ├── lucene-core-4.2.0.jar
+│   │   │       │   ├── lucene-grouping-4.2.0.jar
+│   │   │       │   ├── lucene-highlighter-4.2.0.jar
+│   │   │       │   ├── lucene-memory-4.2.0.jar
+│   │   │       │   ├── lucene-queries-4.2.0.jar
+│   │   │       │   ├── lucene-queryparser-4.2.0.jar
+│   │   │       │   ├── lucene-sandbox-4.2.0.jar
+│   │   │       │   ├── mchange-commons-java-0.2.3.4.jar
+│   │   │       │   ├── mimepull-1.9.3.jar
+│   │   │       │   ├── owasp-java-html-sanitizer-r156.jar
+│   │   │       │   ├── postgresql-9.4.1212.jre7.jar
+│   │   │       │   ├── reader-core-1.6-SNAPSHOT.jar
+│   │   │       │   ├── reader-web-common-1.6-SNAPSHOT.jar
+│   │   │       │   ├── slf4j-api-1.6.4.jar
+│   │   │       │   ├── slf4j-log4j12-1.6.4.jar
+│   │   │       │   ├── stax-api-1.0.1.jar
+│   │   │       │   ├── stax-api-1.0-2.jar
+│   │   │       │   ├── tagsoup-1.2.1.jar
+│   │   │       │   └── weupnp-0.1.2.jar
+│   │   │       └── web.xml
+│   │   ├── reader-web-1.6-SNAPSHOT.war
+│   │   └── test-classes
+│   │       ├── com
+│   │       │   └── sismics
+│   │       │       └── reader
+│   │       │           └── rest
+│   │       │               ├── TestAllResource.class
+│   │       │               ├── TestAppResource.class
+│   │       │               ├── TestCategoryResource.class
+│   │       │               ├── TestJobResource.class
+│   │       │               ├── TestLocaleResource.class
+│   │       │               ├── TestSearchResource.class
+│   │       │               ├── TestSecurity.class
+│   │       │               ├── TestStarredResource.class
+│   │       │               ├── TestSubscriptionResource.class
+│   │       │               ├── TestThemeResource.class
+│   │       │               └── TestUserResource.class
+│   │       ├── hibernate.properties
+│   │       ├── http
+│   │       │   └── feeds
+│   │       │       ├── androiddev.xml
+│   │       │       ├── bigpicture.xml
+│   │       │       ├── deleted
+│   │       │       │   ├── deleted0.xml
+│   │       │       │   ├── deleted1.xml
+│   │       │       │   └── deleted2.xml
+│   │       │       ├── explosm.xml
+│   │       │       ├── future_date.xml
+│   │       │       ├── issue_119.xml
+│   │       │       ├── korben2.xml
+│   │       │       ├── korben.xml
+│   │       │       ├── qc.xml
+│   │       │       ├── saturdaymorning.xml
+│   │       │       ├── scientopia.xml
+│   │       │       ├── slashdot.xml
+│   │       │       └── xkcd.xml
+│   │       ├── import
+│   │       │   ├── greader_subscriptions.xml
+│   │       │   ├── issue_110@gmail.com-takeout.zip
+│   │       │   └── test@gmail.com-takeout.zip
+│   │       ├── log4j.properties
+│   │       └── stylesheets
+│   │           └── theme
+│   │               ├── default.less
+│   │               └── highcontrast.less
+│   └── tree_struct.txt
+├── reader-web-common
+│   ├── pom.xml
+│   ├── src
+│   │   ├── main
+│   │   │   └── java
+│   │   │       └── com
+│   │   │           └── sismics
+│   │   │               ├── rest
+│   │   │               │   ├── exception
+│   │   │               │   │   ├── ClientException.java
+│   │   │               │   │   ├── ForbiddenClientException.java
+│   │   │               │   │   └── ServerException.java
+│   │   │               │   ├── resource
+│   │   │               │   │   └── GenericExceptionMapper.java
+│   │   │               │   └── util
+│   │   │               │       ├── JsonUtil.java
+│   │   │               │       └── ValidationUtil.java
+│   │   │               ├── security
+│   │   │               │   ├── AnonymousPrincipal.java
+│   │   │               │   ├── IPrincipal.java
+│   │   │               │   └── UserPrincipal.java
+│   │   │               └── util
+│   │   │                   └── filter
+│   │   │                       ├── HeaderBasedSecurityFilter.java
+│   │   │                       ├── RequestContextFilter.java
+│   │   │                       ├── SecurityFilter.java
+│   │   │                       └── TokenBasedSecurityFilter.java
+│   │   └── test
+│   │       └── java
+│   │           └── com
+│   │               └── sismics
+│   │                   └── reader
+│   │                       └── rest
+│   │                           ├── BaseJerseyTest.java
+│   │                           ├── descriptor
+│   │                           │   └── JerseyTestWebAppDescriptorFactory.java
+│   │                           ├── filter
+│   │                           │   └── CookieAuthenticationFilter.java
+│   │                           └── util
+│   │                               └── TestValidationUtil.java
+│   └── target
+│       ├── classes
+│       │   └── com
+│       │       └── sismics
+│       │           ├── rest
+│       │           │   ├── exception
+│       │           │   │   ├── ClientException.class
+│       │           │   │   ├── ForbiddenClientException.class
+│       │           │   │   └── ServerException.class
+│       │           │   ├── resource
+│       │           │   │   └── GenericExceptionMapper.class
+│       │           │   └── util
+│       │           │       ├── JsonUtil.class
+│       │           │       └── ValidationUtil.class
+│       │           ├── security
+│       │           │   ├── AnonymousPrincipal.class
+│       │           │   ├── IPrincipal.class
+│       │           │   └── UserPrincipal.class
+│       │           └── util
+│       │               └── filter
+│       │                   ├── HeaderBasedSecurityFilter.class
+│       │                   ├── RequestContextFilter.class
+│       │                   ├── SecurityFilter.class
+│       │                   └── TokenBasedSecurityFilter.class
+│       ├── generated-sources
+│       │   └── annotations
+│       ├── generated-test-sources
+│       │   └── test-annotations
+│       ├── maven-archiver
+│       │   └── pom.properties
+│       ├── maven-status
+│       │   └── maven-compiler-plugin
+│       │       ├── compile
+│       │       │   └── default-compile
+│       │       │       ├── createdFiles.lst
+│       │       │       └── inputFiles.lst
+│       │       └── testCompile
+│       │           └── default-testCompile
+│       │               ├── createdFiles.lst
+│       │               └── inputFiles.lst
+│       ├── reader-web-common-1.6-SNAPSHOT.jar
+│       ├── reader-web-common-1.6-SNAPSHOT-tests.jar
+│       └── test-classes
+│           └── com
+│               └── sismics
+│                   └── reader
+│                       └── rest
+│                           ├── BaseJerseyTest.class
+│                           ├── descriptor
+│                           │   └── JerseyTestWebAppDescriptorFactory.class
+│                           ├── filter
+│                           │   └── CookieAuthenticationFilter.class
+│                           └── util
+│                               └── TestValidationUtil.class
+├── reader.xml
+├── README.md
+└── rssman.ai
+
+441 directories, 1195 files

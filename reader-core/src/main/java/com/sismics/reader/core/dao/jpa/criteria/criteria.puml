@@ -1,0 +1,112 @@
+@startuml
+class UserArticleCriteria{
+- userId : String
+- feedId : String
+- visible : boolean
+- subscribed : boolean
+- feedSubscriptionId : String
+- categoryId : String
+- unread : boolean
+- starred : boolean
+- articleId : String
+- articleIdIn : List<String>
+- userArticleId : String
+- articlePublicationDateMax : Date
+- userArticleStarredDateMax : Date
+- articleIdMax : String
+- userArticleIdMax : String
+- fetchAllFeedSubscription : boolean
++ getUserId() : String
++ setUserId(userId : String) : UserArticleCriteria
++ getFeedId() : String
++ setFeedId(feedId : String) : UserArticleCriteria
++ isVisible() : boolean
++ setVisible(visible : boolean) : UserArticleCriteria
++ isSubscribed() : boolean
++ setSubscribed(subscribed : boolean) : UserArticleCriteria
++ getFeedSubscriptionId() : String
++ setFeedSubscriptionId(feedSubscriptionId : String) : UserArticleCriteria
++ isUnread() : boolean
++ setUnread(unread : boolean) : UserArticleCriteria
++ getCategoryId() : String
++ setCategoryId(categoryId : String) : UserArticleCriteria
++ isStarred() : boolean
++ setStarred(starred : boolean) : UserArticleCriteria
++ getArticleId() : String
++ setArticleId(articleId : String) : UserArticleCriteria
++ getArticleIdIn() : List<String>
++ setArticleIdIn(articleIdIn : List<String>) : UserArticleCriteria
++ getUserArticleId() : String
++ setUserArticleId(userArticleId : String) : UserArticleCriteria
++ getArticlePublicationDateMax() : Date
++ setArticlePublicationDateMax(articlePublicationDateMax : Date) : UserArticleCriteria
++ getUserArticleStarredDateMax() : Date
++ setUserArticleStarredDateMax(userArticleStarredDateMax : Date) : UserArticleCriteria
++ getArticleIdMax() : String
++ setArticleIdMax(articleIdMax : String) : UserArticleCriteria
++ getUserArticleIdMax() : String
++ setUserArticleIdMax(userArticleIdMax : String) : UserArticleCriteria
++ isFetchAllFeedSubscription() : boolean
++ setFetchAllFeedSubscription(fetchAllFeedSubscription : boolean) : UserArticleCriteria
+}
+class UserCriteria{
+}
+class FeedCriteria{
+- feedUrl : String
+- withUserSubscription : boolean
++ getFeedUrl() : String
++ setFeedUrl(feedUrl : String) : FeedCriteria
++ isWithUserSubscription() : boolean
++ setWithUserSubscription(withUserSubscription : boolean) : FeedCriteria
+}
+class JobEventCriteria{
+- jobId : String
++ getJobId() : String
++ setJobId(jobId : String) : JobEventCriteria
+}
+class JobCriteria{
+- userId : String
++ getUserId() : String
++ setUserId(userId : String) : JobCriteria
+}
+class FeedSubscriptionCriteria{
+- id : String
+- userId : String
+- feedId : String
+- categoryId : String
+- feedUrl : String
+- unread : boolean
++ getId() : String
++ setId(id : String) : FeedSubscriptionCriteria
++ getUserId() : String
++ setUserId(userId : String) : FeedSubscriptionCriteria
++ getFeedId() : String
++ setFeedId(feedId : String) : FeedSubscriptionCriteria
++ getCategoryId() : String
++ setCategoryId(categoryId : String) : FeedSubscriptionCriteria
++ getFeedUrl() : String
++ setFeedUrl(feedUrl : String) : FeedSubscriptionCriteria
++ isUnread() : boolean
++ setUnread(unread : boolean) : FeedSubscriptionCriteria
+}
+class ArticleCriteria{
+- id : String
+- guidIn : List<String>
+- title : String
+- url : String
+- publicationDateMin : Date
+- feedId : String
++ getId() : String
++ setId(id : String) : ArticleCriteria
++ getGuidIn() : List<String>
++ setGuidIn(guidIn : List<String>) : ArticleCriteria
++ getTitle() : String
++ setTitle(title : String) : ArticleCriteria
++ getUrl() : String
++ setUrl(url : String) : ArticleCriteria
++ getPublicationDateMin() : Date
++ setPublicationDateMin(publicationDateMin : Date) : ArticleCriteria
++ getFeedId() : String
++ setFeedId(feedId : String) : ArticleCriteria
+}
+@enduml

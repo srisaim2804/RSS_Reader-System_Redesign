@@ -1,0 +1,61 @@
+@startuml
+class OpmlReader {
+  - {static} log : Logger
+  - content : String
+  - rootOutline : Outline
+  - currentOutline : Outline
+  - currentElement : Element
+  - elementStack : Stack<Element>
+  - outlineStack : Stack<Outline>
+  + OpmlReader()
+  + read(is : InputStream) : void
+  + startElement(uri : String, localName : String, qName : String, attributes : Attributes) : void
+  + endElement(uri : String, localName : String, qName : String) : void
+  - pushElement(newElement : Element) : void
+  - popElement() : void
+  + characters(ch : char[], start : int, length : int) : void
+  + getOutlineList() : List<Outline>
+}
+
+OpmlReader --|> DefaultHandler
+OpmlReader "1" -- "1" Element
+OpmlReader "1" -- "0..*" Outline
+
+class OpmlFlattener {
+  + {static} flatten(outlineList : List<Outline>) : Map<String, List<Outline>>
+  - {static} flatten(outlineTree : List<Outline>, outlineMap : Map<String, List<Outline>>, prefix : String) : void
+  - {static} getPrefix(outline : Outline, prefix : String) : String
+}
+
+OpmlFlattener "1" -- "*" Outline
+
+class Outline {
+  - text : String
+  - title : String
+  - type : String
+  - xmlUrl : String
+  - htmlUrl : String
+  - outlineList : List<Outline>
+  + Outline()
+  + getText() : String
+  + setText(text : String) : void
+  + getTitle() : String
+  + setTitle(title : String) : void
+  + getType() : String
+  + setType(type : String) : void
+  + getXmlUrl() : String
+  + setXmlUrl(xmlUrl : String) : void
+  + getHtmlUrl() : String
+  + setHtmlUrl(htmlUrl : String) : void
+  + getOutlineList() : List<Outline>
+}
+
+Outline "1" -- "0..*" Outline : outlineList (recursive)
+
+enum Element {
+  UNKNOWN
+  OPML
+  BODY
+  OUTLINE
+}
+@enduml

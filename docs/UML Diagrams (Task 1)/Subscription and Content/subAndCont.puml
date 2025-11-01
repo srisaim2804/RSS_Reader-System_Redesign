@@ -1,0 +1,453 @@
+@startuml Subscription and Content
+
+package reader.core{
+    package dao{
+        package jpa{
+            class FeedSubscriptionDao{
+                # getQueryParam(criteria : FeedSubscriptionCriteria, filterCriteria : FilterCriteria) : QueryParam
+                + create(feedSubscription : FeedSubscription) : String
+                + update(feedSubscription : FeedSubscription) : FeedSubscription
+                ' + updateUnreadCount(id : String, unreadCount : Integer) : void
+                ' + reorder(feedSubscription : FeedSubscription, order : int) : void
+                + delete(id : String) : void
+                + getFeedSubscription(id : String, userId : String) : FeedSubscription
+                ' + findByCategory(categoryId : String) : List<FeedSubscription>
+                ' + getCategoryCount(categoryId : String, userId : String) : int
+            }
+
+            class FeedDao{
+                # getQueryParam(criteria : FeedCriteria, filterCriteria : FilterCriteria) : QueryParam
+                + create(feed : Feed) : String
+                + delete(id : String) : void
+                + getByRssUrl(rssUrl : String) : Feed
+                ' + update(feed : Feed) : Feed
+            }
+
+            class ArticleDao{
+                # getQueryParam(criteria : ArticleCriteria, filterCriteria : FilterCriteria) : QueryParam
+                + create(article : Article) : String
+                + update(article : Article) : Article
+                + findAll() : List<Article>
+                ' + delete(id : String) : void
+            }
+            ArticleDao --|> BaseDao
+            FeedDao --|> BaseDao
+            FeedSubscriptionDao --|> BaseDao
+        }
+
+        package jpa.dto{
+            class FeedSubscriptionDto{
+                - id : String
+                - feedSubscriptionTitle : String
+                - feedTitle : String
+                - userId : String
+                - feedId : String
+                - feedRssUrl : String
+                - feedUrl : String
+                - feedDescription : String
+                ' - unreadUserArticleCount : Integer
+                ' - synchronizationFailCount : Integer
+                ' - createDate : Date
+                ' - categoryId : String
+                ' - categoryParentId : String
+                ' - categoryName : String
+                ' - categoryFolded : boolean
+                ' + getId() : String
+                ' + setId(id : String) : void
+                ' + getFeedSubscriptionTitle() : String
+                ' + setFeedSubscriptionTitle(feedSubscriptionTitle : String) : void
+                ' + getUserId() : String
+                ' + setUserId(userId : String) : void
+                ' + getFeedId() : String
+                ' + setFeedId(feedId : String) : void
+                ' + getFeedRssUrl() : String
+                ' + setFeedRssUrl(feedRssUrl : String) : void
+                ' + getFeedUrl() : String
+                ' + setFeedUrl(feedUrl : String) : void
+                ' + getFeedDescription() : String
+                ' + setFeedDescription(feedDescription : String) : void
+                ' + getUnreadUserArticleCount() : Integer
+                ' + setUnreadUserArticleCount(unreadUserArticleCount : Integer) : void
+                ' + getCategoryId() : String
+                ' + setCategoryId(categoryId : String) : void
+                ' + getCategoryParentId() : String
+                ' + setCategoryParentId(categoryParentId : String) : void
+                ' + getCategoryName() : String
+                ' + setCategoryName(categoryName : String) : void
+                ' + isCategoryFolded() : boolean
+                ' + setCategoryFolded(categoryFolded : boolean) : void
+                ' + getFeedTitle() : String
+                ' + setFeedTitle(feedTitle : String) : void
+                ' + getCreateDate() : Date
+                ' + setCreateDate(createDate : Date) : void
+                ' + getSynchronizationFailCount() : Integer
+                ' + setSynchronizationFailCount(synchronizationFailCount : Integer) : void
+            }
+
+            class FeedDto{
+                - id : String
+                - rssUrl : String
+                ' + getId() : String
+                ' + setId(id : String) : void
+                ' + getRssUrl() : String
+                ' + setRssUrl(rssUrl : String) : void
+            }
+
+            class ArticleDto{
+                - id : String
+                - url : String
+                - guid : String
+                - title : String
+                ' - creator : String
+                ' - description : String
+                ' - commentUrl : String
+                ' - commentCount : Integer
+                ' - enclosureUrl : String
+                ' - enclosureCount : Integer
+                ' - enclosureType : String
+                ' - publicationDate : Date
+                ' - createDate : Date
+                - feedId : String
+                ' + getId() : String
+                ' + setId(id : String) : void
+                ' + getUrl() : String
+                ' + setUrl(url : String) : void
+                ' + getGuid() : String
+                ' + setGuid(guid : String) : void
+                ' + getTitle() : String
+                ' + setTitle(title : String) : void
+                ' + getCreator() : String
+                ' + setCreator(creator : String) : void
+                ' + getDescription() : String
+                ' + setDescription(description : String) : void
+                ' + getCommentUrl() : String
+                ' + setCommentUrl(commentUrl : String) : void
+                ' + getCommentCount() : Integer
+                ' + setCommentCount(commentCount : Integer) : void
+                ' + getPublicationDate() : Date
+                ' + setPublicationDate(publicationDate : Date) : void
+                ' + getCreateDate() : Date
+                ' + setCreateDate(createDate : Date) : void
+                ' + getEnclosureUrl() : String
+                ' + setEnclosureUrl(enclosureUrl : String) : void
+                ' + getEnclosureCount() : Integer
+                ' + setEnclosureCount(enclosureCount : Integer) : void
+                ' + getEnclosureType() : String
+                ' + setEnclosureType(enclosureType : String) : void
+                ' + getFeedId() : String
+                ' + setFeedId(feedId : String) : void
+            }
+            FeedSubscriptionDto "*" -- "1" FeedDto : subscribes to
+            FeedDto "1" -- "*" ArticleDto : contains
+        }
+
+        package jpa.Mapper{
+            class FeedMapper{
+            + map(o : Object[]) : FeedDto
+            }
+            FeedMapper --|> ResultMapper
+            class ArticleMapper{
+            + map(o : Object[]) : ArticleDto
+            }
+            ArticleMapper --|> ResultMapper
+            class FeedSubscriptionMapper{
+            + map(o : Object[]) : FeedSubscriptionDto
+            }
+            FeedSubscriptionMapper --|> ResultMapper
+        }
+
+        package file{
+            class OpmlReader {
+                ' - {static} log : Logger
+                - content : String
+                ' - rootOutline : Outline
+                ' - currentOutline : Outline
+                - currentElement : Element
+                ' - elementStack : Stack<Element>
+                ' - outlineStack : Stack<Outline>
+                + OpmlReader()
+                + read(is : InputStream) : void
+                ' + startElement(uri : String, localName : String, qName : String, attributes : Attributes) : void
+                ' + endElement(uri : String, localName : String, qName : String) : void
+                ' - pushElement(newElement : Element) : void
+                ' - popElement() : void
+                ' + characters(ch : char[], start : int, length : int) : void
+                ' + getOutlineList() : List<Outline>
+            }
+        
+            class RssReader {
+                ' - {static} log : Logger
+                ' + {static} DF_RSS : DateTimeFormatter
+                ' + {static} DF_ATOM : DateTimeFormatter
+                ' + {static} DF_DC : DateTimeFormatter
+                - content : String
+                - feed : Feed
+                - article : Article
+                ' - articleList : List<Article>
+                ' - atomLinkList : List<AtomLink>
+                ' - atomArticleLinkList : List<AtomLink>
+                ' - fatalErrorCount : int
+                ' - {static} URI_XML : String
+                ' - {static} URI_ATOM : String
+                ' - {static} URI_RDF : String
+                ' - {static} URI_SLASH : String
+                ' - {static} URI_DC : String
+                ' - {static} URI_CONTENT : String
+                ' - {static} URI_THREAD : String
+                ' - {static} FATAL_ERROR_MAX : int
+                ' - currentElement : Element
+                ' - elementStack : Stack<Element>
+                - feedType : FeedType
+                + RssReader()
+                + readRssFeed(is : InputStream) : void
+                ' + startElement(uri : String, localName : String, qName : String, attributes : Attributes) : void
+                ' + endElement(uri : String, localName : String, qName : String) : void
+                - initFeed() : void
+                ' - pushElement(newElement : Element) : void
+                ' - popElement() : void
+                - validateFeed() : void
+                ' - fixGuid() : void
+                ' + characters(ch : char[], start : int, length : int) : void
+                ' + fatalError(e : SAXParseException) : void
+                - getContent() : String
+                + getFeed() : Feed
+                ' + getArticleList() : List<Article>
+            }
+
+            class XmlReader {
+                - internalInputStreamReader : InputStreamReader
+                ' - {static} HEADER_SIZE : int
+                + XmlReader(in : InputStream, defaultEnc : String)
+                + close() : void
+                + read(cbuf : char[], off : int, len : int) : int
+            }
+            XmlReader --|> Reader
+            OpmlReader --|> DefaultHandler
+            RssReader --|> DefaultHandler
+        }
+    }
+
+    package event{
+        class SubscriptionImportedEvent{
+            - user : User
+            - importFile : File
+            ' + getUser() : User
+            ' + setUser(user : User) : void
+            ' + getImportFile() : File
+            ' + setImportFile(importFile : File) : void
+            ' + toString() : String
+        }
+
+        class ArticleCreatedAsyncEvent{
+            - articleList : List<Article>
+            ' + getArticleList() : List<Article>
+            ' + setArticleList(articleList : List<Article>) : void
+            ' + toString() : String
+        }
+    }
+
+    package model{
+        package jpa{
+            class FeedSubscription{
+                - id : String
+                - userId : String
+                - feedId : String
+                - categoryId : String
+                - title : String
+                ' - order : Integer
+                ' - unreadCount : Integer
+                ' - createDate : Date
+                ' - deleteDate : Date
+                ' + getId() : String
+                ' + setId(id : String) : void
+                ' + getUserId() : String
+                ' + setUserId(userId : String) : void
+                ' + getFeedId() : String
+                ' + setFeedId(feedId : String) : void
+                ' + getCategoryId() : String
+                ' + setCategoryId(categoryId : String) : void
+                ' + getTitle() : String
+                ' + setTitle(title : String) : void
+                ' + getOrder() : Integer
+                ' + setOrder(order : Integer) : void
+                ' + getUnreadCount() : Integer
+                ' + setUnreadCount(unreadCount : Integer) : void
+                ' + getCreateDate() : Date
+                ' + setCreateDate(createDate : Date) : void
+                ' + getDeleteDate() : Date
+                ' + setDeleteDate(deleteDate : Date) : void
+                ' + toString() : String
+            }
+
+            class Feed{
+                - id : String
+                - rssUrl : String
+                - url : String
+                - baseUri : String
+                - title : String
+                ' - language : String
+                ' - description : String
+                ' - createDate : Date
+                ' - lastFetchDate : Date
+                ' - deleteDate : Date
+                + Feed()
+                + Feed(id : String)
+                ' + getId() : String
+                ' + setId(id : String) : void
+                ' + getRssUrl() : String
+                ' + setRssUrl(rssUrl : String) : void
+                ' + getUrl() : String
+                ' + setUrl(url : String) : void
+                ' + getBaseUri() : String
+                ' + setBaseUri(baseUri : String) : void
+                ' + getTitle() : String
+                ' + setTitle(title : String) : void
+                ' + getLanguage() : String
+                ' + setLanguage(language : String) : void
+                ' + getDescription() : String
+                ' + setDescription(description : String) : void
+                ' + getCreateDate() : Date
+                ' + setCreateDate(createDate : Date) : void
+                ' + getLastFetchDate() : Date
+                ' + setLastFetchDate(lastFetchDate : Date) : void
+                ' + getDeleteDate() : Date
+                ' + setDeleteDate(deleteDate : Date) : void
+                ' + toString() : String
+            }
+
+            class Article{
+                - id : String
+                - feedId : String
+                - url : String
+                - baseUri : String
+                - guid : String
+                - title : String
+                ' - creator : String
+                ' - description : String
+                ' - commentUrl : String
+                ' - commentCount : Integer
+                ' - enclosureUrl : String
+                ' - enclosureLength : Integer
+                ' - enclosureType : String
+                ' - publicationDate : Date
+                ' - createDate : Date
+                ' - deleteDate : Date
+                + Article()
+                + Article(id : String)
+                ' + getId() : String
+                ' + setId(id : String) : void
+                ' + getFeedId() : String
+                ' + setFeedId(feedId : String) : void
+                ' + getUrl() : String
+                ' + setUrl(url : String) : void
+                ' + getBaseUri() : String
+                ' + setBaseUri(baseUri : String) : void
+                ' + getGuid() : String
+                ' + setGuid(guid : String) : void
+                ' + getTitle() : String
+                ' + setTitle(title : String) : void
+                ' + getCreator() : String
+                ' + setCreator(creator : String) : void
+                ' + getDescription() : String
+                ' + setDescription(description : String) : void
+                ' + getCommentUrl() : String
+                ' + setCommentUrl(commentUrl : String) : void
+                ' + getCommentCount() : Integer
+                ' + setCommentCount(commentCount : Integer) : void
+                ' + getEnclosureUrl() : String
+                ' + setEnclosureUrl(enclosureUrl : String) : void
+                ' + getEnclosureLength() : Integer
+                ' + setEnclosureLength(enclosureLength : Integer) : void
+                ' + getEnclosureType() : String
+                ' + setEnclosureType(enclosureType : String) : void
+                ' + getPublicationDate() : Date
+                ' + setPublicationDate(publicationDate : Date) : void
+                ' + getCreateDate() : Date
+                ' + setCreateDate(createDate : Date) : void
+                ' + getDeleteDate() : Date
+                ' + setDeleteDate(deleteDate : Date) : void
+                ' + toString() : String
+            }
+        }
+    }
+
+    package listener{
+        class SubscriptionImportAsyncListener{
+            ' - {static} log : Logger
+            ' - {static} FILE_STARRED_JSON : String
+            ' - {static} FILE_SUBSCRIPTIONS_XML : String
+            + onSubscriptionImport(subscriptionImportedEvent : SubscriptionImportedEvent) : void
+            ' - createJob(user : User, importFile : File) : Job
+            - getFeedCount(outlineList : List<Outline>) : long
+            - processImportFile(user : User, importFile : File, job : Job) : void
+            - importOutline(user : User, outlineList : List<Outline>, job : Job) : void
+            - importFeedFromStarred(user : User, feed : Feed, article : Article) : void
+        }
+    }
+
+    package services{
+        class FeedService {
+            ' - {static} log : Logger
+            # startUp() : void
+            # shutDown() : void
+            ' # runOneIteration() : void
+            ' # scheduler() : Scheduler
+            + synchronizeAllFeeds() : void
+            + synchronize(url : String) : Feed
+            - completeArticleList(articleList : List<Article>) : void
+            ' - getArticleToRemove(articleList : List<Article>) : List<Article>
+            ' - getNewerArticleList(articleList : List<Article>, oldestArticle : Article) : List<Article>
+            ' - getOldestArticle(articleList : List<Article>) : Article
+            ' - isFaviconUpdated(feed : Feed) : boolean
+            ' - parseFeedOrPage(url : String, parsePage : boolean) : RssReader
+            ' - logParsingError(url : String, e : Exception) : void
+            + createInitialUserArticle(userId : String, feedSubscription : FeedSubscription) : void
+        }
+    }
+}
+
+package util{
+    class Subscription {
+        + title : String
+        + specialization : String 
+        + url : String 
+        + homepage : String 
+        + prefixes : String[]
+        + author : String 
+    }
+
+    class SubscriptionParser {
+        ' - static final String SUBSCRIPTION
+        ' - static final String TITLE
+        ' - static final String SPECIALIZATION
+        ' - static final String URL
+        ' - static final String HOMEPAGE
+        ' - static final String PREFIXES
+        ' - static final String AUTHOR
+        - subscriptions : List<Subscription> 
+        - Subscription currentSubscription
+        + SubscriptionParser(subscriptions: List<Subscription>)
+        + startElement(uri: String, localName: String, qName: String, attributes: Attributes) : void
+        + endElement(uri: String, localName: String, qName: String) : void
+    }
+
+    SubscriptionParser --|> DefaultHandler
+    SubscriptionParser -- Subscription 
+}
+
+FeedSubscriptionDao "1" --> "*" FeedSubscription
+FeedDao "1" --> "*" Feed
+ArticleDao "1" --> "*" Article
+FeedService --> Feed
+FeedService --> Article
+FeedService --> RssReader
+FeedService --> FeedSubscription
+RssReader "1" -- "1" Feed
+RssReader "1" -- "*" Article
+SubscriptionImportAsyncListener --> SubscriptionImportedEvent : listens to
+SubscriptionImportAsyncListener --> User : processes
+SubscriptionImportAsyncListener --> Feed : imports
+SubscriptionImportAsyncListener --> Article : imports
+ArticleCreatedAsyncEvent "1" *-- "0..*" Article : contains
+SubscriptionImportedEvent -- User : imports
+@enduml

@@ -1,0 +1,136 @@
+@startuml
+class RssReader {
+  - {static} log : Logger
+  + {static} DF_RSS : DateTimeFormatter
+  + {static} DF_ATOM : DateTimeFormatter
+  + {static} DF_DC : DateTimeFormatter
+  - content : String
+  - feed : Feed
+  - article : Article
+  - articleList : List<Article>
+  - atomLinkList : List<AtomLink>
+  - atomArticleLinkList : List<AtomLink>
+  - fatalErrorCount : int
+  - {static} URI_XML : String
+  - {static} URI_ATOM : String
+  - {static} URI_RDF : String
+  - {static} URI_SLASH : String
+  - {static} URI_DC : String
+  - {static} URI_CONTENT : String
+  - {static} URI_THREAD : String
+  - {static} FATAL_ERROR_MAX : int
+  - currentElement : Element
+  - elementStack : Stack<Element>
+  - feedType : FeedType
+  + RssReader()
+  + readRssFeed(is : InputStream) : void
+  + startElement(uri : String, localName : String, qName : String, attributes : Attributes) : void
+  + endElement(uri : String, localName : String, qName : String) : void
+  - initFeed() : void
+  - pushElement(newElement : Element) : void
+  - popElement() : void
+  - validateFeed() : void
+  - fixGuid() : void
+  + characters(ch : char[], start : int, length : int) : void
+  + fatalError(e : SAXParseException) : void
+  - getContent() : String
+  + getFeed() : Feed
+  + getArticleList() : List<Article>
+}
+
+RssReader --|> DefaultHandler
+RssReader "1" -- "1" FeedType
+RssReader "1" -- "*" Element
+RssReader "1" -- "1" Feed
+RssReader "1" -- "*" Article
+' RssReader "1" -- "*" AtomLink
+
+class GuidFixer {
+  + {static} fixGuid(article : Article) : void
+}
+
+class AtomUrlGuesserStrategy {
+  + guessSiteUrl(atomLinkList : List<AtomLink>) : String
+  + guessFeedUrl(atomLinkList : List<AtomLink>) : String
+}
+
+class AtomArticleUrlGuesserStrategy {
+  + guess(atomLinkList : List<AtomLink>) : String
+}
+
+class AtomLink {
+  - rel : String
+  - type : String
+  - href : String
+  + AtomLink(rel : String, type : String, href : String)
+  + getRel() : String
+  + setRel(rel : String) : void
+  + getHref() : String
+  + getType() : String
+  + setType(type : String) : void
+  + setHref(href : String) : void
+}
+
+class XmlReader {
+  - internalInputStreamReader : InputStreamReader
+  - {static} HEADER_SIZE : int
+  + XmlReader(in : InputStream, defaultEnc : String)
+  + close() : void
+  + read(cbuf : char[], off : int, len : int) : int
+}
+
+XmlReader --|> Reader
+
+class AtomArticleCommentUrlGuesserStrategy {
+  + guess(atomLinkList : List<AtomLink>) : String
+}
+
+AtomUrlGuesserStrategy "1" -- "*" AtomLink
+AtomArticleCommentUrlGuesserStrategy "1" -- "*" AtomLink
+AtomArticleUrlGuesserStrategy "1" -- "*" AtomLink
+AtomLink "*" -- "1" RssReader
+
+enum Element {
+  UNKNOWN
+  RSS
+  RSS_CHANNEL
+  RSS_TITLE
+  RSS_LINK
+  RSS_DESCRIPTION
+  RSS_LANGUAGE
+  ITEM
+  ITEM_TITLE
+  ITEM_GUID
+  ITEM_LINK
+  ITEM_COMMENTS
+  ITEM_SLASH_COMMENTS
+  ITEM_DESCRIPTION
+  ITEM_DC_CREATOR
+  ITEM_DC_DATE
+  ITEM_PUB_DATE
+  ITEM_CONTENT_ENCODED
+  ITEM_ENCLOSURE
+  FEED
+  ATOM_TITLE
+  ATOM_SUBTITLE
+  ATOM_LINK
+  ATOM_ID
+  ATOM_UPDATED
+  ENTRY
+  ENTRY_TITLE
+  ENTRY_LINK
+  ENTRY_UPDATED
+  ENTRY_ID
+  ENTRY_SUMMARY
+  ENTRY_CONTENT
+  ENTRY_AUTHOR
+  AUTHOR_NAME
+  RDF
+}
+
+enum FeedType {
+  RSS
+  ATOM
+  RDF
+}
+@enduml

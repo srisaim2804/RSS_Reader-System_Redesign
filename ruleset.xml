@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleset name="Simple Ruleset" xmlns="http://pmd.sourceforge.net/ruleset/1.0.0">
+    <description>Simple PMD ruleset to catch basic code quality issues.</description>
+
+    <!-- Rule to check for unused imports -->
+    <rule ref="category/java/design.xml/UnusedImports"/>
+
+    <!-- Rule to catch empty catch blocks -->
+    <rule ref="category/java/errorprone.xml/EmptyCatchBlock"/>
+
+    <!-- Rule to check for methods that are too long (more than 50 lines) -->
+    <rule ref="category/java/metrics.xml/MethodLength">
+        <properties>
+            <property name="minimum" value="50"/>
+        </properties>
+    </rule>
+
+    <!-- Rule to avoid duplicate code (detects blocks of code that are too similar) -->
+    <rule ref="category/java/design.xml/AvoidDuplicateLiterals"/>
+
+    <!-- Rule to check for too many parameters in methods (more than 5 parameters) -->
+    <rule ref="category/java/metrics.xml/MethodParameterCount">
+        <properties>
+            <property name="maximum" value="5"/>
+        </properties>
+    </rule>
+
+    <!-- Rule to check for classes that are too large (more than 1000 lines) -->
+    <rule ref="category/java/metrics.xml/ClassLength">
+        <properties>
+            <property name="maximum" value="1000"/>
+        </properties>
+    </rule>
+
+</ruleset>

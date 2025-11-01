@@ -1,0 +1,4502 @@
+[
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/json/StarredReader.java",
+        "line_of_function": 47,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 25 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestFaviconDownloader.java",
+        "line_of_function": "N/A",
+        "message": "2 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "30min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestFaviconDownloader.java",
+        "line_of_function": 65,
+        "message": "This block of commented-out lines of code should be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestFaviconDownloader.java",
+        "line_of_function": 79,
+        "message": "This block of commented-out lines of code should be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/constant/Constants.java",
+        "line_of_function": 8,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconDownloader.java",
+        "line_of_function": 36,
+        "message": "Rename this field \"FAVICON_MIME_TYPE_MAP\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconDownloader.java",
+        "line_of_function": 36,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconDownloader.java",
+        "line_of_function": 59,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconDownloader.java",
+        "line_of_function": 127,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 22 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "12min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconDownloader.java",
+        "line_of_function": 135,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconDownloader.java",
+        "line_of_function": 157,
+        "message": "Use \"java.nio.file.Files#delete\" here for better messages on error conditions.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconDownloader.java",
+        "line_of_function": 157,
+        "message": "Do something with the \"boolean\" value returned by \"delete\".",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconExtractor.java",
+        "line_of_function": 48,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconExtractor.java",
+        "line_of_function": 57,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "6min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconExtractor.java",
+        "line_of_function": 72,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconExtractor.java",
+        "line_of_function": 78,
+        "message": "No need to call \"toString()\" method as formatting and string conversion is done by the Formatter.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/FaviconExtractor.java",
+        "line_of_function": 82,
+        "message": "Remove this redundant jump.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/RssExtractor.java",
+        "line_of_function": 44,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/RssExtractor.java",
+        "line_of_function": 52,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/RssExtractor.java",
+        "line_of_function": 74,
+        "message": "This branch's code block is the same as the block for the branch on line 72.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/html/RssExtractor.java",
+        "line_of_function": 81,
+        "message": "Remove this redundant jump.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlFlattener.java",
+        "line_of_function": 15,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlFlattener.java",
+        "line_of_function": 24,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlFlattener.java",
+        "line_of_function": 39,
+        "message": "Replace this \"Map.get()\" and condition with a call to \"Map.computeIfAbsent()\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlFlattener.java",
+        "line_of_function": 41,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlReader.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlReader.java",
+        "line_of_function": 53,
+        "message": "Replace the synchronized class \"Stack\" by an unsynchronized one such as \"Deque\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlReader.java",
+        "line_of_function": 55,
+        "message": "Replace the synchronized class \"Stack\" by an unsynchronized one such as \"Deque\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlReader.java",
+        "line_of_function": 62,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlReader.java",
+        "line_of_function": 63,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlReader.java",
+        "line_of_function": 71,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "BLOCKER",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/OpmlReader.java",
+        "line_of_function": 72,
+        "message": "Disable access to external entities in XML parsing.",
+        "issue_type": "VULNERABILITY",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/opml/Outline.java",
+        "line_of_function": 25,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/GuidFixer.java",
+        "line_of_function": 14,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 87,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 89,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 91,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 93,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 95,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 97,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 99,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 189,
+        "message": "Replace the synchronized class \"Stack\" by an unsynchronized one such as \"Deque\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 198,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "BLOCKER",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 207,
+        "message": "Disable access to external entities in XML parsing.",
+        "issue_type": "VULNERABILITY",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 222,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 246,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 113 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1h43min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 276,
+        "message": "Define a constant instead of duplicating this literal \"title\" 8 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "18min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 279,
+        "message": "Define a constant instead of duplicating this literal \"description\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 308,
+        "message": "Define a constant instead of duplicating this literal \"comments\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 358,
+        "message": "Define a constant instead of duplicating this literal \"updated\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 365,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 415,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 57 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "47min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 466,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 492,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 493,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 530,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 532,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 541,
+        "message": "Rename \"article\" which hides the field declared at line 77.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/RssReader.java",
+        "line_of_function": 572,
+        "message": "Rename \"content\" which hides the field declared at line 73.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/XmlReader.java",
+        "line_of_function": 52,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 18 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/XmlReader.java",
+        "line_of_function": 56,
+        "message": "Move the array designator from the variable to the type.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/file/rss/XmlReader.java",
+        "line_of_function": 57,
+        "message": "Declare \"unread\" on a separate line.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/ArticleDao.java",
+        "line_of_function": 27,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/ArticleDao.java",
+        "line_of_function": 28,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/ArticleDao.java",
+        "line_of_function": 45,
+        "message": "Define a constant instead of duplicating this literal \"title\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/AuthenticationTokenDao.java",
+        "line_of_function": 49,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/AuthenticationTokenDao.java",
+        "line_of_function": 55,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/CategoryDao.java",
+        "line_of_function": 70,
+        "message": "Define a constant instead of duplicating this literal \"parentId\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/CategoryDao.java",
+        "line_of_function": 71,
+        "message": "Define a constant instead of duplicating this literal \"userId\" 6 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "14min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/CategoryDao.java",
+        "line_of_function": 76,
+        "message": "Verify that \"remove()\" is used correctly.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/FeedDao.java",
+        "line_of_function": 27,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/FeedDao.java",
+        "line_of_function": 28,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/FeedSubscriptionDao.java",
+        "line_of_function": 29,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/FeedSubscriptionDao.java",
+        "line_of_function": 45,
+        "message": "Define a constant instead of duplicating this literal \"userId\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/FeedSubscriptionDao.java",
+        "line_of_function": 53,
+        "message": "Define a constant instead of duplicating this literal \"categoryId\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/FeedSubscriptionDao.java",
+        "line_of_function": 140,
+        "message": "Verify that \"remove()\" is used correctly.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/JobDao.java",
+        "line_of_function": 27,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/JobDao.java",
+        "line_of_function": 28,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/JobDao.java",
+        "line_of_function": 71,
+        "message": "Define a constant instead of duplicating this literal \"select j from Job j where j.id = :id and j.deleteDate is null\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/JobEventDao.java",
+        "line_of_function": 26,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/JobEventDao.java",
+        "line_of_function": 27,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserArticleDao.java",
+        "line_of_function": 26,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 24 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "14min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserArticleDao.java",
+        "line_of_function": 27,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserArticleDao.java",
+        "line_of_function": 28,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserArticleDao.java",
+        "line_of_function": 35,
+        "message": "Define a constant instead of duplicating this literal \"  from T_ARTICLE a \" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserArticleDao.java",
+        "line_of_function": 56,
+        "message": "Define a constant instead of duplicating this literal \"userId\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 28,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 29,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 49,
+        "message": "Define a constant instead of duplicating this literal \"select u from User u where u.username = :username and u.deleteDate is null\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 50,
+        "message": "Define a constant instead of duplicating this literal \"username\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 68,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 77,
+        "message": "Use isEmpty() to check whether the collection is empty or not.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 78,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 204,
+        "message": "Define a constant instead of duplicating this literal \"userId\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/UserDao.java",
+        "line_of_function": 209,
+        "message": "Define a constant instead of duplicating this literal \"dateNow\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/criteria/UserCriteria.java",
+        "line_of_function": 8,
+        "message": "Remove this empty class, write its code or make it an \"interface\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/dto/ArticleDto.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/jpa/mapper/FeedSubscriptionMapper.java",
+        "line_of_function": 30,
+        "message": "Remove the unnecessary boolean literal.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/lucene/ArticleDao.java",
+        "line_of_function": 109,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/lucene/ArticleDao.java",
+        "line_of_function": 116,
+        "message": "Define a constant instead of duplicating this literal \"title\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/lucene/ArticleDao.java",
+        "line_of_function": 117,
+        "message": "Define a constant instead of duplicating this literal \"description\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/lucene/ArticleDao.java",
+        "line_of_function": 146,
+        "message": "Move the array designator from the variable to the type.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/dao/lucene/ArticleDao.java",
+        "line_of_function": 169,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/ArticleCreatedAsyncListener.java",
+        "line_of_function": 30,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/ArticleDeletedAsyncListener.java",
+        "line_of_function": 28,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/ArticleUpdatedAsyncListener.java",
+        "line_of_function": 28,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/FaviconUpdateRequestedAsyncListener.java",
+        "line_of_function": 31,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/FaviconUpdateRequestedAsyncListener.java",
+        "line_of_function": 33,
+        "message": "No need to call \"toString()\" method as formatting and string conversion is done by the Formatter.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/RebuildIndexAsyncListener.java",
+        "line_of_function": 30,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": "N/A",
+        "message": "4 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "50min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 73,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 75,
+        "message": "No need to call \"toString()\" method as formatting and string conversion is done by the Formatter.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 97,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 17 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "7min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 101,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 111,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 131,
+        "message": "Extract this nested try block into a separate method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 132,
+        "message": "Use \"java.nio.file.Files#delete\" here for better messages on error conditions.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 132,
+        "message": "Do something with the \"boolean\" value returned by \"delete\".",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 203,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 38 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "28min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 208,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 218,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 257,
+        "message": "Extract this nested try block into a separate method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 258,
+        "message": "Use \"java.nio.file.Files#delete\" here for better messages on error conditions.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 258,
+        "message": "Do something with the \"boolean\" value returned by \"delete\".",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 277,
+        "message": "Extract this nested try block into a separate method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 292,
+        "message": "Use \"java.nio.file.Files#delete\" here for better messages on error conditions.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 292,
+        "message": "Do something with the \"boolean\" value returned by \"delete\".",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 304,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 36 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "26min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 311,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 317,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 353,
+        "message": "Reduce the total number of break and continue statements in this loop to use at most one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 431,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 17 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "7min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 435,
+        "message": "\"rssUrl\" is already a string, there's no need to call \"toString()\" on it.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 443,
+        "message": "Single quote \"'\" must be escaped.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 457,
+        "message": "Merge this if statement with the enclosing one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/listener/async/SubscriptionImportAsyncListener.java",
+        "line_of_function": 491,
+        "message": "Use isEmpty() to check whether the collection is empty or not.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/context/AppContext.java",
+        "line_of_function": 96,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/context/AppContext.java",
+        "line_of_function": 137,
+        "message": "Either re-interrupt this method or rethrow the \"InterruptedException\" that can be caught here.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/context/AppContext.java",
+        "line_of_function": 157,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/Article.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/BaseFunction.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/Category.java",
+        "line_of_function": "N/A",
+        "message": "4 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "50min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/FeedSubscription.java",
+        "line_of_function": "N/A",
+        "message": "3 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "40min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/JobEvent.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/Locale.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/Role.java",
+        "line_of_function": "N/A",
+        "message": "2 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "30min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/RoleBaseFunction.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/User.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/model/jpa/UserArticle.java",
+        "line_of_function": "N/A",
+        "message": "1 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 62,
+        "message": "Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 66,
+        "message": "Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 73,
+        "message": "Replace this lambda with a method reference.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 74,
+        "message": "Catch Exception instead of Throwable.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 81,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 94,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 138,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 40 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "30min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 153,
+        "message": "Take the required action to fix the issue indicated by this comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 222,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 227,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 239,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 292,
+        "message": "Take the required action to fix the issue indicated by this comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 338,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 353,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 375,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 417,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 433,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/FeedService.java",
+        "line_of_function": 484,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/IndexingService.java",
+        "line_of_function": 159,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/service/IndexingService.java",
+        "line_of_function": 169,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/ConfigUtil.java",
+        "line_of_function": 14,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/DirectoryUtil.java",
+        "line_of_function": 13,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/DirectoryUtil.java",
+        "line_of_function": 25,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/DirectoryUtil.java",
+        "line_of_function": 32,
+        "message": "Refactor your code to get this URI from a customizable parameter.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/DirectoryUtil.java",
+        "line_of_function": 33,
+        "message": "Move this \"if\" to a new line or add the missing \"else\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/DirectoryUtil.java",
+        "line_of_function": 90,
+        "message": "A \"NullPointerException\" could be thrown; \"baseDataDir\" is nullable here.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/EntityManagerUtil.java",
+        "line_of_function": 10,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/LuceneUtil.java",
+        "line_of_function": 85,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/StreamUtil.java",
+        "line_of_function": 13,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/StreamUtil.java",
+        "line_of_function": 24,
+        "message": "Check the return value of the \"read\" call to see how many bytes were read.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/TransactionUtil.java",
+        "line_of_function": 17,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/TransactionUtil.java",
+        "line_of_function": 28,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 19 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "9min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/TransactionUtil.java",
+        "line_of_function": 44,
+        "message": "A \"NullPointerException\" could be thrown; \"em\" is nullable here.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/TransactionUtil.java",
+        "line_of_function": 73,
+        "message": "Merge this if statement with the enclosing one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/UserUtil.java",
+        "line_of_function": 10,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/http/ReaderHttpClient.java",
+        "line_of_function": 65,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/http/ReaderHttpClient.java",
+        "line_of_function": 92,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/jpa/PaginatedLists.java",
+        "line_of_function": 19,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/jpa/PaginatedLists.java",
+        "line_of_function": 50,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/ArticleSanitizer.java",
+        "line_of_function": 50,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 28 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "18min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/ArticleSanitizer.java",
+        "line_of_function": 76,
+        "message": "Define a constant instead of duplicating this literal \"height\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/ArticleSanitizer.java",
+        "line_of_function": 76,
+        "message": "Define a constant instead of duplicating this literal \"width\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/ArticleSanitizer.java",
+        "line_of_function": 112,
+        "message": "Define a constant instead of duplicating this literal \"iframe\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/ArticleSanitizer.java",
+        "line_of_function": 151,
+        "message": "Immediately return this expression instead of assigning it to the temporary variable \"safeHtml\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/TextSanitizer.java",
+        "line_of_function": 13,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/TextSanitizer.java",
+        "line_of_function": 14,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/reader/core/util/sanitizer/TextSanitizer.java",
+        "line_of_function": 15,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/AdblockUtil.java",
+        "line_of_function": 54,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/AdblockUtil.java",
+        "line_of_function": 71,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "BLOCKER",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/AdblockUtil.java",
+        "line_of_function": 73,
+        "message": "Disable access to external entities in XML parsing.",
+        "issue_type": "VULNERABILITY",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/AdblockUtil.java",
+        "line_of_function": 92,
+        "message": "Rename \"subscriptions\" which hides the field declared at line 47.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/AdblockUtil.java",
+        "line_of_function": 106,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/AdblockUtil.java",
+        "line_of_function": 143,
+        "message": "Remove this expression which always evaluates to \"true\"",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/AdblockUtil.java",
+        "line_of_function": 181,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/DateUtil.java",
+        "line_of_function": 18,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/DateUtil.java",
+        "line_of_function": 21,
+        "message": "Reorder the modifiers to comply with the Java Language Specification.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 8,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 10,
+        "message": "Rename this field \"OS\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 12,
+        "message": "Rename this field \"TEST_ENV\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 14,
+        "message": "Rename this field \"WINDOWS_APPDATA\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 16,
+        "message": "Rename this field \"MAC_OS_USER_HOME\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 18,
+        "message": "Rename this field \"READER_HOME\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 20,
+        "message": "Rename this field \"APPLICATION_LOG_ENABLED\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 22,
+        "message": "Rename this field \"SSL_TRUST_ALL\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 24,
+        "message": "Rename this field \"HIBERNATE_PROPERTIES\" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/EnvironmentUtil.java",
+        "line_of_function": 55,
+        "message": "0 is a valid index, but is ignored by this check.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/HttpUtil.java",
+        "line_of_function": 18,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/HttpUtil.java",
+        "line_of_function": 33,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/HttpUtil.java",
+        "line_of_function": 61,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 12,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 20,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 22,
+        "message": "Define a constant instead of duplicating this literal \"{0} must be set\" 6 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "14min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 22,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 33,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 35,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 38,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 49,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 51,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 54,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 65,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 67,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 70,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 81,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 83,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 86,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 97,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 99,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/JsonValidationUtil.java",
+        "line_of_function": 102,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/LocaleUtil.java",
+        "line_of_function": 15,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/LocaleUtil.java",
+        "line_of_function": 45,
+        "message": "Replace this call to \"replaceAll()\" by a call to the \"replace()\" method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/MessageUtil.java",
+        "line_of_function": 13,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/NetworkUtil.java",
+        "line_of_function": 17,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/ResourceUtil.java",
+        "line_of_function": 22,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/ResourceUtil.java",
+        "line_of_function": 32,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 25 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/ResourceUtil.java",
+        "line_of_function": 50,
+        "message": "Remove this hard-coded path-delimiter.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/ResourceUtil.java",
+        "line_of_function": 56,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/ResourceUtil.java",
+        "line_of_function": 106,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/ResourceUtil.java",
+        "line_of_function": 114,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/UrlUtil.java",
+        "line_of_function": 15,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/adblock/Helper.java",
+        "line_of_function": 30,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/adblock/Subscription.java",
+        "line_of_function": 21,
+        "message": "Make title a static final constant or non-public and provide accessors if needed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/adblock/Subscription.java",
+        "line_of_function": 22,
+        "message": "Make specialization a static final constant or non-public and provide accessors if needed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/adblock/Subscription.java",
+        "line_of_function": 23,
+        "message": "Make url a static final constant or non-public and provide accessors if needed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/adblock/Subscription.java",
+        "line_of_function": 24,
+        "message": "Make homepage a static final constant or non-public and provide accessors if needed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/adblock/Subscription.java",
+        "line_of_function": 25,
+        "message": "Make prefixes a static final constant or non-public and provide accessors if needed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/adblock/Subscription.java",
+        "line_of_function": 26,
+        "message": "Make author a static final constant or non-public and provide accessors if needed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/cert/CertUtil.java",
+        "line_of_function": 16,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "BLOCKER",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/cert/CertUtil.java",
+        "line_of_function": 28,
+        "message": "Use try-with-resources or close this \"Socket\" in a \"finally\" clause.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/cert/CertUtil.java",
+        "line_of_function": 36,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/cert/CertUtil.java",
+        "line_of_function": 67,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/cert/TrustAllManager.java",
+        "line_of_function": 14,
+        "message": "Enable server certificate validation on this SSL/TLS connection.",
+        "issue_type": "VULNERABILITY",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/cert/TrustAllManager.java",
+        "line_of_function": 19,
+        "message": "Enable server certificate validation on this SSL/TLS connection.",
+        "issue_type": "VULNERABILITY",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/cert/TrustAllManager.java",
+        "line_of_function": 25,
+        "message": "Return an empty array instead of null.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "30min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/context/ThreadLocalContext.java",
+        "line_of_function": 14,
+        "message": "Rename field \"threadLocalContext\"",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/context/ThreadLocalContext.java",
+        "line_of_function": 14,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/context/ThreadLocalContext.java",
+        "line_of_function": 46,
+        "message": "Use \"remove()\" instead of \"set(null)\".",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 47,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 55,
+        "message": "Change the visibility of this constructor to \"protected\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 71,
+        "message": "Extract this nested try block into a separate method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 82,
+        "message": "Extract this nested try block into a separate method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 138,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 145,
+        "message": "Reduce the total number of break and continue statements in this loop to use at most one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 169,
+        "message": "Refactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "6min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 183,
+        "message": "Remove this expression which always evaluates to \"true\"",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 197,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 199,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DbOpenHelper.java",
+        "line_of_function": 206,
+        "message": "Remove usage of generic wildcard type.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DialectUtil.java",
+        "line_of_function": 6,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DialectUtil.java",
+        "line_of_function": 40,
+        "message": "Replace this call to \"replaceAll()\" by a call to the \"replace()\" method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DialectUtil.java",
+        "line_of_function": 41,
+        "message": "Replace this call to \"replaceAll()\" by a call to the \"replace()\" method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DialectUtil.java",
+        "line_of_function": 42,
+        "message": "Replace this call to \"replaceAll()\" by a call to the \"replace()\" method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DialectUtil.java",
+        "line_of_function": 43,
+        "message": "Replace this call to \"replaceAll()\" by a call to the \"replace()\" method.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DialectUtil.java",
+        "line_of_function": 61,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/DialectUtil.java",
+        "line_of_function": 77,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/EMF.java",
+        "line_of_function": 58,
+        "message": "Catch Exception instead of Throwable.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/EMF.java",
+        "line_of_function": 90,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/EMF.java",
+        "line_of_function": 98,
+        "message": "Define a constant instead of duplicating this literal \"false\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/QueryParam.java",
+        "line_of_function": 49,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/QueryParam.java",
+        "line_of_function": 60,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/QueryParam.java",
+        "line_of_function": 78,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/QueryParam.java",
+        "line_of_function": 110,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 31,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 65,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 66,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 67,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 68,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 74,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 75,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 76,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 82,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 83,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 84,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 85,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 91,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 92,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 98,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 99,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 105,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 120,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/ResultMapper.java",
+        "line_of_function": 126,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/SuppliedConnectionProviderConnectionHelper.java",
+        "line_of_function": 60,
+        "message": "Catch Exception instead of Throwable.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/filter/FilterColumn.java",
+        "line_of_function": 19,
+        "message": "Change the visibility of this constructor to \"protected\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/jpa/filter/FilterCriteria.java",
+        "line_of_function": 15,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/log4j/MemoryAppender.java",
+        "line_of_function": 31,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/log4j/MemoryAppender.java",
+        "line_of_function": 48,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/log4j/MemoryAppender.java",
+        "line_of_function": 102,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/mime/MimeType.java",
+        "line_of_function": 8,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/mime/MimeTypeUtil.java",
+        "line_of_function": 12,
+        "message": "Add a private constructor to hide the implicit public one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/mime/MimeTypeUtil.java",
+        "line_of_function": 19,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/mime/MimeTypeUtil.java",
+        "line_of_function": 21,
+        "message": "Change this \"try\" to a try-with-resources.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/mime/MimeTypeUtil.java",
+        "line_of_function": 26,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/java/com/sismics/util/mime/MimeTypeUtil.java",
+        "line_of_function": 28,
+        "message": "Replace charset name argument with StandardCharsets.US_ASCII",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 7,
+        "message": "Unnecessary semicolon.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 7,
+        "message": "Refactor this function to reduce its Cognitive Complexity from 152 to the 15 allowed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2h22min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 21,
+        "message": "Remove the declaration of the unused 'freeRequire' variable.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 21,
+        "message": "Remove this useless assignment to variable \"freeRequire\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 166,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 168,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 199,
+        "message": "This loop's stop condition tests \"delta, baseMinusTMin, tMax\" but the incrementer updates \"k\".",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 214,
+        "message": "Remove unused function 'encodeBasic'.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 242,
+        "message": "Remove the declaration of the unused 'length' variable.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 286,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/main/resources/adblock/js/punycode.js",
+        "line_of_function": 409,
+        "message": "Extract this nested ternary operation into an independent statement.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/BaseTransactionalTest.java",
+        "line_of_function": 17,
+        "message": "Convert the abstract class \"BaseTransactionalTest\" into an interface.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/BaseTransactionalTest.java",
+        "line_of_function": 19,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/BaseTransactionalTest.java",
+        "line_of_function": 29,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestFaviconDownloader.java",
+        "line_of_function": 20,
+        "message": "Define a constant instead of duplicating this literal \"java.io.tmpdir\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestFaviconDownloader.java",
+        "line_of_function": 21,
+        "message": "Define a constant instead of duplicating this literal \"favicon\" 6 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "14min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestFaviconExtractor.java",
+        "line_of_function": 18,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestFaviconExtractor.java",
+        "line_of_function": 20,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/html/TestRssExtractor.java",
+        "line_of_function": 20,
+        "message": "Replace this use of System.out or System.err by a logger.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/json/TestStarredReader.java",
+        "line_of_function": 27,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/json/TestStarredReader.java",
+        "line_of_function": 28,
+        "message": "Replace the type specification in this constructor call with the diamond operator (\"<>\").",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/opml/TestOpmlReader.java",
+        "line_of_function": "N/A",
+        "message": "2 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "30min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/opml/TestOpmlReader.java",
+        "line_of_function": 76,
+        "message": "Define a constant instead of duplicating this literal \"MyFeeds\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/rss/TestRssReader.java",
+        "line_of_function": "N/A",
+        "message": "91 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "1d7h20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/rss/TestRssReader.java",
+        "line_of_function": 50,
+        "message": "Define a constant instead of duplicating this literal \"en-us\" 5 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "12min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/rss/TestRssReader.java",
+        "line_of_function": 157,
+        "message": "Define a constant instead of duplicating this literal \"http://xkcd.com/1189/\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/rss/TestRssReader.java",
+        "line_of_function": 307,
+        "message": "Define a constant instead of duplicating this literal \"http://marijnhaverbeke.nl/blog/tern.html\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/rss/TestRssReader.java",
+        "line_of_function": 422,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/reader/core/dao/file/rss/TestRssReader.java",
+        "line_of_function": 423,
+        "message": "This block of commented-out lines of code should be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestArticleSanitizer.java",
+        "line_of_function": "N/A",
+        "message": "19 duplicated blocks of code must be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "3h20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestArticleSanitizer.java",
+        "line_of_function": 148,
+        "message": "Define a constant instead of duplicating this literal \"/feed/feed_rss2_korben.xml\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestArticleSanitizer.java",
+        "line_of_function": 362,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestArticleSanitizer.java",
+        "line_of_function": 374,
+        "message": "Replace this use of System.out or System.err by a logger.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestArticleSanitizer.java",
+        "line_of_function": 395,
+        "message": "Replace this use of System.out or System.err by a logger.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestCertUtil.java",
+        "line_of_function": 22,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestCertUtil.java",
+        "line_of_function": 35,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestCertUtil.java",
+        "line_of_function": 36,
+        "message": "Provide the parametrized type for this generic.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestDateUtil.java",
+        "line_of_function": 17,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestDateUtil.java",
+        "line_of_function": 22,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestNetworkUtil.java",
+        "line_of_function": 17,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestResourceUtil.java",
+        "line_of_function": 19,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestResourceUtil.java",
+        "line_of_function": 21,
+        "message": "Define a constant instead of duplicating this literal \"Test.class\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestTextSanitizer.java",
+        "line_of_function": 19,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestTextSanitizer.java",
+        "line_of_function": 21,
+        "message": "Define a constant instead of duplicating this literal \"Test title\" 3 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "8min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestUrlUtil.java",
+        "line_of_function": 15,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestUrlUtil.java",
+        "line_of_function": 16,
+        "message": "Define a constant instead of duplicating this literal \"http://somehost.com\" 6 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "14min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestUrlUtil.java",
+        "line_of_function": 25,
+        "message": "Define and throw a dedicated exception instead of using a generic one.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestUrlUtil.java",
+        "line_of_function": 26,
+        "message": "Define a constant instead of duplicating this literal \"http://linuxfr.org/img/test.png\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestUrlUtil.java",
+        "line_of_function": 26,
+        "message": "Define a constant instead of duplicating this literal \"http://linuxfr.org/\" 4 times.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "INFO",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestUrlUtil.java",
+        "line_of_function": 30,
+        "message": "Complete the task associated to this TODO comment.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/java/com/sismics/util/TestUrlUtil.java",
+        "line_of_function": 31,
+        "message": "This block of commented-out lines of code should be removed.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_lemessager.html",
+        "line_of_function": 125,
+        "message": "Add a \"title\" attribute to this <iframe> tag.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_error_toomanyfatalerror.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "CRITICAL",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_rss2_distractionware.xml",
+        "line_of_function": 2,
+        "message": "Remove all characters located before \"<?xml\".",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_rss2_nova.xml",
+        "line_of_function": 315,
+        "message": "Remove this commented out code.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_rss2_nova.xml",
+        "line_of_function": 326,
+        "message": "Remove this commented out code.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_rss2_nova.xml",
+        "line_of_function": 337,
+        "message": "Remove this commented out code.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_rss2_nova.xml",
+        "line_of_function": 348,
+        "message": "Remove this commented out code.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_rss2_nova.xml",
+        "line_of_function": 359,
+        "message": "Remove this commented out code.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/feed/feed_rss2_nova.xml",
+        "line_of_function": 370,
+        "message": "Remove this commented out code.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 1,
+        "message": "Remove this deprecated \"profile\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"align\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"frameborder\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Add a \"title\" attribute to this <iframe> tag.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Replace this <i> tag by <em>.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"align\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Replace this <i> tag by <em>.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"align\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Replace this <i> tag by <em>.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"align\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Replace this <i> tag by <em>.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"align\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Replace this <i> tag by <em>.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"frameborder\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Add a \"title\" attribute to this <iframe> tag.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"align\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Replace this <i> tag by <em>.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "2min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 53,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 61,
+        "message": "Surround this <li> item tag by a <ul> or <ol> container one.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "10min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 63,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 63,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 64,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 64,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 65,
+        "message": "Remove this deprecated \"center\" element.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "20min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/korben.html",
+        "line_of_function": 65,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 2,
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "N/A"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 23,
+        "message": "Remove this commented out code.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 432,
+        "message": "Remove this deprecated \"name\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 443,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 443,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 464,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 464,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 467,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 467,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 471,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 471,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 527,
+        "message": "Remove this deprecated \"name\" attribute.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 538,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 538,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 543,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 543,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    },
+    {
+        "severity": "MAJOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 546,
+        "message": "Change this link to not directly target an image.",
+        "issue_type": "CODE_SMELL",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "15min"
+    },
+    {
+        "severity": "MINOR",
+        "file_location": "hello2:reader-core/src/test/resources/page/makiko-f.blogspot.fr.html",
+        "line_of_function": 546,
+        "message": "Add an \"alt\" attribute to this image.",
+        "issue_type": "BUG",
+        "scope_of_issue": "MAIN",
+        "time_needed_to_solve": "5min"
+    }
+]

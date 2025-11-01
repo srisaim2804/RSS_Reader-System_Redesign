@@ -1,0 +1,27 @@
+@startuml
+class StarredArticleImportedEvent {
+  - feed : Feed
+  - article : Article
+  + getFeed() : Feed
+  + setFeed(feed : Feed) : void
+  + getArticle() : Article
+  + setArticle(article : Article) : void
+  + toString() : String
+}
+
+class StarredReader {
+  - {static} log : Logger
+  - starredArticleImportedListener : StarredArticleImportedListener
+  + read(is : InputStream) : void
+  + setStarredArticleListener(starredArticleListener : StarredArticleImportedListener) : void
+}
+
+StarredReader "1" ..|> StarredArticleImportedListener : "starredArticleImportedListener (implements)"
+StarredArticleImportedEvent "1" <-- "1" StarredArticleImportedListener : "triggers"
+feed -- StarredArticleImportedEvent
+article -- StarredArticleImportedEvent
+
+interface StarredArticleImportedListener {
+  + onStarredArticleImported(event : StarredArticleImportedEvent) : void
+}
+@enduml

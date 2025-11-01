@@ -1,0 +1,100 @@
+@startuml
+skinparam classAttributeIconSize 0
+class ConfigDao{
++ getById(id : ConfigType) : Config
+}
+class UserDao{
+# getQueryParam(criteria : UserCriteria, filterCriteria : FilterCriteria) : QueryParam
++ authenticate(username : String, password : String) : String
++ create(user : User) : String
++ update(user : User) : User
++ updatePassword(user : User) : User
++ getById(id : String) : User
++ getActiveByUsername(username : String) : User
++ getActiveByPasswordResetKey(passwordResetKey : String) : User
++ delete(username : String) : void
+# hashPassword(password : String) : String
+}
+UserDao --|> BaseDao
+class AuthenticationTokenDao{
++ get(id : String) : AuthenticationToken
++ create(authenticationToken : AuthenticationToken) : String
++ delete(authenticationTokenId : String) : void
++ deleteOldSessionToken(userId : String) : void
++ updateLastConnectionDate(id : String) : void
+}
+class UserArticleDao{
+# getQueryParam(criteria : UserArticleCriteria, filterCriteria : FilterCriteria) : QueryParam
++ create(userArticle : UserArticle) : String
++ update(userArticle : UserArticle) : UserArticle
++ markAsRead(criteria : UserArticleCriteria) : void
++ delete(id : String) : void
++ getUserArticle(id : String, userId : String) : UserArticle
+}
+UserArticleDao --|> BaseDao
+class CategoryDao{
++ create(category : Category) : String
++ update(category : Category) : Category
++ reorder(category : Category, order : int) : void
++ delete(id : String) : void
++ getRootCategory(userId : String) : Category
++ getCategory(id : String, userId : String) : Category
++ getCategoryCount(parentId : String, userId : String) : int
++ findAllCategory(userId : String) : List<Category>
++ findSubCategory(parentId : String, userId : String) : List<Category>
+}
+class JobEventDao{
+# getQueryParam(criteria : JobEventCriteria, filterCriteria : FilterCriteria) : QueryParam
++ create(jobEvent : JobEvent) : String
++ delete(id : String) : void
+}
+JobEventDao --|> BaseDao
+class LocaleDao{
++ getById(id : String) : Locale
++ findAll() : List<Locale>
+}
+class FeedSynchronizationDao{
++ create(feedSynchronization : FeedSynchronization) : String
++ deleteOldFeedSynchronization(feedId : String, minutes : int) : void
++ findByFeedId(feedId : String) : List<FeedSynchronization>
+}
+class ArticleDao{
+# getQueryParam(criteria : ArticleCriteria, filterCriteria : FilterCriteria) : QueryParam
++ create(article : Article) : String
++ update(article : Article) : Article
++ findAll() : List<Article>
++ delete(id : String) : void
+}
+ArticleDao --|> BaseDao
+class RoleBaseFunctionDao{
++ findByRoleId(roleId : String) : Set<String>
+}
+class JobDao{
+# getQueryParam(criteria : JobCriteria, filterCriteria : FilterCriteria) : QueryParam
++ create(job : Job) : String
++ getActiveJob(id : String) : Job
++ delete(id : String) : void
++ update(job : Job) : Job
+}
+JobDao --|> BaseDao
+class FeedSubscriptionDao{
+# getQueryParam(criteria : FeedSubscriptionCriteria, filterCriteria : FilterCriteria) : QueryParam
++ create(feedSubscription : FeedSubscription) : String
++ update(feedSubscription : FeedSubscription) : FeedSubscription
++ updateUnreadCount(id : String, unreadCount : Integer) : void
++ reorder(feedSubscription : FeedSubscription, order : int) : void
++ delete(id : String) : void
++ getFeedSubscription(id : String, userId : String) : FeedSubscription
++ findByCategory(categoryId : String) : List<FeedSubscription>
++ getCategoryCount(categoryId : String, userId : String) : int
+}
+FeedSubscriptionDao --|> BaseDao
+class FeedDao{
+# getQueryParam(criteria : FeedCriteria, filterCriteria : FilterCriteria) : QueryParam
++ create(feed : Feed) : String
++ delete(id : String) : void
++ getByRssUrl(rssUrl : String) : Feed
++ update(feed : Feed) : Feed
+}
+FeedDao --|> BaseDao
+@enduml

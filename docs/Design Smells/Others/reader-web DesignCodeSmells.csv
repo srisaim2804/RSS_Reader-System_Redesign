@@ -1,0 +1,41 @@
+Project Name,Package Name,Type Name,Code Smell
+reader-web,com.sismics.reader.rest,TestStarredResource,Imperative Abstraction
+reader-web,com.sismics.reader.rest,TestStarredResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestThemeResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestAllResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestAppResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestJobResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestCategoryResource,Imperative Abstraction
+reader-web,com.sismics.reader.rest,TestCategoryResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestSearchResource,Imperative Abstraction
+reader-web,com.sismics.reader.rest,TestSearchResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestSubscriptionResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestLocaleResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestUserResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest,TestSecurity,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.dao,ThemeDao,Deficient Encapsulation
+reader-web,com.sismics.reader.rest.resource,ArticleResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,ArticleResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,ThemeResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,ThemeResource,Broken Hierarchy
+* reader-web,com.sismics.reader.rest.resource,SubscriptionResource,Unutilized Abstraction
+* reader-web,com.sismics.reader.rest.resource,SubscriptionResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,AllResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,AllResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,AppResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,AppResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,CategoryResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,CategoryResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,StarredResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,StarredResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,UserResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,UserResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,LocaleResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,LocaleResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,JobResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,JobResource,Broken Hierarchy
+reader-web,com.sismics.reader.rest.resource,TextPlainMessageBodyWriter,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,BaseResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,BaseResource,Wide Hierarchy
+reader-web,com.sismics.reader.rest.resource,SearchResource,Unutilized Abstraction
+reader-web,com.sismics.reader.rest.resource,SearchResource,Broken Hierarchy

@@ -1,0 +1,205 @@
+@startuml
+class FeedSubscriptionDto{
+- id : String
+- feedSubscriptionTitle : String
+- feedTitle : String
+- userId : String
+- feedId : String
+- feedRssUrl : String
+- feedUrl : String
+- feedDescription : String
+- unreadUserArticleCount : Integer
+- synchronizationFailCount : Integer
+- createDate : Date
+- categoryId : String
+- categoryParentId : String
+- categoryName : String
+- categoryFolded : boolean
++ getId() : String
++ setId(id : String) : void
++ getFeedSubscriptionTitle() : String
++ setFeedSubscriptionTitle(feedSubscriptionTitle : String) : void
++ getUserId() : String
++ setUserId(userId : String) : void
++ getFeedId() : String
++ setFeedId(feedId : String) : void
++ getFeedRssUrl() : String
++ setFeedRssUrl(feedRssUrl : String) : void
++ getFeedUrl() : String
++ setFeedUrl(feedUrl : String) : void
++ getFeedDescription() : String
++ setFeedDescription(feedDescription : String) : void
++ getUnreadUserArticleCount() : Integer
++ setUnreadUserArticleCount(unreadUserArticleCount : Integer) : void
++ getCategoryId() : String
++ setCategoryId(categoryId : String) : void
++ getCategoryParentId() : String
++ setCategoryParentId(categoryParentId : String) : void
++ getCategoryName() : String
++ setCategoryName(categoryName : String) : void
++ isCategoryFolded() : boolean
++ setCategoryFolded(categoryFolded : boolean) : void
++ getFeedTitle() : String
++ setFeedTitle(feedTitle : String) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getSynchronizationFailCount() : Integer
++ setSynchronizationFailCount(synchronizationFailCount : Integer) : void
+}
+class FeedDto{
+- id : String
+- rssUrl : String
++ getId() : String
++ setId(id : String) : void
++ getRssUrl() : String
++ setRssUrl(rssUrl : String) : void
+}
+class JobEventDto{
+- id : String
+- name : String
+- value : String
++ getId() : String
++ setId(id : String) : void
++ getName() : String
++ setName(name : String) : void
++ getValue() : String
++ setValue(value : String) : void
+}
+class UserArticleDto{
+- id : String
+- readTimestamp : Long
+- starTimestamp : Long
+- feedTitle : String
+- feedSubscriptionId : String
+- feedSubscriptionTitle : String
+- articleId : String
+- articleUrl : String
+- articleGuid : String
+- articleTitle : String
+- articleCreator : String
+- articleDescription : String
+- articleCommentUrl : String
+- articleCommentCount : Integer
+- articleEnclosureUrl : String
+- articleEnclosureLength : Integer
+- articleEnclosureType : String
+- articlePublicationTimestamp : Long
++ getId() : String
++ setId(id : String) : void
++ getReadTimestamp() : Long
++ setReadTimestamp(readTimestamp : Long) : void
++ getStarTimestamp() : Long
++ setStarTimestamp(starTimestamp : Long) : void
++ getFeedTitle() : String
++ setFeedTitle(feedTitle : String) : void
++ getFeedSubscriptionId() : String
++ setFeedSubscriptionId(feedSubscriptionId : String) : void
++ getFeedSubscriptionTitle() : String
++ setFeedSubscriptionTitle(feedSubscriptionTitle : String) : void
++ getArticleId() : String
++ setArticleId(articleId : String) : void
++ getArticleUrl() : String
++ setArticleUrl(articleUrl : String) : void
++ getArticleGuid() : String
++ setArticleGuid(articleGuid : String) : void
++ getArticleTitle() : String
++ setArticleTitle(articleTitle : String) : void
++ getArticleCreator() : String
++ setArticleCreator(articleCreator : String) : void
++ getArticleDescription() : String
++ setArticleDescription(articleDescription : String) : void
++ getArticleCommentUrl() : String
++ setArticleCommentUrl(articleCommentUrl : String) : void
++ getArticleCommentCount() : Integer
++ setArticleCommentCount(articleCommentCount : Integer) : void
++ getArticleEnclosureUrl() : String
++ setArticleEnclosureUrl(articleEnclosureUrl : String) : void
++ getArticleEnclosureLength() : Integer
++ setArticleEnclosureLength(articleEnclosureLength : Integer) : void
++ getArticleEnclosureType() : String
++ setArticleEnclosureType(articleEnclosureType : String) : void
++ getArticlePublicationTimestamp() : Long
++ setArticlePublicationTimestamp(articlePublicationTimestamp : Long) : void
+}
+class UserDto{
+- id : String
+- localeId : String
+- username : String
+- email : String
+- createTimestamp : Long
++ getId() : String
++ setId(id : String) : void
++ getLocaleId() : String
++ setLocaleId(localeId : String) : void
++ getUsername() : String
++ setUsername(username : String) : void
++ getEmail() : String
++ setEmail(email : String) : void
++ getCreateTimestamp() : Long
++ setCreateTimestamp(createTimestamp : Long) : void
+}
+class ArticleDto{
+- id : String
+- url : String
+- guid : String
+- title : String
+- creator : String
+- description : String
+- commentUrl : String
+- commentCount : Integer
+- enclosureUrl : String
+- enclosureCount : Integer
+- enclosureType : String
+- publicationDate : Date
+- createDate : Date
+- feedId : String
++ getId() : String
++ setId(id : String) : void
++ getUrl() : String
++ setUrl(url : String) : void
++ getGuid() : String
++ setGuid(guid : String) : void
++ getTitle() : String
++ setTitle(title : String) : void
++ getCreator() : String
++ setCreator(creator : String) : void
++ getDescription() : String
++ setDescription(description : String) : void
++ getCommentUrl() : String
++ setCommentUrl(commentUrl : String) : void
++ getCommentCount() : Integer
++ setCommentCount(commentCount : Integer) : void
++ getPublicationDate() : Date
++ setPublicationDate(publicationDate : Date) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getEnclosureUrl() : String
++ setEnclosureUrl(enclosureUrl : String) : void
++ getEnclosureCount() : Integer
++ setEnclosureCount(enclosureCount : Integer) : void
++ getEnclosureType() : String
++ setEnclosureType(enclosureType : String) : void
++ getFeedId() : String
++ setFeedId(feedId : String) : void
+}
+class JobDto{
+- id : String
+- name : String
+- userId : String
+- createTimestamp : Long
+- startTimestamp : Long
+- endTimestamp : Long
++ getId() : String
++ setId(id : String) : void
++ getName() : String
++ setName(name : String) : void
++ getUserId() : String
++ setUserId(userId : String) : void
++ getCreateTimestamp() : Long
++ setCreateTimestamp(createTimestamp : Long) : void
++ getStartTimestamp() : Long
++ setStartTimestamp(startTimestamp : Long) : void
++ getEndTimestamp() : Long
++ setEndTimestamp(endTimestamp : Long) : void
+}
+@enduml

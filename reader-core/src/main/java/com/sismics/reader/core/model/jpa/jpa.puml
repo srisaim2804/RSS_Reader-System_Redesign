@@ -1,0 +1,362 @@
+@startuml
+skinparam classAttributeIconSize 0
+class User{
+- id : String
+- localeId : String
+- roleId : String
+- username : String
+- password : String
+- email : String
+- theme : String
+- displayTitleWeb : boolean
+- displayTitleMobile : boolean
+- displayUnreadWeb : boolean
+- displayUnreadMobile : boolean
+- narrowArticle : boolean
+- firstConnection : boolean
+- createDate : Date
+- deleteDate : Date
++ getId() : String
++ setId(id : String) : void
++ getLocaleId() : String
++ setLocaleId(localeId : String) : void
++ getRoleId() : String
++ setRoleId(roleId : String) : void
++ getUsername() : String
++ setUsername(username : String) : void
++ getPassword() : String
++ setPassword(password : String) : void
++ getEmail() : String
++ setEmail(email : String) : void
++ getTheme() : String
++ setTheme(theme : String) : void
++ isDisplayTitleWeb() : boolean
++ setDisplayTitleWeb(displayTitleWeb : boolean) : void
++ isDisplayTitleMobile() : boolean
++ setDisplayTitleMobile(displayTitleMobile : boolean) : void
++ isDisplayUnreadWeb() : boolean
++ setDisplayUnreadWeb(displayUnreadWeb : boolean) : void
++ isDisplayUnreadMobile() : boolean
++ setDisplayUnreadMobile(displayUnreadMobile : boolean) : void
++ isNarrowArticle() : boolean
++ setNarrowArticle(narrowArticle : boolean) : void
++ isFirstConnection() : boolean
++ setFirstConnection(firstConnection : boolean) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class Locale{
+- id : String
++ getId() : String
++ setId(id : String) : void
++ toString() : String
+}
+class JobEvent{
+- id : String
+- jobId : String
+- name : String
+- value : String
+- createDate : Date
+- deleteDate : Date
++ JobEvent()
++ JobEvent(jobId : String, name : String, value : String)
++ getId() : String
++ setId(id : String) : void
++ getJobId() : String
++ setJobId(jobId : String) : void
++ getName() : String
++ setName(name : String) : void
++ getValue() : String
++ setValue(value : String) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class Article{
+- id : String
+- feedId : String
+- url : String
+- baseUri : String
+- guid : String
+- title : String
+- creator : String
+- description : String
+- commentUrl : String
+- commentCount : Integer
+- enclosureUrl : String
+- enclosureLength : Integer
+- enclosureType : String
+- publicationDate : Date
+- createDate : Date
+- deleteDate : Date
++ Article()
++ Article(id : String)
++ getId() : String
++ setId(id : String) : void
++ getFeedId() : String
++ setFeedId(feedId : String) : void
++ getUrl() : String
++ setUrl(url : String) : void
++ getBaseUri() : String
++ setBaseUri(baseUri : String) : void
++ getGuid() : String
++ setGuid(guid : String) : void
++ getTitle() : String
++ setTitle(title : String) : void
++ getCreator() : String
++ setCreator(creator : String) : void
++ getDescription() : String
++ setDescription(description : String) : void
++ getCommentUrl() : String
++ setCommentUrl(commentUrl : String) : void
++ getCommentCount() : Integer
++ setCommentCount(commentCount : Integer) : void
++ getEnclosureUrl() : String
++ setEnclosureUrl(enclosureUrl : String) : void
++ getEnclosureLength() : Integer
++ setEnclosureLength(enclosureLength : Integer) : void
++ getEnclosureType() : String
++ setEnclosureType(enclosureType : String) : void
++ getPublicationDate() : Date
++ setPublicationDate(publicationDate : Date) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class RoleBaseFunction{
+- id : String
+- roleId : String
+- baseFunctionId : String
+- createDate : Date
+- deleteDate : Date
++ getId() : String
++ setId(id : String) : void
++ getRoleId() : String
++ setRoleId(roleId : String) : void
++ getBaseFunctionId() : String
++ setBaseFunctionId(baseFunctionId : String) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class FeedSubscription{
+- id : String
+- userId : String
+- feedId : String
+- categoryId : String
+- title : String
+- order : Integer
+- unreadCount : Integer
+- createDate : Date
+- deleteDate : Date
++ getId() : String
++ setId(id : String) : void
++ getUserId() : String
++ setUserId(userId : String) : void
++ getFeedId() : String
++ setFeedId(feedId : String) : void
++ getCategoryId() : String
++ setCategoryId(categoryId : String) : void
++ getTitle() : String
++ setTitle(title : String) : void
++ getOrder() : Integer
++ setOrder(order : Integer) : void
++ getUnreadCount() : Integer
++ setUnreadCount(unreadCount : Integer) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class Category{
+- id : String
+- userId : String
+- parentId : String
+- name : String
+- order : Integer
+- folded : boolean
+- createDate : Date
+- deleteDate : Date
++ getId() : String
++ setId(id : String) : void
++ getUserId() : String
++ setUserId(userId : String) : void
++ getParentId() : String
++ setParentId(parentId : String) : void
++ getName() : String
++ setName(name : String) : void
++ getOrder() : Integer
++ setOrder(order : Integer) : void
++ isFolded() : boolean
++ setFolded(folded : boolean) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class AuthenticationToken{
+- id : String
+- userId : String
+- longLasted : boolean
+- creationDate : Date
+- lastConnectionDate : Date
++ getId() : String
++ setId(id : String) : void
++ getUserId() : String
++ setUserId(userId : String) : void
++ isLongLasted() : boolean
++ setLongLasted(longLasted : boolean) : void
++ getCreationDate() : Date
++ setCreationDate(creationDate : Date) : void
++ getLastConnectionDate() : Date
++ setLastConnectionDate(lastConnectionDate : Date) : void
++ toString() : String
+}
+class Role{
+- id : String
+- name : String
+- createDate : Date
+- deleteDate : Date
++ getId() : String
++ setId(id : String) : void
++ getName() : String
++ setName(name : String) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class Feed{
+- id : String
+- rssUrl : String
+- url : String
+- baseUri : String
+- title : String
+- language : String
+- description : String
+- createDate : Date
+- lastFetchDate : Date
+- deleteDate : Date
++ Feed()
++ Feed(id : String)
++ getId() : String
++ setId(id : String) : void
++ getRssUrl() : String
++ setRssUrl(rssUrl : String) : void
++ getUrl() : String
++ setUrl(url : String) : void
++ getBaseUri() : String
++ setBaseUri(baseUri : String) : void
++ getTitle() : String
++ setTitle(title : String) : void
++ getLanguage() : String
++ setLanguage(language : String) : void
++ getDescription() : String
++ setDescription(description : String) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getLastFetchDate() : Date
++ setLastFetchDate(lastFetchDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class FeedSynchronization{
+- id : String
+- feedId : String
+- success : boolean
+- message : String
+- duration : Integer
+- createDate : Date
++ getId() : String
++ setId(id : String) : void
++ getFeedId() : String
++ setFeedId(feedId : String) : void
++ isSuccess() : boolean
++ setSuccess(success : boolean) : void
++ getMessage() : String
++ setMessage(message : String) : void
++ getDuration() : Integer
++ setDuration(duration : Integer) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ toString() : String
+}
+class UserArticle{
+- id : String
+- userId : String
+- articleId : String
+- createDate : Date
+- readDate : Date
+- starredDate : Date
+- deleteDate : Date
++ getId() : String
++ setId(id : String) : void
++ getUserId() : String
++ setUserId(userId : String) : void
++ getArticleId() : String
++ setArticleId(articleId : String) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getReadDate() : Date
++ setReadDate(readDate : Date) : void
++ getStarredDate() : Date
++ setStarredDate(starredDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+class BaseFunction{
+- id : String
++ getId() : String
++ setId(id : String) : void
++ toString() : String
+}
+class Config{
+- id : ConfigType
+- value : String
++ getId() : ConfigType
++ setId(id : ConfigType) : void
++ getValue() : String
++ setValue(value : String) : void
++ toString() : String
+}
+class Job{
+- id : String
+- userId : String
+- name : String
+- createDate : Date
+- startDate : Date
+- endDate : Date
+- deleteDate : Date
++ Job()
++ Job(userId : String, name : String)
++ getId() : String
++ setId(id : String) : void
++ getUserId() : String
++ setUserId(userId : String) : void
++ getName() : String
++ setName(name : String) : void
++ getCreateDate() : Date
++ setCreateDate(createDate : Date) : void
++ getStartDate() : Date
++ setStartDate(startDate : Date) : void
++ getEndDate() : Date
++ setEndDate(endDate : Date) : void
++ getDeleteDate() : Date
++ setDeleteDate(deleteDate : Date) : void
++ toString() : String
+}
+@enduml

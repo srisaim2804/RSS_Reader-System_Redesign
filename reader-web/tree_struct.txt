@@ -1,0 +1,518 @@
+.
+├── pom.xml
+├── src
+│   ├── dev
+│   │   ├── main
+│   │   │   └── webapp
+│   │   │       └── web-override.xml
+│   │   └── resources
+│   │       ├── hibernate.properties
+│   │       └── log4j.properties
+│   ├── hosted
+│   │   └── resources
+│   │       ├── hibernate.properties
+│   │       └── log4j.properties
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── sismics
+│   │   │           └── reader
+│   │   │               └── rest
+│   │   │                   ├── assembler
+│   │   │                   │   └── ArticleAssembler.java
+│   │   │                   ├── constant
+│   │   │                   │   └── BaseFunction.java
+│   │   │                   ├── dao
+│   │   │                   │   └── ThemeDao.java
+│   │   │                   ├── resource
+│   │   │                   │   ├── AllResource.java
+│   │   │                   │   ├── AppResource.java
+│   │   │                   │   ├── ArticleResource.java
+│   │   │                   │   ├── BaseResource.java
+│   │   │                   │   ├── CategoryResource.java
+│   │   │                   │   ├── JobResource.java
+│   │   │                   │   ├── LocaleResource.java
+│   │   │                   │   ├── SearchResource.java
+│   │   │                   │   ├── StarredResource.java
+│   │   │                   │   ├── SubscriptionResource.java
+│   │   │                   │   ├── TextPlainMessageBodyWriter.java
+│   │   │                   │   ├── ThemeResource.java
+│   │   │                   │   └── UserResource.java
+│   │   │                   └── util
+│   │   │                       └── ValidationUtil.java
+│   │   ├── resources
+│   │   │   ├── config.properties
+│   │   │   └── image
+│   │   │       └── subscription.png
+│   │   └── webapp
+│   │       ├── Gruntfile.js
+│   │       ├── package.json
+│   │       ├── src
+│   │       │   ├── favicon.png
+│   │       │   ├── images
+│   │       │   │   ├── ajax-loader.gif
+│   │       │   │   ├── category_add.png
+│   │       │   │   ├── category.png
+│   │       │   │   ├── edit.png
+│   │       │   │   ├── error.png
+│   │       │   │   ├── external.png
+│   │       │   │   ├── full.png
+│   │       │   │   ├── jqueryui
+│   │       │   │   │   ├── animated-overlay.gif
+│   │       │   │   │   ├── ui-bg_flat_0_aaaaaa_40x100.png
+│   │       │   │   │   ├── ui-bg_flat_75_ffffff_40x100.png
+│   │       │   │   │   ├── ui-bg_glass_55_fbf9ee_1x400.png
+│   │       │   │   │   ├── ui-bg_glass_65_ffffff_1x400.png
+│   │       │   │   │   ├── ui-bg_glass_75_dadada_1x400.png
+│   │       │   │   │   ├── ui-bg_glass_75_e6e6e6_1x400.png
+│   │       │   │   │   ├── ui-bg_glass_95_fef1ec_1x400.png
+│   │       │   │   │   ├── ui-bg_highlight-soft_75_cccccc_1x100.png
+│   │       │   │   │   ├── ui-icons_222222_256x240.png
+│   │       │   │   │   ├── ui-icons_2e83ff_256x240.png
+│   │       │   │   │   ├── ui-icons_454545_256x240.png
+│   │       │   │   │   ├── ui-icons_888888_256x240.png
+│   │       │   │   │   └── ui-icons_cd0a0a_256x240.png
+│   │       │   │   ├── list.png
+│   │       │   │   ├── loader.gif
+│   │       │   │   ├── mime
+│   │       │   │   │   ├── application.png
+│   │       │   │   │   ├── audio.png
+│   │       │   │   │   ├── font.png
+│   │       │   │   │   ├── image.png
+│   │       │   │   │   ├── package.png
+│   │       │   │   │   ├── text.png
+│   │       │   │   │   └── video.png
+│   │       │   │   ├── narrow.png
+│   │       │   │   ├── nostar.png
+│   │       │   │   ├── notice.png
+│   │       │   │   ├── read.png
+│   │       │   │   ├── refresh.png
+│   │       │   │   ├── rss_icon.png
+│   │       │   │   ├── rssman.png
+│   │       │   │   ├── search.png
+│   │       │   │   ├── settings.png
+│   │       │   │   ├── share
+│   │       │   │   │   ├── email.png
+│   │       │   │   │   ├── facebook.png
+│   │       │   │   │   ├── googleplus.png
+│   │       │   │   │   └── twitter.png
+│   │       │   │   ├── star.png
+│   │       │   │   ├── subscription.png
+│   │       │   │   ├── success.png
+│   │       │   │   ├── tree_minus.gif
+│   │       │   │   ├── tree_plus.gif
+│   │       │   │   ├── unread.png
+│   │       │   │   ├── warning.png
+│   │       │   │   └── wide.png
+│   │       │   ├── index.html
+│   │       │   ├── javascripts
+│   │       │   │   ├── jquery.cookie.js
+│   │       │   │   ├── jquery.history.js
+│   │       │   │   ├── jquery.i18next.js
+│   │       │   │   ├── jquery.js
+│   │       │   │   ├── jquery.json.js
+│   │       │   │   ├── jquery.less.js
+│   │       │   │   ├── jquery.moment.js
+│   │       │   │   ├── jquery.numeral.js
+│   │       │   │   ├── jquery.qtip.js
+│   │       │   │   ├── jquery.throttle.js
+│   │       │   │   ├── jquery.toastmessage.js
+│   │       │   │   ├── jquery.ui.js
+│   │       │   │   ├── jquery.validate.js
+│   │       │   │   ├── jquery.visible.js
+│   │       │   │   ├── r.about.js
+│   │       │   │   ├── r.article.js
+│   │       │   │   ├── r.category.js
+│   │       │   │   ├── r.feed.js
+│   │       │   │   ├── r.main.js
+│   │       │   │   ├── r.search.js
+│   │       │   │   ├── r.settings.js
+│   │       │   │   ├── r.shortcuts.js
+│   │       │   │   ├── r.subscription.js
+│   │       │   │   ├── r.theme.js
+│   │       │   │   ├── r.user.js
+│   │       │   │   ├── r.util.js
+│   │       │   │   └── r.wizard.js
+│   │       │   ├── locales
+│   │       │   │   ├── messages.da.js
+│   │       │   │   ├── messages.de.js
+│   │       │   │   ├── messages.en.js
+│   │       │   │   ├── messages.fr.js
+│   │       │   │   ├── messages.it.js
+│   │       │   │   ├── messages.ja.js
+│   │       │   │   ├── messages.ko.js
+│   │       │   │   ├── messages.zh-CN.js
+│   │       │   │   ├── messages.zh-HK.js
+│   │       │   │   ├── messages.zh.js
+│   │       │   │   └── messages.zh-TW.js
+│   │       │   └── stylesheets
+│   │       │       ├── _desktop.less
+│   │       │       ├── _general.less
+│   │       │       ├── jquery.qtip.css
+│   │       │       ├── _jquery.toastmessage.less
+│   │       │       ├── jquery.ui.css
+│   │       │       ├── loader.css
+│   │       │       ├── main.less
+│   │       │       ├── _mixins.less
+│   │       │       ├── _smartphone.less
+│   │       │       ├── _smartphone-small.less
+│   │       │       └── theme
+│   │       │           ├── dark.less
+│   │       │           ├── default.less
+│   │       │           └── highcontrast.less
+│   │       └── WEB-INF
+│   │           └── web.xml
+│   ├── prod
+│   │   └── resources
+│   │       └── log4j.properties
+│   └── test
+│       ├── java
+│       │   └── com
+│       │       └── sismics
+│       │           └── reader
+│       │               └── rest
+│       │                   ├── TestAllResource.java
+│       │                   ├── TestAppResource.java
+│       │                   ├── TestCategoryResource.java
+│       │                   ├── TestJobResource.java
+│       │                   ├── TestLocaleResource.java
+│       │                   ├── TestSearchResource.java
+│       │                   ├── TestSecurity.java
+│       │                   ├── TestStarredResource.java
+│       │                   ├── TestSubscriptionResource.java
+│       │                   ├── TestThemeResource.java
+│       │                   └── TestUserResource.java
+│       └── resources
+│           ├── hibernate.properties
+│           ├── http
+│           │   └── feeds
+│           │       ├── androiddev.xml
+│           │       ├── bigpicture.xml
+│           │       ├── deleted
+│           │       │   ├── deleted0.xml
+│           │       │   ├── deleted1.xml
+│           │       │   └── deleted2.xml
+│           │       ├── explosm.xml
+│           │       ├── future_date.xml
+│           │       ├── issue_119.xml
+│           │       ├── korben2.xml
+│           │       ├── korben.xml
+│           │       ├── qc.xml
+│           │       ├── saturdaymorning.xml
+│           │       ├── scientopia.xml
+│           │       ├── slashdot.xml
+│           │       └── xkcd.xml
+│           ├── import
+│           │   ├── greader_subscriptions.xml
+│           │   ├── issue_110@gmail.com-takeout.zip
+│           │   └── test@gmail.com-takeout.zip
+│           ├── log4j.properties
+│           └── stylesheets
+│               └── theme
+│                   ├── default.less
+│                   └── highcontrast.less
+├── target
+│   ├── classes
+│   │   ├── com
+│   │   │   └── sismics
+│   │   │       └── reader
+│   │   │           └── rest
+│   │   │               ├── assembler
+│   │   │               │   └── ArticleAssembler.class
+│   │   │               ├── constant
+│   │   │               │   └── BaseFunction.class
+│   │   │               ├── dao
+│   │   │               │   └── ThemeDao.class
+│   │   │               ├── resource
+│   │   │               │   ├── AllResource.class
+│   │   │               │   ├── AppResource.class
+│   │   │               │   ├── ArticleResource.class
+│   │   │               │   ├── BaseResource.class
+│   │   │               │   ├── CategoryResource.class
+│   │   │               │   ├── JobResource.class
+│   │   │               │   ├── LocaleResource.class
+│   │   │               │   ├── SearchResource.class
+│   │   │               │   ├── StarredResource.class
+│   │   │               │   ├── SubscriptionResource.class
+│   │   │               │   ├── TextPlainMessageBodyWriter.class
+│   │   │               │   ├── ThemeResource.class
+│   │   │               │   └── UserResource.class
+│   │   │               └── util
+│   │   │                   └── ValidationUtil.class
+│   │   ├── config.properties
+│   │   ├── hibernate.properties
+│   │   ├── image
+│   │   │   └── subscription.png
+│   │   └── log4j.properties
+│   ├── generated-sources
+│   │   └── annotations
+│   ├── generated-test-sources
+│   │   └── test-annotations
+│   ├── maven-archiver
+│   │   └── pom.properties
+│   ├── maven-status
+│   │   └── maven-compiler-plugin
+│   │       ├── compile
+│   │       │   └── default-compile
+│   │       │       ├── createdFiles.lst
+│   │       │       └── inputFiles.lst
+│   │       └── testCompile
+│   │           └── default-testCompile
+│   │               ├── createdFiles.lst
+│   │               └── inputFiles.lst
+│   ├── reader-web-1.6-SNAPSHOT
+│   │   ├── Gruntfile.js
+│   │   ├── META-INF
+│   │   ├── package.json
+│   │   ├── src
+│   │   │   ├── favicon.png
+│   │   │   ├── images
+│   │   │   │   ├── ajax-loader.gif
+│   │   │   │   ├── category_add.png
+│   │   │   │   ├── category.png
+│   │   │   │   ├── edit.png
+│   │   │   │   ├── error.png
+│   │   │   │   ├── external.png
+│   │   │   │   ├── full.png
+│   │   │   │   ├── jqueryui
+│   │   │   │   │   ├── animated-overlay.gif
+│   │   │   │   │   ├── ui-bg_flat_0_aaaaaa_40x100.png
+│   │   │   │   │   ├── ui-bg_flat_75_ffffff_40x100.png
+│   │   │   │   │   ├── ui-bg_glass_55_fbf9ee_1x400.png
+│   │   │   │   │   ├── ui-bg_glass_65_ffffff_1x400.png
+│   │   │   │   │   ├── ui-bg_glass_75_dadada_1x400.png
+│   │   │   │   │   ├── ui-bg_glass_75_e6e6e6_1x400.png
+│   │   │   │   │   ├── ui-bg_glass_95_fef1ec_1x400.png
+│   │   │   │   │   ├── ui-bg_highlight-soft_75_cccccc_1x100.png
+│   │   │   │   │   ├── ui-icons_222222_256x240.png
+│   │   │   │   │   ├── ui-icons_2e83ff_256x240.png
+│   │   │   │   │   ├── ui-icons_454545_256x240.png
+│   │   │   │   │   ├── ui-icons_888888_256x240.png
+│   │   │   │   │   └── ui-icons_cd0a0a_256x240.png
+│   │   │   │   ├── list.png
+│   │   │   │   ├── loader.gif
+│   │   │   │   ├── mime
+│   │   │   │   │   ├── application.png
+│   │   │   │   │   ├── audio.png
+│   │   │   │   │   ├── font.png
+│   │   │   │   │   ├── image.png
+│   │   │   │   │   ├── package.png
+│   │   │   │   │   ├── text.png
+│   │   │   │   │   └── video.png
+│   │   │   │   ├── narrow.png
+│   │   │   │   ├── nostar.png
+│   │   │   │   ├── notice.png
+│   │   │   │   ├── read.png
+│   │   │   │   ├── refresh.png
+│   │   │   │   ├── rss_icon.png
+│   │   │   │   ├── rssman.png
+│   │   │   │   ├── search.png
+│   │   │   │   ├── settings.png
+│   │   │   │   ├── share
+│   │   │   │   │   ├── email.png
+│   │   │   │   │   ├── facebook.png
+│   │   │   │   │   ├── googleplus.png
+│   │   │   │   │   └── twitter.png
+│   │   │   │   ├── star.png
+│   │   │   │   ├── subscription.png
+│   │   │   │   ├── success.png
+│   │   │   │   ├── tree_minus.gif
+│   │   │   │   ├── tree_plus.gif
+│   │   │   │   ├── unread.png
+│   │   │   │   ├── warning.png
+│   │   │   │   └── wide.png
+│   │   │   ├── index.html
+│   │   │   ├── javascripts
+│   │   │   │   ├── jquery.cookie.js
+│   │   │   │   ├── jquery.history.js
+│   │   │   │   ├── jquery.i18next.js
+│   │   │   │   ├── jquery.js
+│   │   │   │   ├── jquery.json.js
+│   │   │   │   ├── jquery.less.js
+│   │   │   │   ├── jquery.moment.js
+│   │   │   │   ├── jquery.numeral.js
+│   │   │   │   ├── jquery.qtip.js
+│   │   │   │   ├── jquery.throttle.js
+│   │   │   │   ├── jquery.toastmessage.js
+│   │   │   │   ├── jquery.ui.js
+│   │   │   │   ├── jquery.validate.js
+│   │   │   │   ├── jquery.visible.js
+│   │   │   │   ├── r.about.js
+│   │   │   │   ├── r.article.js
+│   │   │   │   ├── r.category.js
+│   │   │   │   ├── r.feed.js
+│   │   │   │   ├── r.main.js
+│   │   │   │   ├── r.search.js
+│   │   │   │   ├── r.settings.js
+│   │   │   │   ├── r.shortcuts.js
+│   │   │   │   ├── r.subscription.js
+│   │   │   │   ├── r.theme.js
+│   │   │   │   ├── r.user.js
+│   │   │   │   ├── r.util.js
+│   │   │   │   └── r.wizard.js
+│   │   │   ├── locales
+│   │   │   │   ├── messages.da.js
+│   │   │   │   ├── messages.de.js
+│   │   │   │   ├── messages.en.js
+│   │   │   │   ├── messages.fr.js
+│   │   │   │   ├── messages.it.js
+│   │   │   │   ├── messages.ja.js
+│   │   │   │   ├── messages.ko.js
+│   │   │   │   ├── messages.zh-CN.js
+│   │   │   │   ├── messages.zh-HK.js
+│   │   │   │   ├── messages.zh.js
+│   │   │   │   └── messages.zh-TW.js
+│   │   │   └── stylesheets
+│   │   │       ├── _desktop.less
+│   │   │       ├── _general.less
+│   │   │       ├── jquery.qtip.css
+│   │   │       ├── _jquery.toastmessage.less
+│   │   │       ├── jquery.ui.css
+│   │   │       ├── loader.css
+│   │   │       ├── main.less
+│   │   │       ├── _mixins.less
+│   │   │       ├── _smartphone.less
+│   │   │       ├── _smartphone-small.less
+│   │   │       └── theme
+│   │   │           ├── dark.less
+│   │   │           ├── default.less
+│   │   │           └── highcontrast.less
+│   │   └── WEB-INF
+│   │       ├── classes
+│   │       │   ├── com
+│   │       │   │   └── sismics
+│   │       │   │       └── reader
+│   │       │   │           └── rest
+│   │       │   │               ├── assembler
+│   │       │   │               │   └── ArticleAssembler.class
+│   │       │   │               ├── constant
+│   │       │   │               │   └── BaseFunction.class
+│   │       │   │               ├── dao
+│   │       │   │               │   └── ThemeDao.class
+│   │       │   │               ├── resource
+│   │       │   │               │   ├── AllResource.class
+│   │       │   │               │   ├── AppResource.class
+│   │       │   │               │   ├── ArticleResource.class
+│   │       │   │               │   ├── BaseResource.class
+│   │       │   │               │   ├── CategoryResource.class
+│   │       │   │               │   ├── JobResource.class
+│   │       │   │               │   ├── LocaleResource.class
+│   │       │   │               │   ├── SearchResource.class
+│   │       │   │               │   ├── StarredResource.class
+│   │       │   │               │   ├── SubscriptionResource.class
+│   │       │   │               │   ├── TextPlainMessageBodyWriter.class
+│   │       │   │               │   ├── ThemeResource.class
+│   │       │   │               │   └── UserResource.class
+│   │       │   │               └── util
+│   │       │   │                   └── ValidationUtil.class
+│   │       │   ├── config.properties
+│   │       │   ├── hibernate.properties
+│   │       │   ├── image
+│   │       │   │   └── subscription.png
+│   │       │   └── log4j.properties
+│   │       ├── lib
+│   │       │   ├── activation-1.1.jar
+│   │       │   ├── antlr-2.7.7.jar
+│   │       │   ├── c3p0-0.9.2.1.jar
+│   │       │   ├── commons-compress-1.18.jar
+│   │       │   ├── commons-io-2.1.jar
+│   │       │   ├── commons-lang-2.6.jar
+│   │       │   ├── dom4j-1.6.1.jar
+│   │       │   ├── guava-14.0.jar
+│   │       │   ├── hibernate-c3p0-4.2.21.Final.jar
+│   │       │   ├── hibernate-commons-annotations-4.0.2.Final.jar
+│   │       │   ├── hibernate-core-4.2.21.Final.jar
+│   │       │   ├── hibernate-entitymanager-4.2.21.Final.jar
+│   │       │   ├── hibernate-jpa-2.0-api-1.0.1.Final.jar
+│   │       │   ├── hsqldb-2.3.0.jar
+│   │       │   ├── jackson-core-asl-1.7.1.jar
+│   │       │   ├── jackson-jaxrs-1.9.2.jar
+│   │       │   ├── jackson-mapper-asl-1.7.1.jar
+│   │       │   ├── jackson-xc-1.9.2.jar
+│   │       │   ├── jakarta-regexp-1.4.jar
+│   │       │   ├── javassist-3.18.1-GA.jar
+│   │       │   ├── jaxb-api-2.2.2.jar
+│   │       │   ├── jaxb-impl-2.2.3-1.jar
+│   │       │   ├── jbcrypt-0.3m.jar
+│   │       │   ├── jboss-logging-3.1.0.GA.jar
+│   │       │   ├── jboss-transaction-api_1.1_spec-1.0.1.Final.jar
+│   │       │   ├── jcl-over-slf4j-1.6.6.jar
+│   │       │   ├── jersey-bundle-1.19.4.jar
+│   │       │   ├── jersey-core-1.19.4.jar
+│   │       │   ├── jersey-json-1.19.4.jar
+│   │       │   ├── jersey-multipart-1.19.4.jar
+│   │       │   ├── jersey-server-1.19.4.jar
+│   │       │   ├── jettison-1.1.jar
+│   │       │   ├── joda-time-2.2.jar
+│   │       │   ├── jsr305-3.0.2.jar
+│   │       │   ├── jsr311-api-1.1.1.jar
+│   │       │   ├── log4j-1.2.16.jar
+│   │       │   ├── lucene-analyzers-common-4.2.0.jar
+│   │       │   ├── lucene-core-4.2.0.jar
+│   │       │   ├── lucene-grouping-4.2.0.jar
+│   │       │   ├── lucene-highlighter-4.2.0.jar
+│   │       │   ├── lucene-memory-4.2.0.jar
+│   │       │   ├── lucene-queries-4.2.0.jar
+│   │       │   ├── lucene-queryparser-4.2.0.jar
+│   │       │   ├── lucene-sandbox-4.2.0.jar
+│   │       │   ├── mchange-commons-java-0.2.3.4.jar
+│   │       │   ├── mimepull-1.9.3.jar
+│   │       │   ├── owasp-java-html-sanitizer-r156.jar
+│   │       │   ├── postgresql-9.4.1212.jre7.jar
+│   │       │   ├── reader-core-1.6-SNAPSHOT.jar
+│   │       │   ├── reader-web-common-1.6-SNAPSHOT.jar
+│   │       │   ├── slf4j-api-1.6.4.jar
+│   │       │   ├── slf4j-log4j12-1.6.4.jar
+│   │       │   ├── stax-api-1.0.1.jar
+│   │       │   ├── stax-api-1.0-2.jar
+│   │       │   ├── tagsoup-1.2.1.jar
+│   │       │   └── weupnp-0.1.2.jar
+│   │       └── web.xml
+│   ├── reader-web-1.6-SNAPSHOT.war
+│   └── test-classes
+│       ├── com
+│       │   └── sismics
+│       │       └── reader
+│       │           └── rest
+│       │               ├── TestAllResource.class
+│       │               ├── TestAppResource.class
+│       │               ├── TestCategoryResource.class
+│       │               ├── TestJobResource.class
+│       │               ├── TestLocaleResource.class
+│       │               ├── TestSearchResource.class
+│       │               ├── TestSecurity.class
+│       │               ├── TestStarredResource.class
+│       │               ├── TestSubscriptionResource.class
+│       │               ├── TestThemeResource.class
+│       │               └── TestUserResource.class
+│       ├── hibernate.properties
+│       ├── http
+│       │   └── feeds
+│       │       ├── androiddev.xml
+│       │       ├── bigpicture.xml
+│       │       ├── deleted
+│       │       │   ├── deleted0.xml
+│       │       │   ├── deleted1.xml
+│       │       │   └── deleted2.xml
+│       │       ├── explosm.xml
+│       │       ├── future_date.xml
+│       │       ├── issue_119.xml
+│       │       ├── korben2.xml
+│       │       ├── korben.xml
+│       │       ├── qc.xml
+│       │       ├── saturdaymorning.xml
+│       │       ├── scientopia.xml
+│       │       ├── slashdot.xml
+│       │       └── xkcd.xml
+│       ├── import
+│       │   ├── greader_subscriptions.xml
+│       │   ├── issue_110@gmail.com-takeout.zip
+│       │   └── test@gmail.com-takeout.zip
+│       ├── log4j.properties
+│       └── stylesheets
+│           └── theme
+│               ├── default.less
+│               └── highcontrast.less
+└── tree_struct.txt
+
+105 directories, 411 files

@@ -1,0 +1,38 @@
+@startuml
+' skinparam classAttributeIconSize 0
+class FaviconUpdateRequestedAsyncListener{
+- {static} log : Logger
++ onFaviconUpdateRequested(faviconUpdateRequestedEvent : FaviconUpdateRequestedEvent) : void
+}
+class ArticleDeletedAsyncListener{
+- {static} log : Logger
++ onArticleDeleted(articlesDeletedAsyncEvent : ArticleDeletedAsyncEvent) : void
+}
+class ArticleCreatedAsyncListener{
+- {static} log : Logger
++ onArticleCreated(articlesCreatedAsyncEvent : ArticleCreatedAsyncEvent) : void
+}
+class ArticleUpdatedAsyncListener{
+- {static} log : Logger
++ onArticleUpdated(articlesUpdatedAsyncEvent : ArticleUpdatedAsyncEvent) : void
+}
+class SubscriptionImportAsyncListener{
+- {static} log : Logger
+- {static} FILE_STARRED_JSON : String
+- {static} FILE_SUBSCRIPTIONS_XML : String
++ onSubscriptionImport(subscriptionImportedEvent : SubscriptionImportedEvent) : void
+- createJob(user : User, importFile : File) : Job
+- getFeedCount(outlineList : List<Outline>) : long
+- processImportFile(user : User, importFile : File, job : Job) : void
+- importOutline(user : User, outlineList : List<Outline>, job : Job) : void
+- importFeedFromStarred(user : User, feed : Feed, article : Article) : void
+}
+class DeadEventListener{
+- {static} log : Logger
++ onDeadEvent(deadEvent : DeadEvent) : void
+}
+class RebuildIndexAsyncListener{
+- {static} log : Logger
++ onArticleCreated(rebuildIndexAsyncEvent : RebuildIndexAsyncEvent) : void
+}
+@enduml
